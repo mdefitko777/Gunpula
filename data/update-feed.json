@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
-  "generated_at": "2026-11-29T00:20:49.037Z",
+  "updated_at": "2026-11-30",
+  "generated_at": "2026-11-30T01:04:04.243Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,2084 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-11-29T00:20:23.706Z",
+    "generated_at": "2026-11-30T01:03:21.238Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-11-30",
+      "generated_at": "2026-11-30T01:04:04.243Z",
+      "total_before": 42103,
+      "total_after": 42108,
+      "added_count": 6,
+      "changed_count": 44,
+      "removed_count": 1,
+      "watched_count": 2,
+      "merged_count": 0,
+      "backfilled_count": 0,
+      "renamed_count": 0,
+      "premium_bandai_count": 27,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "lego": 4,
+        "pokemon": 17,
+        "gundam": 29
+      },
+      "reason_counts": {
+        "new": 6,
+        "archive": 25,
+        "series": 1,
+        "image": 17,
+        "name": 1,
+        "removed": 1
+      },
+      "interest_tags": [
+        "lego",
+        "pokemon",
+        "gundam",
+        "premium_bandai",
+        "seed"
+      ],
+      "watch_tags": [
+        "seed"
+      ],
+      "added": [
+        {
+          "kit_id": "tamashii-16218",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "METAL_ROBOT",
+          "subline": "METAL ROBOT魂",
+          "series_key": "other",
+          "series_labels": {
+            "zh": "其他",
+            "en": "Other",
+            "ja": "その他",
+            "ko": "기타"
+          },
+          "names": {
+            "ja": "ガンダムZERO",
+            "zh": "高达ZERO",
+            "ko": "건담ZERO",
+            "en": "Gundam ZERO"
+          },
+          "release_date": "2027-05",
+          "price_jpy": 19800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/16218/",
+            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "lego-4002026-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "LEGO Exclusive",
+          "series_key": "lego_lego_exclusive",
+          "series_labels": {
+            "zh": "乐高独家",
+            "en": "LEGO Exclusive",
+            "ja": "LEGO Exclusive",
+            "ko": "레고 단독"
+          },
+          "names": {
+            "ja": "Joy of Creation",
+            "zh": "Joy of Creation",
+            "ko": "Joy of Creation",
+            "en": "Joy of Creation"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/4002026-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-114817-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Minifigure Bookends",
+            "zh": "Minifigure Bookends",
+            "ko": "Minifigure Bookends",
+            "en": "Minifigure Bookends"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/114817-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011153-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Bags, Totes, & Luggage",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Varsity Elite Backpack",
+            "zh": "Nike x LEGO Collection Varsity Elite Backpack",
+            "ko": "Nike x LEGO Collection Varsity Elite Backpack",
+            "en": "Nike x LEGO Collection Varsity Elite Backpack"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011153-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5010880-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Promotional",
+          "series_key": "lego_promotional",
+          "series_labels": {
+            "zh": "赠品",
+            "en": "Promotional",
+            "ja": "Promotional",
+            "ko": "프로모션"
+          },
+          "names": {
+            "ja": "Retro Space M-Tron",
+            "zh": "Retro Space M-Tron",
+            "ko": "Retro Space M-Tron",
+            "en": "Retro Space M-Tron"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5010880-1/"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-0008421831531",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "Pokemon Center Goods",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ビーニーバウンサー （ハイパーボール）",
+            "zh": "ビーニーバウンサー (高级球)",
+            "ko": "ビーニーバウンサー （ハイパー볼）",
+            "en": "ビーニーバウンサー (ハイパーBall)"
+          },
+          "release_date": null,
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/0008421831531.html"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "rg-rg-1-144-4573102610393000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "RG",
+          "subline": "RG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＲＧ 1 / 144 ストライクフリーダムガンダム［チタニウムフィニッシュ］",
+            "zh": "RG 1 / 144 强袭自由高达[钛合金涂装版]",
+            "ko": "RG 1/144 스트라이크 프리덤 건담 [티타늄 피니시]",
+            "en": "ＲＧ 1 / 144 Strike Freedom Gundam［チタニウムフィニッシュ］"
+          },
+          "release_date": "2021-01",
+          "price_jpy": 9020,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102610393000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "rg-rg-1-144-4573102610348000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "RG",
+          "subline": "RG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＲＧ 1 / 144 ソードインパルスガンダム",
+            "zh": "RG 1 / 144 巨剑型脉冲高达",
+            "ko": "RG 1/144 소드 임펄스건담",
+            "en": "ＲＧ 1 / 144 ソードImpulse Gundam"
+          },
+          "release_date": "2020-11",
+          "price_jpy": 3850,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102610348000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4580886853601000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "age",
+          "series_labels": {
+            "zh": "AGE",
+            "en": "AGE",
+            "ja": "AGE",
+            "ko": "AGE"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ティエルヴァ",
+            "zh": "HG 1 / 144 ティエルヴァ",
+            "ko": "HG 1/144 ティエルヴァ",
+            "en": "HG 1 / 144 ティエルヴァ"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 2640,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886853601000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000260835/"
+          ]
+        },
+        {
+          "kit_id": "tamashii-16187",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂",
+          "series_key": "g",
+          "series_labels": {
+            "zh": "G",
+            "en": "G",
+            "ja": "G",
+            "ko": "G"
+          },
+          "names": {
+            "ja": "＜SIDE MF＞ シャイニングガンダム マーシャルアクション",
+            "zh": "<SIDE MF> 闪光高达 格斗动作版",
+            "ko": "＜SIDE MF＞ 샤이닝 건담 마셜 액션",
+            "en": "＜SIDE MF＞ シャイニングGundam マーシャルアクション"
+          },
+          "release_date": "2027-05",
+          "price_jpy": 7700,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/16187/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "tamashii-15939",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂",
+          "series_key": "uc_first",
+          "series_labels": {
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
+          },
+          "names": {
+            "ja": "グレート・ジオング",
+            "zh": "大吉翁号",
+            "ko": "그레이트 지옹",
+            "en": "グレート ジオング"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 35200,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "tamashii_web_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15939/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000209099",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ガンダムバーンレプオス",
+            "zh": "HG 1 / 144 高达巴恩雷普奥斯",
+            "ko": "HG 1/144 건담 번레프오스",
+            "en": "ＨＧ 1 / 144 Gundamバーンレプオス"
+          },
+          "release_date": "2024-07",
+          "price_jpy": 4180,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000209099/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102612366000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "msv",
+          "series_labels": {
+            "zh": "MSV",
+            "en": "MSV",
+            "ja": "MSV",
+            "ko": "MSV"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ライトライナー",
+            "zh": "HG 1 / 144 莱特莱纳",
+            "ko": "HG 1/144 라이트 라이너",
+            "en": "ＨＧ 1 / 144 ライトライナー"
+          },
+          "release_date": "2021-02",
+          "price_jpy": 1430,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102612366000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-4573102612540000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "zeta",
+          "series_labels": {
+            "zh": "Z",
+            "en": "Z",
+            "ja": "Z",
+            "ko": "Z"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 百式ライズカイン",
+            "zh": "MG 1 / 100 百式莱兹凯恩",
+            "ko": "MG 1/100 백식 라이즈 카인",
+            "en": "ＭＧ 1 / 100 Hyaku Shikiライズカイン"
+          },
+          "release_date": "2021-02",
+          "price_jpy": 13200,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102612540000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102610379000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ヴァイエイト ＆ メリクリウス",
+            "zh": "HG 1 / 144 威尔埃特 & 墨丘利乌斯",
+            "ko": "HG 1/144 바이에이트 & 메리크리우스",
+            "en": "ＨＧ 1 / 144 ヴァイエイト ＆ メリクリウス"
+          },
+          "release_date": "2021-01",
+          "price_jpy": 4180,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102610379000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102610362000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ガンダムサンドロック改",
+            "zh": "HG 1 / 144 沙漠高达改",
+            "ko": "HG 1/144 건담 샌드록 개량형",
+            "en": "ＨＧ 1 / 144 Gundam Sandrock改"
+          },
+          "release_date": "2021-01",
+          "price_jpy": 1650,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102610362000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000252942",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ガンダムジェミナス０２",
+            "zh": "HG 1 / 144 双子座02高达",
+            "ko": "HG 1/144 건담 제미나스 02",
+            "en": "ＨＧ 1 / 144 Gundamジェミナス０２"
+          },
+          "release_date": "2021-01",
+          "price_jpy": 2420,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback",
+            "bandai_spirits_products_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102612359000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000252942/"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-4573102610423000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 緊急脱出ポッド［プリムローズ］拡張セット",
+            "zh": "MG 1 / 100 紧急逃生舱[报春花]扩展套装",
+            "ko": "MG 1/100 긴급 탈출 포드[프림로즈] 확장 세트",
+            "en": "ＭＧ 1 / 100 緊急脱出ポッド［プリムローズ］Expansion Set"
+          },
+          "release_date": "2020-12",
+          "price_jpy": 2750,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102610423000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102590596000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "uc_first",
+          "series_labels": {
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ジム・キャノン（ロケット・バズーカ装備）",
+            "zh": "HG 1 / 144 吉姆加农(火箭炮装备)",
+            "ko": "HG 1/144 짐 캐논(로켓 바주카 장비)",
+            "en": "ＨＧ 1 / 144 GM キャノン (ロケット バズーカEquipment)"
+          },
+          "release_date": "2020-11",
+          "price_jpy": 2530,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102590596000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-e-2-4573102591364000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "uc_first",
+          "series_labels": {
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ジム・ガードカスタム（Ｅ-２ビーム・スプレーガン装備）",
+            "zh": "HG 1 / 144 吉姆·防御特装型(E-2光束喷射枪装备)",
+            "ko": "HG 1/144 짐 가드 커스텀(E-2 빔 스프레이건 장비)",
+            "en": "ＨＧ 1 / 144 GM ガードカスタム (Ｅ-２ビーム スプレーガンEquipment)"
+          },
+          "release_date": "2020-03-01",
+          "price_jpy": 2530,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102591364000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000137670",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "uc_first",
+          "series_labels": {
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ジム・スナイパーカスタム（ミサイル・ランチャー装備）",
+            "zh": "HG 1 / 144 吉姆狙击特装型(导弹发射器装备)",
+            "ko": "HG 1/144 짐 스나이퍼 커스텀(미사일 런처 장비)",
+            "en": "ＨＧ 1 / 144 GM スナイパーカスタム (ミサイル ランチャーEquipment)"
+          },
+          "release_date": "2020-03",
+          "price_jpy": 2530,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000137670/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102590572000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 リーオー（フルウェポンセット）",
+            "zh": "HG 1 / 144 里奥(全武器套装)",
+            "ko": "HG 1/144 리오(풀 웨폰 세트)",
+            "en": "ＨＧ 1 / 144 リーオー (フルウェポンSet)"
+          },
+          "release_date": "2020-01",
+          "price_jpy": 2310,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102590572000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000136461",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 TR-1［ヘイズル2号機］アーリータイプ／ヘイズル予備機／ジム・クゥエル",
+            "zh": "MG 1 / 100 TR-1[海兹勒二型]初期型/海兹勒预备机/吉姆·奎尔",
+            "ko": "MG 1/100 TR-1[헤이즐 2호기] 얼리 타입/헤이즐 예비기/짐 쿠엘",
+            "en": "ＭＧ 1 / 100 TR-1［ヘイズル2号機］アーリータイプ／ヘイズル予備機／GM クゥエル"
+          },
+          "release_date": "2019-11",
+          "price_jpy": 4860,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000136461/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000137077",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 マグアナック（アウダ機／アフマド機）",
+            "zh": "HG 1 / 144 马古阿那克(阿乌达机/阿夫玛德机)",
+            "ko": "HG 1/144 마그아낙(아우다기/아흐마드기)",
+            "en": "ＨＧ 1 / 144 マグアナック (アウダ機／アフマド機)"
+          },
+          "release_date": "2019-10",
+          "price_jpy": 1760,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000137077/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000137075",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 マグアナック（ラシード機／アブドゥル機）",
+            "zh": "HG 1 / 144 马古阿那克(拉希德机/阿卜杜尔机)",
+            "ko": "HG 1/144 마그아낙(라시드기/아브둘기)",
+            "en": "ＨＧ 1 / 144 マグアナック (ラシード機／アブドゥル機)"
+          },
+          "release_date": "2019-10",
+          "price_jpy": 1760,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000137075/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000129852",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 リーオー（飛行ユニット仕様）",
+            "zh": "HG 1 / 144 里奥(飞行组件样式)",
+            "ko": "HG 1/144 리오(비행 유닛 사양)",
+            "en": "ＨＧ 1 / 144 リーオー (飛行ユニットType)"
+          },
+          "release_date": "2019-04",
+          "price_jpy": 1836,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000129852/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000127032",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 リーオー （宇宙仕様）",
+            "zh": "HG 1 / 144 里奥 (宇宙样式)",
+            "ko": "HG 1/144 리오 (우주 사양)",
+            "en": "ＨＧ 1 / 144 リーオー (宇宙Type)"
+          },
+          "release_date": "2018-12",
+          "price_jpy": 1512,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000127032/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000126614",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 Ｇパーツ［フルドド］",
+            "zh": "MG 1 / 100 G配件[弗尔多多]",
+            "ko": "MG 1/100 G파츠[풀도도]",
+            "en": "ＭＧ 1 / 100 Ｇパーツ［フルドド］"
+          },
+          "release_date": "2018-10",
+          "price_jpy": 2376,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000126614/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000126615",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 Ｇパーツ［フルドド］（実戦配備カラー）",
+            "zh": "MG 1 / 100 G配件[弗尔多多](实战配备配色)",
+            "ko": "MG 1/100 G파츠[풀도도](실전 배치 컬러)",
+            "en": "ＭＧ 1 / 100 Ｇパーツ［フルドド］ (実戦配備カラー)"
+          },
+          "release_date": "2018-10",
+          "price_jpy": 2376,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000126615/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000126618",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 ガンダムＴＲ－１ ［ヘイズル改］用 シールド・ブースター拡張セット",
+            "zh": "MG 1 / 100 高达TR-1 [海兹勒改]用 盾·推进器扩展套装",
+            "ko": "MG 1/100 건담 TR-1 [헤이즐 카이]용 실드 부스터 확장 세트",
+            "en": "ＭＧ 1 / 100 GundamＴＲ－１ ［ヘイズル改］用 シールド ブースターExpansion Set"
+          },
+          "release_date": "2018-10",
+          "price_jpy": 1620,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000126618/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000123686",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 ガンダムＴＲ－１［アドバンスド・ヘイズル］",
+            "zh": "MG 1 / 100 高达TR-1[进阶海兹勒]",
+            "ko": "MG 1/100 건담 TR-1[어드밴스드 헤이즐]",
+            "en": "ＭＧ 1 / 100 GundamＴＲ－１［アドバンスド ヘイズル］"
+          },
+          "release_date": "2018-10",
+          "price_jpy": 5940,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000123686/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000121630",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 ガンダムＴＲ－１ ［ヘイズル改］（実戦配備カラー）",
+            "zh": "MG 1 / 100 高达TR-1 [海兹勒改](实战配备配色)",
+            "ko": "MG 1/100 건담 TR-1 [헤이즐 카이](실전 배치 컬러)",
+            "en": "ＭＧ 1 / 100 GundamＴＲ－１ ［ヘイズル改］ (実戦配備カラー)"
+          },
+          "release_date": "2018-04",
+          "price_jpy": 4860,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000121630/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000116317",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "プレミアムバンダイ",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 ガンダムＴＲ－１ ［ヘイズル改］",
+            "zh": "MG 1 / 100 高达TR-1 [海兹勒改]",
+            "ko": "MG 1/100 건담 TR-1 [헤이즐 카이]",
+            "en": "ＭＧ 1 / 100 GundamＴＲ－１ ［ヘイズル改］"
+          },
+          "release_date": "2017-11",
+          "price_jpy": 4860,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000116317/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000112988",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "RE100",
+          "subline": "プレミアムバンダイ",
+          "series_key": "zz",
+          "series_labels": {
+            "zh": "ZZ",
+            "en": "ZZ",
+            "ja": "ZZ",
+            "ko": "ZZ"
+          },
+          "names": {
+            "ja": "RE / 100 1 / 100 リバウ",
+            "zh": "RE / 100 1 / 100 里巴乌",
+            "ko": "RE/100 1/100 리바우",
+            "en": "RE / 100 1 / 100 リバウ"
+          },
+          "release_date": "2017-04",
+          "price_jpy": 4536,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000112988/"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329340586",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "136 ぬいぐるみ ポケモン fit ブースター",
+            "zh": "136 毛绒玩偶 宝可梦 fit 火伊布",
+            "ko": "136 ぬいぐるみ 포켓몬 fit ブースター",
+            "en": "136 ぬいぐるみ Pokémon fit ブースター"
+          },
+          "release_date": null,
+          "price_jpy": 1540,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329340586.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329349473",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "550 ぬいぐるみ ポケモン fit バスラオ(あおすじのすがた)",
+            "zh": "550 毛绒玩偶 宝可梦 fit 野蛮鲈鱼(蓝条纹的样子)",
+            "ko": "550 봉제인형 Pokémon fit 배쓰나이(파랑줄무늬의 모습)",
+            "en": "550 ぬいぐるみ Pokémon fit バスラオ(あおすじのすがた)"
+          },
+          "release_date": null,
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329349473.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329452982",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ",
+            "zh": "おいかけっこ毛绒玩偶 PIKA PIKA Fresh Farm 来电汪と咩利羊",
+            "ko": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ",
+            "en": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ"
+          },
+          "release_date": null,
+          "price_jpy": 3520,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329452982.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329436982",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "カラビナ付きマスコット ピカチュウ",
+            "zh": "带登山扣挂件 皮卡丘",
+            "ko": "カラビナ付きマスコット ピカチュウ",
+            "en": "カラビナ付きマスコット ピカチュウ"
+          },
+          "release_date": null,
+          "price_jpy": 1540,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329436982.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329452968",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ＆オボンのみ",
+            "zh": "き果収穫!リバーシブル毛绒玩偶 PIKA PIKA Fresh Farm 电飞鼠&文柚果",
+            "ko": "きのみ収穫!リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ&オボンのみ",
+            "en": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ＆オボンのみ"
+          },
+          "release_date": null,
+          "price_jpy": 3850,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329452968.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329452951",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス＆オレンのみ",
+            "zh": "き果収穫!リバーシブル毛绒玩偶 PIKA PIKA Fresh Farm 贪心栗鼠&オレン果",
+            "ko": "きのみ収穫!リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス&オレンのみ",
+            "en": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス＆オレンのみ"
+          },
+          "release_date": null,
+          "price_jpy": 3850,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329452951.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329452944",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ",
+            "zh": "毛绒玩偶 PIKA PIKA Fresh Farm 農場すがたの皮卡丘",
+            "ko": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ",
+            "en": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ"
+          },
+          "release_date": null,
+          "price_jpy": 3850,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329452944.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329452586",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "Pokemon Center Goods",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ペーパークラフト ポケットモンスター サン・ムーン ポニじま うみのたみのむら",
+            "zh": "纸模型 宝可梦 太阳·月亮 波尼岛 海之民之村",
+            "ko": "페이퍼크래프트 포켓몬스터 썬·문 포니섬 바다 백성의 마을",
+            "en": "ペーパークラフト ポケットモンスター サン ムーン ポニじま うみのたみのむら"
+          },
+          "release_date": null,
+          "price_jpy": 3850,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329452586.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329452609",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "Pokemon Center Goods",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ペーパークラフト ポケットモンスター スカーレット・バイオレット テーブルシティ オレンジアカデミー／グレープアカデミー",
+            "zh": "纸模型 宝可梦 朱·紫 桌台市 橘子学园/葡萄学园",
+            "ko": "페이퍼크래프트 포켓몬스터 스칼렛·바이올렛 테이블시티 오렌지아카데미 / 포도아카데미",
+            "en": "ペーパークラフト ポケットモンスター スカーレット バイオレット テーブルシティ オレンジアカデミー／グレープアカデミー"
+          },
+          "release_date": null,
+          "price_jpy": 3850,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329452609.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329423210",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット POKÉMON TRAINERS オルティガ",
+            "zh": "挂件 POKÉMON TRAINERS 奥尔迪加",
+            "ko": "マスコット POKÉMON TRAINERS オルティガ",
+            "en": "マスコット POKÉMON TRAINERS オルティガ"
+          },
+          "release_date": null,
+          "price_jpy": 1870,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329423210.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329423203",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット POKÉMON TRAINERS シュウメイ",
+            "zh": "挂件 POKÉMON TRAINERS 秋明",
+            "ko": "マスコット POKÉMON TRAINERS シュウメイ",
+            "en": "マスコット POKÉMON TRAINERS シュウメイ"
+          },
+          "release_date": null,
+          "price_jpy": 1870,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329423203.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4905330037794",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット チルット",
+            "zh": "挂件 青绵鸟",
+            "ko": "マスコット チルット",
+            "en": "マスコット チルット"
+          },
+          "release_date": null,
+          "price_jpy": 1980,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4905330037794.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4905330037770",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット プラスル",
+            "zh": "挂件 正电拍拍",
+            "ko": "マスコット プラスル",
+            "en": "マスコット プラスル"
+          },
+          "release_date": null,
+          "price_jpy": 1980,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4905330037770.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4905330037787",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット マイナン",
+            "zh": "挂件 負电拍拍",
+            "ko": "マスコット マイナン",
+            "en": "マスコット マイナン"
+          },
+          "release_date": null,
+          "price_jpy": 1980,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4905330037787.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4905330037817",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット ヤブクロン",
+            "zh": "挂件 破破袋",
+            "ko": "マスコット ヤブクロン",
+            "en": "マスコット ヤブクロン"
+          },
+          "release_date": null,
+          "price_jpy": 1980,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4905330037817.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810096382",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ メガガブリアス",
+            "zh": "宝可梦 Moncolle 小手办 超级烈咬陆鲨",
+            "ko": "몬콜레 메가한카리아스",
+            "en": "モンコレ メガガブリアス"
+          },
+          "release_date": null,
+          "price_jpy": 1067,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810096382.html",
+            "https://academy.co.kr/product/detail.html?product_no=2042"
+          ]
+        }
+      ],
+      "removed": [
+        {
+          "kit_id": "lego-6671142-1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Promotional",
+          "series_key": "lego_promotional",
+          "series_labels": {
+            "zh": "赠品",
+            "en": "Promotional",
+            "ja": "Promotional",
+            "ko": "프로모션"
+          },
+          "names": {
+            "ja": "Retro Space M-Tron",
+            "zh": "Retro Space M-Tron",
+            "ko": "Retro Space M-Tron",
+            "en": "Retro Space M-Tron"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/6671142-1/"
+          ]
+        }
+      ],
+      "watched": [
+        {
+          "kit_id": "rg-rg-1-144-4573102610393000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "RG",
+          "subline": "RG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＲＧ 1 / 144 ストライクフリーダムガンダム［チタニウムフィニッシュ］",
+            "zh": "RG 1 / 144 强袭自由高达[钛合金涂装版]",
+            "ko": "RG 1/144 스트라이크 프리덤 건담 [티타늄 피니시]",
+            "en": "ＲＧ 1 / 144 Strike Freedom Gundam［チタニウムフィニッシュ］"
+          },
+          "release_date": "2021-01",
+          "price_jpy": 9020,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102610393000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "rg-rg-1-144-4573102610348000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "RG",
+          "subline": "RG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＲＧ 1 / 144 ソードインパルスガンダム",
+            "zh": "RG 1 / 144 巨剑型脉冲高达",
+            "ko": "RG 1/144 소드 임펄스건담",
+            "en": "ＲＧ 1 / 144 ソードImpulse Gundam"
+          },
+          "release_date": "2020-11",
+          "price_jpy": 3850,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102610348000&grp_id=5325"
+          ]
+        }
+      ],
+      "merged": [],
+      "backfilled": [],
+      "renamed": []
+    },
     {
       "date": "2026-11-29",
       "generated_at": "2026-11-29T00:20:49.037Z",
@@ -66,12 +2139,12 @@
           "franchise": "gundam",
           "grade_code": "HG",
           "subline": "HG",
-          "series_key": "other",
+          "series_key": "age",
           "series_labels": {
-            "zh": "其他",
-            "en": "Other",
-            "ja": "その他",
-            "ko": "기타"
+            "zh": "AGE",
+            "en": "AGE",
+            "ja": "AGE",
+            "ko": "AGE"
           },
           "names": {
             "ja": "HG 1 / 144 ティエルヴァ",
@@ -265762,1158 +267835,6 @@
       ],
       "removed": [],
       "watched": []
-    },
-    {
-      "date": "2026-08-22",
-      "generated_at": "2026-08-21T19:28:08.736Z",
-      "total_before": 8112,
-      "total_after": 8114,
-      "added_count": 2,
-      "changed_count": 25,
-      "removed_count": 0,
-      "watched_count": 2,
-      "premium_bandai_count": 2,
-      "bbx_count": 0,
-      "franchise_counts": {
-        "gundam": 2,
-        "pokemon": 25
-      },
-      "reason_counts": {
-        "new": 2,
-        "image": 25
-      },
-      "interest_tags": [
-        "gundam",
-        "premium_bandai",
-        "seed",
-        "pokemon"
-      ],
-      "watch_tags": [
-        "seed"
-      ],
-      "added": [
-        {
-          "kit_id": "gframe-fapb33",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダム【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G 프레임 FA 데스티니건담【프리미엄 반다이한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam [Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb33/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb34",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダムSpecII[最終決戦イメージカラー]【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达SpecII[最终决战印象配色]【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA 데스티니건담SpecII [최종 결전 이미지 컬러]【프리미엄 반다이 한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam SpecII [Final Battleイメージカラー][Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb34/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "pokemon-kr-122773174",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 Summer has come 티셔츠 (2종)",
-            "zh": "宝可梦商店 Summer has come T恤 (2款)",
-            "ko": "포켓몬 스토어 Summer has come 티셔츠 (2종)",
-            "en": "포켓몬 스토어 Summer has come 티셔츠 (2종)"
-          },
-          "release_date": "2024-09-30",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=122773174"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-115917671",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ポケモン in a dream」 패브릭 포스터 & 전구 SET",
-            "zh": "宝可梦商店 「宝可梦 in a dream」 布艺海报 & 灯串 SET",
-            "ko": "포켓몬 스토어 「포켓몬 in a dream」 패브릭 포스터 & 전구 SET",
-            "en": "포켓몬 스토어 「Pokémon in a dream」 패브릭 포스터 & 전구 SET"
-          },
-          "release_date": "2024-01-09",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=115917671"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-4237",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 52 セレクトシリーズ ギャラドス",
-            "zh": "宝可梦拼装模型收藏 52 精选系列 暴鲤龙",
-            "ko": "포켓몬 프라모 컬렉션 52 셀렉트 시리즈 갸라도스",
-            "en": "Pokémon PLAMO COLLECTION 52 SELECT SERIES Gyarados"
-          },
-          "release_date": null,
-          "price_jpy": 1300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_4237/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5028",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション No.54 セレクトシリーズ グラードン",
-            "zh": "宝可梦拼装模型收藏 No.54 精选系列 固拉多",
-            "ko": "포켓몬 프라모 컬렉션 No.54 셀렉트 시리즈 그란돈",
-            "en": "Pokémon PLAMO COLLECTION No.54 SELECT SERIES Groudon"
-          },
-          "release_date": null,
-          "price_jpy": 1650,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5028/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5411",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 55 セレクトシリーズ ハッサム",
-            "zh": "宝可梦拼装模型收藏 55 精选系列 巨钳螳螂",
-            "ko": "포켓몬 프라모 컬렉션 55 셀렉트 시리즈 핫삼",
-            "en": "Pokémon PLAMO COLLECTION 55 SELECT SERIES Scizor"
-          },
-          "release_date": null,
-          "price_jpy": 1400,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5411/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5467",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 56 セレクトシリーズ マスカーニャ",
-            "zh": "宝可梦拼装模型收藏 56 精选系列 魔幻假面喵",
-            "ko": "포켓몬 프라모 컬렉션 56 셀렉트 시리즈 마스카나",
-            "en": "Pokémon PLAMO COLLECTION 56 SELECT SERIES Meowscarada"
-          },
-          "release_date": null,
-          "price_jpy": 1600,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5467/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5497",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 57 セレクトシリーズ ソウブレイズ",
-            "zh": "宝可梦拼装模型收藏 57 精选系列 苍炎刃鬼",
-            "ko": "포켓몬 프라모 컬렉션 57 셀렉트 시리즈 파라블레이즈",
-            "en": "Pokémon PLAMO COLLECTION 57 SELECT SERIES Ceruledge"
-          },
-          "release_date": null,
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5497/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5568",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 58 セレクトシリーズ グレンアルマ",
-            "zh": "宝可梦拼装模型收藏 58 精选系列 红莲铠骑",
-            "ko": "포켓몬 프라모 컬렉션 58 셀렉트 시리즈 카디나르마",
-            "en": "Pokémon PLAMO COLLECTION 58 SELECT SERIES Armarouge"
-          },
-          "release_date": null,
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5568/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5958",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 59 セレクトシリーズ ミライドン",
-            "zh": "宝可梦拼装模型收藏 59 精选系列 密勒顿",
-            "ko": "포켓몬 프라모 컬렉션 59 셀렉트 시리즈 미라이돈",
-            "en": "Pokémon PLAMO COLLECTION 59 SELECT SERIES Miraidon"
-          },
-          "release_date": null,
-          "price_jpy": 2100,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5958/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5984",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 60 セレクトシリーズ コライドン",
-            "zh": "宝可梦拼装模型收藏 60 精选系列 故勒顿",
-            "ko": "포켓몬 프라모 컬렉션 60 셀렉트 시리즈 코라이돈",
-            "en": "Pokémon PLAMO COLLECTION 60 SELECT SERIES Koraidon"
-          },
-          "release_date": null,
-          "price_jpy": 2100,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5984/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-6780",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 61 セレクトシリーズ メガレックウザ",
-            "zh": "宝可梦拼装模型收藏 61 精选系列 超级烈空坐",
-            "ko": "포켓몬 프라모 컬렉션 61 셀렉트 시리즈 메가레쿠쟈",
-            "en": "Pokémon PLAMO COLLECTION 61 SELECT SERIES Mega Rayquaza"
-          },
-          "release_date": null,
-          "price_jpy": 2700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_6780/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7038",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 62 セレクトシリーズ カイオーガ",
-            "zh": "宝可梦拼装模型收藏 62 精选系列 盖欧卡",
-            "ko": "포켓몬 프라모 컬렉션 62 셀렉트 시리즈 가이오가",
-            "en": "Pokémon PLAMO COLLECTION 62 SELECT SERIES Kyogre"
-          },
-          "release_date": null,
-          "price_jpy": 1800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7038/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5174",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 18 ニャオハ",
-            "zh": "宝可梦拼装模型收藏 快速组装 18 新叶喵",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 18 나오하",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 18 Sprigatito"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5174/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5247",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 19 クワッス",
-            "zh": "宝可梦拼装模型收藏 快速组装 19 润水鸭",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 19 꾸왁스",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 19 Quaxly"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5247/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5372",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 20 ホゲータ",
-            "zh": "宝可梦拼装模型收藏 快速组装 20 呆火鳄",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 20 뜨아거",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 20 Fuecoco"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5372/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5450",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 21 コダック",
-            "zh": "宝可梦拼装模型收藏 快速组装 21 可达鸭",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 21 고라파덕",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 21 Psyduck"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5450/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5555",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 22 パモ",
-            "zh": "宝可梦拼装模型收藏 快速组装 22 布拨",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 22 빠모",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 22 Pawmi"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5555/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5947",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 23 ジラーチ",
-            "zh": "宝可梦拼装模型收藏 快速组装 23 基拉祈",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 23 지라치",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 23 Jirachi"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5947/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-6762",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 24 ピチュー",
-            "zh": "宝可梦拼装模型收藏 快速组装 24 皮丘",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 24 피츄",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 24 Pichu"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_6762/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7010",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 26 サンダース",
-            "zh": "宝可梦拼装模型收藏 快速组装 26 雷伊布",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 26 쥬피썬더",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 26 Jolteon"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7010/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7015",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 27 シャワーズ",
-            "zh": "宝可梦拼装模型收藏 快速组装 27 水伊布",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 27 샤미드",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 27 Vaporeon"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7015/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7120",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 28 ニャース",
-            "zh": "宝可梦拼装模型收藏 快速组装 28 喵喵",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 28 나옹",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 28 Meowth"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7120/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7148",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 29 ヒコザル",
-            "zh": "宝可梦拼装模型收藏 快速组装 29 小火焰猴",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 29 불꽃숭이",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 29 Chimchar"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7148/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5010",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション セレクトシリーズ 黒いレックウザ",
-            "zh": "宝可梦拼装模型收藏 精选系列 黑色烈空坐",
-            "ko": "포켓몬 프라모 컬렉션 셀렉트 시리즈 검은 레쿠쟈",
-            "en": "Pokémon PLAMO COLLECTION SELECT SERIES Black Rayquaza"
-          },
-          "release_date": null,
-          "price_jpy": 1500,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5010/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-4324",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 53 セレクトシリーズ メタグロス",
-            "zh": "宝可梦拼装模型收藏 53 精选系列 巨金怪",
-            "ko": "포켓몬 프라모 컬렉션 53 셀렉트 시리즈 메타그로스",
-            "en": "Pokémon PLAMO COLLECTION 53 SELECT SERIES Metagross"
-          },
-          "release_date": null,
-          "price_jpy": 1300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_4324/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [
-        {
-          "kit_id": "gframe-fapb33",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダム【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G 프레임 FA 데스티니건담【프리미엄 반다이한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam [Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb33/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb34",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダムSpecII[最終決戦イメージカラー]【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达SpecII[最终决战印象配色]【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA 데스티니건담SpecII [최종 결전 이미지 컬러]【프리미엄 반다이 한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam SpecII [Final Battleイメージカラー][Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb34/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        }
-      ]
     }
   ]
 }
