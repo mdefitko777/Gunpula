@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
-  "generated_at": "2026-12-01T09:12:07.486Z",
+  "updated_at": "2026-12-02",
+  "generated_at": "2026-12-02T15:44:12.522Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,5113 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-01T09:11:24.507Z",
+    "generated_at": "2026-12-02T15:43:51.851Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-02",
+      "generated_at": "2026-12-02T15:44:12.522Z",
+      "total_before": 42122,
+      "total_after": 42174,
+      "added_count": 51,
+      "changed_count": 78,
+      "removed_count": 0,
+      "watched_count": 4,
+      "merged_count": 0,
+      "backfilled_count": 1,
+      "renamed_count": 0,
+      "premium_bandai_count": 10,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "armored_core": 2,
+        "gundam": 13,
+        "lego": 60,
+        "pokemon": 8,
+        "fate": 45,
+        "madoka": 1
+      },
+      "reason_counts": {
+        "new": 51,
+        "image": 1,
+        "limited": 45,
+        "source": 9,
+        "series": 2,
+        "price": 1,
+        "name": 5,
+        "product_line": 17,
+        "release": 3
+      },
+      "interest_tags": [
+        "armored_core",
+        "gundam",
+        "seed",
+        "premium_bandai",
+        "lego",
+        "pokemon",
+        "fate",
+        "madoka"
+      ],
+      "watch_tags": [
+        "seed"
+      ],
+      "added": [
+        {
+          "kit_id": "mg-mg-1-100-4580886844623000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
+            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
+            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
+          },
+          "release_date": "2026-12",
+          "price_jpy": 8250,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "lego-42245-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Blue Helicopter",
+            "zh": "Blue Helicopter",
+            "ko": "Blue Helicopter",
+            "en": "Blue Helicopter"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42245-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42250-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "BMW M 1000 RR Motorcycle",
+            "zh": "BMW M 1000 RR Motorcycle",
+            "ko": "BMW M 1000 RR Motorcycle",
+            "en": "BMW M 1000 RR Motorcycle"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42250-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-34103-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Cutelings",
+          "series_key": "lego_cutelings",
+          "series_labels": {
+            "zh": "Cutelings",
+            "en": "Cutelings",
+            "ja": "Cutelings",
+            "ko": "Cutelings"
+          },
+          "names": {
+            "ja": "Charlii – Trendy Cat",
+            "zh": "Charlii – Trendy Cat",
+            "ko": "Charlii – Trendy Cat",
+            "en": "Charlii – Trendy Cat"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/34103-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-67004-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Super Heroes Marvel",
+          "series_key": "lego_super_heroes_marvel",
+          "series_labels": {
+            "zh": "漫威超级英雄",
+            "en": "Super Heroes Marvel",
+            "ja": "Super Heroes Marvel",
+            "ko": "마블 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Epic Battle: Spider-Man vs Green Goblin",
+            "zh": "Epic Battle: Spider-Man vs Green Goblin",
+            "ko": "Epic Battle: Spider-Man vs Green Goblin",
+            "en": "Epic Battle: Spider-Man vs Green Goblin"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/67004-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-60526-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "City",
+          "series_key": "lego_city",
+          "series_labels": {
+            "zh": "城市组",
+            "en": "City",
+            "ja": "City",
+            "ko": "시티"
+          },
+          "names": {
+            "ja": "F1 Alpine & Cadillac Race Cars",
+            "zh": "F1 Alpine & Cadillac Race Cars",
+            "ko": "F1 Alpine & Cadillac Race Cars",
+            "en": "F1 Alpine & Cadillac Race Cars"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/60526-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71055-0",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 2",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Collectible Race Cars Series 2 - Random Box",
+            "zh": "F1 Collectible Race Cars Series 2 - Random Box",
+            "ko": "F1 Collectible Race Cars Series 2 - Random Box",
+            "en": "F1 Collectible Race Cars Series 2 - Random Box"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71055-0/"
+          ]
+        },
+        {
+          "kit_id": "lego-71055-14",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 2",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Collectible Race Cars Series 2 - Sealed Box",
+            "zh": "F1 Collectible Race Cars Series 2 - Sealed Box",
+            "ko": "F1 Collectible Race Cars Series 2 - Sealed Box",
+            "en": "F1 Collectible Race Cars Series 2 - Sealed Box"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71055-14/"
+          ]
+        },
+        {
+          "kit_id": "lego-60530-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "City",
+          "series_key": "lego_city",
+          "series_labels": {
+            "zh": "城市组",
+            "en": "City",
+            "ja": "City",
+            "ko": "시티"
+          },
+          "names": {
+            "ja": "F1 Driver with Mercedes-AMG Race Car",
+            "zh": "F1 Driver with Mercedes-AMG Race Car",
+            "ko": "F1 Driver with Mercedes-AMG Race Car",
+            "en": "F1 Driver with Mercedes-AMG Race Car"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/60530-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-60527-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "City",
+          "series_key": "lego_city",
+          "series_labels": {
+            "zh": "城市组",
+            "en": "City",
+            "ja": "City",
+            "ko": "시티"
+          },
+          "names": {
+            "ja": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars",
+            "zh": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars",
+            "ko": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars",
+            "en": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/60527-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-60528-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "City",
+          "series_key": "lego_city",
+          "series_labels": {
+            "zh": "城市组",
+            "en": "City",
+            "ja": "City",
+            "ko": "시티"
+          },
+          "names": {
+            "ja": "F1 Truck with RB22, VCARB & Haas F1 Race Cars",
+            "zh": "F1 Truck with RB22, VCARB & Haas F1 Race Cars",
+            "ko": "F1 Truck with RB22, VCARB & Haas F1 Race Cars",
+            "en": "F1 Truck with RB22, VCARB & Haas F1 Race Cars"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/60528-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-34101-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Cutelings",
+          "series_key": "lego_cutelings",
+          "series_labels": {
+            "zh": "Cutelings",
+            "en": "Cutelings",
+            "ja": "Cutelings",
+            "ko": "Cutelings"
+          },
+          "names": {
+            "ja": "Melodii - Music Unicorn",
+            "zh": "Melodii - Music Unicorn",
+            "ko": "Melodii - Music Unicorn",
+            "en": "Melodii - Music Unicorn"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/34101-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42249-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Monster Jam Grave Digger Wheelie",
+            "zh": "Monster Jam Grave Digger Wheelie",
+            "ko": "Monster Jam Grave Digger Wheelie",
+            "en": "Monster Jam Grave Digger Wheelie"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42249-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71887-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Oni Demon Mech",
+            "zh": "Oni Demon Mech",
+            "ko": "Oni Demon Mech",
+            "en": "Oni Demon Mech"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71887-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-67002-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Spider-Man",
+          "series_key": "lego_super_heroes_marvel",
+          "series_labels": {
+            "zh": "漫威超级英雄",
+            "en": "Super Heroes Marvel",
+            "ja": "Super Heroes Marvel",
+            "ko": "마블 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Scarlet Spider Mech vs. Lasher",
+            "zh": "Scarlet Spider Mech vs. Lasher",
+            "ko": "Scarlet Spider Mech vs. Lasher",
+            "en": "Scarlet Spider Mech vs. Lasher"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/67002-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-67022-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Super Heroes Marvel",
+          "series_key": "lego_super_heroes_marvel",
+          "series_labels": {
+            "zh": "漫威超级英雄",
+            "en": "Super Heroes Marvel",
+            "ja": "Super Heroes Marvel",
+            "ko": "마블 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Spider-Man 3 Logo",
+            "zh": "Spider-Man 3 Logo",
+            "ko": "Spider-Man 3 Logo",
+            "en": "Spider-Man 3 Logo"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/67022-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-67001-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Spider-Man",
+          "series_key": "lego_super_heroes_marvel",
+          "series_labels": {
+            "zh": "漫威超级英雄",
+            "en": "Super Heroes Marvel",
+            "ja": "Super Heroes Marvel",
+            "ko": "마블 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Spider-Man vs. Demogoblin",
+            "zh": "Spider-Man vs. Demogoblin",
+            "ko": "Spider-Man vs. Demogoblin",
+            "en": "Spider-Man vs. Demogoblin"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/67001-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-34106-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Cutelings",
+          "series_key": "lego_cutelings",
+          "series_labels": {
+            "zh": "Cutelings",
+            "en": "Cutelings",
+            "ja": "Cutelings",
+            "ko": "Cutelings"
+          },
+          "names": {
+            "ja": "Spriinkles - Birthday Party Elephant",
+            "zh": "Spriinkles - Birthday Party Elephant",
+            "ko": "Spriinkles - Birthday Party Elephant",
+            "en": "Spriinkles - Birthday Party Elephant"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/34106-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-34102-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Cutelings",
+          "series_key": "lego_cutelings",
+          "series_labels": {
+            "zh": "Cutelings",
+            "en": "Cutelings",
+            "ja": "Cutelings",
+            "ko": "Cutelings"
+          },
+          "names": {
+            "ja": "Sunnii – Flower Bunny",
+            "zh": "Sunnii – Flower Bunny",
+            "ko": "Sunnii – Flower Bunny",
+            "en": "Sunnii – Flower Bunny"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/34102-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-34104-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Cutelings",
+          "series_key": "lego_cutelings",
+          "series_labels": {
+            "zh": "Cutelings",
+            "en": "Cutelings",
+            "ja": "Cutelings",
+            "ko": "Cutelings"
+          },
+          "names": {
+            "ja": "Swiftii - Adventure Puppy",
+            "zh": "Swiftii - Adventure Puppy",
+            "ko": "Swiftii - Adventure Puppy",
+            "en": "Swiftii - Adventure Puppy"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/34104-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-30758-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Super Mario",
+          "series_key": "lego_super_mario",
+          "series_labels": {
+            "zh": "超级马力欧",
+            "en": "Super Mario",
+            "ja": "Super Mario",
+            "ko": "슈퍼 마리오"
+          },
+          "names": {
+            "ja": "Toad's Pizza Kitchen Mini-Build",
+            "zh": "Toad's Pizza Kitchen Mini-Build",
+            "ko": "Toad's Pizza Kitchen Mini-Build",
+            "en": "Toad's Pizza Kitchen Mini-Build"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/30758-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-34105-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Cutelings",
+          "series_key": "lego_cutelings",
+          "series_labels": {
+            "zh": "Cutelings",
+            "en": "Cutelings",
+            "ja": "Cutelings",
+            "ko": "Cutelings"
+          },
+          "names": {
+            "ja": "Yummii - Picnic Panda",
+            "zh": "Yummii - Picnic Panda",
+            "ko": "Yummii - Picnic Panda",
+            "en": "Yummii - Picnic Panda"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/34105-1/"
+          ]
+        },
+        {
+          "kit_id": "academy-2208",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_FIGURE",
+          "subline": "완구",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
+            "zh": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
+            "ko": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
+            "en": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2208"
+          ]
+        },
+        {
+          "kit_id": "academy-2207",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_FIGURE",
+          "subline": "완구",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
+            "zh": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
+            "ko": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
+            "en": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2207"
+          ]
+        },
+        {
+          "kit_id": "academy-2209",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_FIGURE",
+          "subline": "완구",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
+            "zh": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
+            "ko": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
+            "en": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2209"
+          ]
+        },
+        {
+          "kit_id": "academy-2206",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_FIGURE",
+          "subline": "완구",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
+            "zh": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
+            "ko": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
+            "en": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2206"
+          ]
+        },
+        {
+          "kit_id": "ac30mm-4580886844517000",
+          "change_type": "added",
+          "franchise": "armored_core",
+          "grade_code": "AC30MM",
+          "subline": "30MM Armored Core VI",
+          "series_key": "armored_core",
+          "series_labels": {
+            "zh": "AC",
+            "en": "Armored Core",
+            "ja": "AC",
+            "ko": "AC"
+          },
+          "names": {
+            "ja": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス",
+            "zh": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス",
+            "ko": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス",
+            "en": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス"
+          },
+          "release_date": "2026-11-28",
+          "price_jpy": 4180,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "armored_core"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844517000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=ARMORED%20CORE&category=2"
+          ]
+        },
+        {
+          "kit_id": "ac30mm-4580886844579000",
+          "change_type": "added",
+          "franchise": "armored_core",
+          "grade_code": "AC30MM",
+          "subline": "30MM Armored Core Option Parts",
+          "series_key": "armored_core",
+          "series_labels": {
+            "zh": "AC",
+            "en": "Armored Core",
+            "ja": "AC",
+            "ko": "AC"
+          },
+          "names": {
+            "ja": "30MM オプションパーツセット ARMORED CORE VI FIRES OF RUBICON WEAPON SET 08",
+            "zh": "30MM 配件包 ARMORED CORE VI FIRES OF RUBICON WEAPON SET 08",
+            "ko": "30MM 옵션 파츠 세트 ARMORED CORE VI FIRES OF RUBICON WEAPON SET 08",
+            "en": "30MM Option Parts Set ARMORED CORE VI FIRES OF RUBICON WEAPON SET 08"
+          },
+          "release_date": "2026-11-28",
+          "price_jpy": 2035,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "armored_core"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844579000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=ARMORED%20CORE&category=2"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4580886844555000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "x",
+          "series_labels": {
+            "zh": "X",
+            "en": "X",
+            "ja": "X",
+            "ko": "X"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ガンダムアシュタロン",
+            "zh": "HG 1 / 144 阿斯塔隆高达",
+            "ko": "HG 1/144 건담アシュタロン",
+            "en": "HG 1 / 144 Gundamアシュタロン"
+          },
+          "release_date": "2026-11-28",
+          "price_jpy": 3960,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000261225/"
+          ]
+        },
+        {
+          "kit_id": "lego-16445-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "250pc Jigsaw in Tin",
+            "zh": "250pc Jigsaw in Tin",
+            "ko": "250pc Jigsaw in Tin",
+            "en": "250pc Jigsaw in Tin"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16445-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-53886-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Key Chain",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "AirTag Holder 2 x 2 Square (All Colors)",
+            "zh": "AirTag Holder 2 x 2 Square (All Colors)",
+            "ko": "AirTag Holder 2 x 2 Square (All Colors)",
+            "en": "AirTag Holder 2 x 2 Square (All Colors)"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/53886-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-pp16437legmvn-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Blue Astronaut Minifigure Light",
+            "zh": "Blue Astronaut Minifigure Light",
+            "ko": "Blue Astronaut Minifigure Light",
+            "en": "Blue Astronaut Minifigure Light"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/PP16437LEGMVN-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16586-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Bottle Buddy",
+            "zh": "Bottle Buddy",
+            "ko": "Bottle Buddy",
+            "en": "Bottle Buddy"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16586-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16763-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Brick 2 x 2 Water Bottle",
+            "zh": "Brick 2 x 2 Water Bottle",
+            "ko": "Brick 2 x 2 Water Bottle",
+            "en": "Brick 2 x 2 Water Bottle"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16763-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16593-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Brick Mug",
+            "zh": "Brick Mug",
+            "ko": "Brick Mug",
+            "en": "Brick Mug"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16593-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16775-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Storage",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Chest Money Box",
+            "zh": "Chest Money Box",
+            "ko": "Chest Money Box",
+            "en": "Chest Money Box"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16775-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16584-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Drinkware Decals",
+            "zh": "Drinkware Decals",
+            "ko": "Drinkware Decals",
+            "en": "Drinkware Decals"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16584-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-53880-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Stationery and Office Supplies",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Easter Coloring Creativity Set",
+            "zh": "Easter Coloring Creativity 套装",
+            "ko": "Easter Coloring Creativity 세트",
+            "en": "Easter Coloring Creativity Set"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/53880-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16819-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Eat. Sleep. Build. Repeat. Mug",
+            "zh": "Eat. Sleep. Build. Repeat. Mug",
+            "ko": "Eat. Sleep. Build. Repeat. Mug",
+            "en": "Eat. Sleep. Build. Repeat. Mug"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16819-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-reindeer-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Pick A Model",
+          "series_key": "lego_lego_brand_store",
+          "series_labels": {
+            "zh": "乐高品牌零售店",
+            "en": "LEGO Brand Store",
+            "ja": "LEGO Brand Store",
+            "ko": "레고 스토어"
+          },
+          "names": {
+            "ja": "Festive Reindeer",
+            "zh": "Festive Reindeer",
+            "ko": "Festive Reindeer",
+            "en": "Festive Reindeer"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/REINDEER-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16653-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Flower Clip Light",
+            "zh": "Flower Clip Light",
+            "ko": "Flower Clip Light",
+            "en": "Flower Clip Light"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16653-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16761-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Fridge Magnets",
+            "zh": "Fridge Magnets",
+            "ko": "Fridge Magnets",
+            "en": "Fridge Magnets"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16761-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16585-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Heat Change Mug",
+            "zh": "Heat Change Mug",
+            "ko": "Heat Change Mug",
+            "en": "Heat Change Mug"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16585-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-54024-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Stationery and Office Supplies",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Marker (All Colors)",
+            "zh": "Marker (All Colors)",
+            "ko": "Marker (All Colors)",
+            "en": "Marker (All Colors)"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/54024-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16582-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Metal Water Bottle",
+            "zh": "Metal Water Bottle",
+            "ko": "Metal Water Bottle",
+            "en": "Metal Water Bottle"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16582-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16587-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Minifigure Head Mug",
+            "zh": "Minifigure Head Mug",
+            "ko": "Minifigure Head Mug",
+            "en": "Minifigure Head Mug"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16587-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-pp16438legmvn-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Minifigure Light",
+            "zh": "Minifigure Light",
+            "ko": "Minifigure Light",
+            "en": "Minifigure Light"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/PP16438LEGMVN-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16571-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Minifigure Match Up",
+            "zh": "Minifigure Match Up",
+            "ko": "Minifigure Match Up",
+            "en": "Minifigure Match Up"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16571-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16444-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Playing Cards in Tin",
+            "zh": "Playing Cards in Tin",
+            "ko": "Playing Cards in Tin",
+            "en": "Playing Cards in Tin"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16444-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16776-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Posable Minifigure Light",
+            "zh": "Posable Minifigure Light",
+            "ko": "Posable Minifigure Light",
+            "en": "Posable Minifigure Light"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16776-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-16760-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Set of 8 Coasters",
+            "zh": "套装 of 8 Coasters",
+            "ko": "세트 of 8 Coasters",
+            "en": "Set of 8 Coasters"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/16760-1/"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "hg-hg-1-144-4573102672636000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ゲルググメナース",
+            "zh": "HG 1 / 144 勇士险兆",
+            "ko": "HG 1/144 겔구그 메나스",
+            "en": "ＨＧ 1 / 144 Gelgoogメナース"
+          },
+          "release_date": "2024-10",
+          "price_jpy": 3190,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102672636000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262283/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102671868000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ギャンシュトローム(ヒルダ・ハーケン専用機)",
+            "zh": "HG 1 / 144 强人·激流(希尔达·哈肯专用机)",
+            "ko": "HG 1/144 걍 슈트롬(힐다 하켄 전용기)",
+            "en": "ＨＧ 1 / 144 ギャンシュトローム(ヒルダ ハーケンCustom機)"
+          },
+          "release_date": "2024-08",
+          "price_jpy": 3190,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671868000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262284/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102671844000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ブラックナイトスコードルドラ リデラード機&ダニエル機&リュー機 セット",
+            "zh": "HG 1 / 144 黑骑士小队 楼陀罗 利德拉德机&丹尼尔机&刘机 套装",
+            "ko": "HG 1/144 블랙 나이트 스쿼드 루드라 리데라드기 & 다니엘기 & 류기 세트",
+            "en": "ＨＧ 1 / 144 ブラックナイトスコードルドラ リデラード機&ダニエル機&リュー機 Set"
+          },
+          "release_date": "2024-07",
+          "price_jpy": 8910,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671844000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262282/"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemmdrepkqw",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 鹿目圆 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 카나메 마도카 논스케일 피규어",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア"
+          },
+          "release_date": "2027-08",
+          "price_jpy": 8800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp",
+            "good_smile_madoka_global"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemMDrePKqw.html",
+            "https://www.claynel.jp/products/?item_id=12405"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos03",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A3ポスター",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A3海报",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A3 포스터",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A3ポスター"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos03.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos04",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A4クリアファイル",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A4文件夹",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A4 클리어 파일",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- A4クリアファイル"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos04.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos02",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- B2タペストリー",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- B2挂画",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- B2 태피스트리",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- B2タペストリー"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 3000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos02.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos05",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- アクリルブロック",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 亚克力砖",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 아크릴 블록",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- アクリルブロック"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 3000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos05.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos21",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- オペラグラス",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 观剧镜",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 오페라글라스",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- オペラグラス"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 6600,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos21.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos28",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- スケルトンオルゴール（全2種）",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 透明音乐盒(全2种)",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 스켈레톤 오르골(전 2종)",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- スケルトンオルゴール (全2種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 3300,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos28.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos06",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- デスクラバーマット",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 桌面橡胶垫",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 데스크 러버 매트",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- デスクラバーマット"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 3500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos06.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos08",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- トートバッグ",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 托特包",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 토트백",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- トートバッグ"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 3500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos08.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos18",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ハンカチーフ",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 手帕",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 손수건",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ハンカチーフ"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos18.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos01",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- パンフレット",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 场刊",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 팸플릿",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- パンフレット"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 3500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos01.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos16",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ピックアップアクリルマスコット（全7種）",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 精选亚克力挂件(全7种)",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 픽업 아크릴 마스코트(전 7종)",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ピックアップアクリルマスコット (全7種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos16.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos20",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- プレミアムチケットホルダー",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 高级票夹",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 프리미엄 티켓 홀더",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- プレミアムチケットホルダー"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 3000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos20.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos19",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- マグカップ",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 马克杯",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 머그컵",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- マグカップ"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 2200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos19.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos13",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ランダムアクリルチャーム（全17種）",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 随机亚克力挂件(全17种)",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 랜덤 아크릴 참(전 17종)",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ランダムアクリルチャーム (全17種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 700,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos13.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos15",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ランダムアクリルブロック（全9種）",
+            "zh": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 随机亚克力砖(全9种)",
+            "ko": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- 랜덤 아크릴 블록(전 9종)",
+            "en": "FGO THE DRAMALOGUE -Cosmos in the Lostbelt- ランダムアクリルブロック (全9種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos15.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos26",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "イベントビジュアル キャラファイングラフ",
+            "zh": "活动视觉图 高级复制画",
+            "ko": "이벤트 비주얼 캐라파인 그래프",
+            "en": "イベントビジュアル キャラファイングラフ"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 15000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos26.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos22",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "カルデアス スマホリング",
+            "zh": "迦勒底亚斯 手机指环",
+            "ko": "칼데아스 스마트폰 링",
+            "en": "カルデアス スマホリング"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos22.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos11",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "ゲームスチルポストカードセット",
+            "zh": "游戏截图明信片套装",
+            "ko": "게임 스틸 엽서 세트",
+            "en": "ゲームスチルポストカードSet"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos11.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos23",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "フォイルバックアクリルスタンド（全9種）",
+            "zh": "箔底亚克力立牌(全9种)",
+            "ko": "포일백 아크릴 스탠드 (전 9종)",
+            "en": "フォイルバックアクリルスタンド (全9種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos23.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos14",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "フレームマグネット（全15種）",
+            "zh": "相框磁贴(全15种)",
+            "ko": "프레임 마그넷 (전 15종)",
+            "en": "フレームマグネット (全15種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos14.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos09",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "メタルチャーム",
+            "zh": "金属挂件",
+            "ko": "메탈 참",
+            "en": "メタルチャーム"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos09.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos25",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "ランダムマグネット（全9種）",
+            "zh": "随机磁贴(全9种)",
+            "ko": "랜덤 마그넷 (전 9종)",
+            "en": "ランダムマグネット (全9種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos25.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos12",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "ランダムミニキャンバスアート（全8種）",
+            "zh": "随机迷你帆布画(全8种)",
+            "ko": "랜덤 미니 캔버스 아트 (전 8종)",
+            "en": "ランダムミニキャンバスアート (全8種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 900,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos12.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos07",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "ロングスリーブTシャツ（全3サイズ）",
+            "zh": "长袖T恤(全3尺码)",
+            "ko": "롱 슬리브 티셔츠 (전 3사이즈)",
+            "en": "ロングスリーブTシャツ (全3サイズ)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 5000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos07.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos24",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "紙ジャケット付きCD風コースター（全9種）",
+            "zh": "附纸套CD风杯垫(全9种)",
+            "ko": "종이 재킷 포함 CD풍 코스터 (전 9종)",
+            "en": "紙ジャケット付きCD風コースター (全9種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos24.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos27",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "終章ED キャラファイングラフ（全15種）",
+            "zh": "终章ED 高级复制画(全15种)",
+            "ko": "종장 ED 캐라파인 그래프 (전 15종)",
+            "en": "終章ED キャラファイングラフ (全15種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 9000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos27.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos10",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "台本風ノートブック",
+            "zh": "剧本风笔记本",
+            "ko": "대본풍 노트북",
+            "en": "台本風ノートブック"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 1200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos10.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsolktwos17",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "第2部終章 ランダム名言ステッカー（5枚入り／全50種）",
+            "zh": "第2部终章 随机名言贴纸(5张装/全50种)",
+            "ko": "제2부 종장 랜덤 명언 스티커 (5장 들이/전 50종)",
+            "en": "第2部終章 ランダム名言ステッカー (5枚入り／全50種)"
+          },
+          "release_date": "2027-06",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSOlktwos17.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsvfllaay02",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "スカジャン Fate / Grand Order Faith and Flame [4size]",
+            "zh": "横须贺夹克 Fate / Grand Order Faith and Flame [4size]",
+            "ko": "스카잔 Fate/Grand Order Faith and Flame [4size]",
+            "en": "スカジャン Fate / Grand Order Faith and Flame [4size]"
+          },
+          "release_date": "2027-04",
+          "price_jpy": 35000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSvfLLAay02.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemsvfllaay01",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "スカジャン Fate / Grand Order Paladin of Chaldea [4size]",
+            "zh": "横须贺夹克 Fate / Grand Order Paladin of Chaldea [4size]",
+            "ko": "스카잔 Fate/Grand Order Paladin of Chaldea [4size]",
+            "en": "スカジャン Fate / Grand Order Paladin of Chaldea [4size]"
+          },
+          "release_date": "2027-04",
+          "price_jpy": 35000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemSvfLLAay01.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemuwkxfuqf",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_strange_fake",
+          "series_labels": {
+            "zh": "strange Fake",
+            "en": "strange Fake",
+            "ja": "strange Fake",
+            "ko": "strange Fake"
+          },
+          "names": {
+            "ja": "ビルディバイド -ブライト- ブースターパック TVアニメ『Fate / strange Fake』",
+            "zh": "Build Divide -Bright- 补充包 TV动画『Fate / strange Fake』",
+            "ko": "빌디바이드 -브라이트- 부스터 팩 TV 애니메이션『Fate/strange Fake』",
+            "en": "ビルディバイド -ブライト- ブースターパック TVアニメ『Fate / strange Fake』"
+          },
+          "release_date": "2027-02-26",
+          "price_jpy": 6400,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemUWkxFuqf.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe03",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "AGF2026 Fate / Grand Order A4クリアファイル（全6種）",
+            "zh": "AGF2026 Fate / Grand Order A4文件夹(全6种)",
+            "ko": "AGF2026 Fate/Grand Order A4 클리어 파일(전 6종)",
+            "en": "AGF2026 Fate / Grand Order A4クリアファイル (全6種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe03.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe01",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "AGF2026 Fate / Grand Order アクリルスタンド（全5種）",
+            "zh": "AGF2026 Fate / Grand Order 亚克力立牌(全5种)",
+            "ko": "AGF2026 Fate/Grand Order 아크릴 스탠드(전 5종)",
+            "en": "AGF2026 Fate / Grand Order アクリルスタンド (全5種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 1400,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe01.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe04",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "AGF2026 Fate / Grand Order ランダムクリアカード（全6種）",
+            "zh": "AGF2026 Fate / Grand Order 随机透明卡(全6种)",
+            "ko": "AGF2026 Fate/Grand Order 랜덤 클리어 카드(전 6종)",
+            "en": "AGF2026 Fate / Grand Order ランダムクリアカード (全6種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 400,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe04.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe09",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order 【復刻】コマンドカードリストバンド（全3種）",
+            "zh": "Fate / Grand Order 【复刻】指令卡腕带(全3种)",
+            "ko": "Fate/Grand Order 【복각】 커맨드 카드 리스트밴드(전 3종)",
+            "en": "Fate / Grand Order [復刻]コマンドカードリストバンド (全3種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 1500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe09.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe13",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order CBC2026 アクリルボード（全10種）",
+            "zh": "Fate / Grand Order CBC2026 亚克力板(全10种)",
+            "ko": "Fate/Grand Order CBC2026 아크릴 보드(전 10종)",
+            "en": "Fate / Grand Order CBC2026 アクリルボード (全10種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 2500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe13.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe10",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order CBC2026 クリアファイルセット（全5種）",
+            "zh": "Fate / Grand Order CBC2026 文件夹套装(全5种)",
+            "ko": "Fate/Grand Order CBC2026 클리어 파일 세트(전 5종)",
+            "en": "Fate / Grand Order CBC2026 クリアファイルSet (全5種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 1000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe10.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe12",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order CBC2026 ポートレイトコレクション（全31種）",
+            "zh": "Fate / Grand Order CBC2026 立绘卡收藏(全31种)",
+            "ko": "Fate/Grand Order CBC2026 포트레이트 컬렉션(전 31종)",
+            "en": "Fate / Grand Order CBC2026 ポートレイトコレクション (全31種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 300,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe12.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe11",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order CBC2026 ランダム缶バッジ（全31種）",
+            "zh": "Fate / Grand Order CBC2026 随机吧唧(全31种)",
+            "ko": "Fate/Grand Order CBC2026 랜덤 캔배지(전 31종)",
+            "en": "Fate / Grand Order CBC2026 ランダム缶バッジ (全31種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 400,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe11.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe08",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order バックステージパス風ステッカー",
+            "zh": "Fate / Grand Order 后台通行证风贴纸",
+            "ko": "Fate/Grand Order 백스테이지 패스풍 스티커",
+            "en": "Fate / Grand Order バックステージパス風ステッカー"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe08.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe06",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order バンドTシャツ",
+            "zh": "Fate / Grand Order 乐队T恤",
+            "ko": "Fate/Grand Order 밴드 티셔츠",
+            "en": "Fate / Grand Order バンドTシャツ"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 3500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe06.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe02",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order ピック型チャーム（全5種）",
+            "zh": "Fate / Grand Order 拨片造型挂件(全5种)",
+            "ko": "Fate/Grand Order 피크형 참 (전 5종)",
+            "en": "Fate / Grand Order ピック型チャーム (全5種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 600,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe02.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe07",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order マフラータオル",
+            "zh": "Fate / Grand Order 应援毛巾",
+            "ko": "Fate/Grand Order 머플러 타월",
+            "en": "Fate / Grand Order マフラータオル"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 2500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe07.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemgcgwbvpe05",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Fate / Grand Order ランダム缶バッジ（全5種）",
+            "zh": "Fate / Grand Order 随机吧唧(全5种)",
+            "ko": "Fate/Grand Order 랜덤 캔배지 (전 5종)",
+            "en": "Fate / Grand Order ランダム缶バッジ (全5種)"
+          },
+          "release_date": "2027-02",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "limited"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemGcGWBVpe05.html"
+          ]
+        },
+        {
+          "kit_id": "banpresto-2847582",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PRIZE",
+          "subline": "バンプレスト景品",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケットモンスター いろんなおかおぬいぐるみ～ニャース・ヌメラ～",
+            "zh": "宝可梦 いろんなおかお毛绒玩偶~喵喵·黏黏宝~",
+            "ko": "ポケットモンスター いろんなおかおぬいぐるみ~ニャース・ヌメラ~",
+            "en": "ポケットモンスター いろんなおかおぬいぐるみ - ニャース ヌメラ -"
+          },
+          "release_date": "2026-12-24",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "release"
+          ],
+          "source_ids": [
+            "banpresto_prize_jp"
+          ],
+          "source_urls": [
+            "https://bsp-prize.jp/item/2847582/"
+          ]
+        },
+        {
+          "kit_id": "banpresto-2842093",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PRIZE",
+          "subline": "バンプレスト景品",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケットモンスター カラーセレクションぬいぐるみ white～トサキント・トゲチック・クマシュン～",
+            "zh": "宝可梦 色彩精选毛绒玩偶 white~角金鱼·波克基古·喷嚏熊~",
+            "ko": "ポケットモンスター カラーセレクションぬいぐるみ white~トサキント・トゲチック・クマシュン~",
+            "en": "ポケットモンスター カラーセレクションぬいぐるみ white - トサキント トゲチック クマシュン -"
+          },
+          "release_date": "2026-12-24",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "release"
+          ],
+          "source_ids": [
+            "banpresto_prize_jp"
+          ],
+          "source_urls": [
+            "https://bsp-prize.jp/item/2842093/"
+          ]
+        },
+        {
+          "kit_id": "banpresto-2645839",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PRIZE",
+          "subline": "バンプレスト景品",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケットモンスター めちゃもふぐっとぬいぐるみ～コイキング～",
+            "zh": "宝可梦 超蓬松毛绒玩偶~鲤鱼王~",
+            "ko": "ポケットモンスター めちゃもふぐっとぬいぐるみ~コイキング~",
+            "en": "ポケットモンスター めちゃもふぐっとぬいぐるみ - コイキング -"
+          },
+          "release_date": "2026-12-24",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "release"
+          ],
+          "source_ids": [
+            "banpresto_prize_jp"
+          ],
+          "source_urls": [
+            "https://bsp-prize.jp/item/2645839/"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-f90iiiy-x-4573102692108000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "f91",
+          "series_labels": {
+            "zh": "F91",
+            "en": "F91",
+            "ja": "F91",
+            "ko": "F91"
+          },
+          "names": {
+            "ja": "MG 1 / 100 F90IIIY クラスターガンダム用 ミッションパック Xタイプ",
+            "zh": "MG 1 / 100 F90IIIY 集群高达用 任务背包 X型",
+            "ko": "MG 1/100 F90IIIY 클러스터 건담용 미션 팩 X타입",
+            "en": "MG 1 / 100 F90IIIY クラスターGundam用 ミッションパック Xタイプ"
+          },
+          "release_date": "2026-03",
+          "price_jpy": 3850,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102692108000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262296/"
+          ]
+        },
+        {
+          "kit_id": "pgu-pg-unleashed-1-60-4573102691910000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "PGU",
+          "subline": "PG Unleashed",
+          "series_key": "cca",
+          "series_labels": {
+            "zh": "逆夏",
+            "en": "CCA",
+            "ja": "逆シャア",
+            "ko": "역샤아"
+          },
+          "names": {
+            "ja": "PG UNLEASHED 1 / 60 νガンダム",
+            "zh": "PG UNLEASHED 1 / 60 ν高达",
+            "ko": "PG UNLEASHED 1/60 ν건담",
+            "en": "PG UNLEASHED 1 / 60 νGundam"
+          },
+          "release_date": "2026-01-31",
+          "price_jpy": 66000,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102691910000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262291/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-7-4573102692085000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "msv",
+          "series_labels": {
+            "zh": "MSV",
+            "en": "MSV",
+            "ja": "MSV",
+            "ko": "MSV"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ガンダム7号機",
+            "zh": "HG 1 / 144 高达7号机",
+            "ko": "HG 1/144 건담 7호기",
+            "en": "HG 1 / 144 Gundam 7号機"
+          },
+          "release_date": "2025-12",
+          "price_jpy": 2200,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102692085000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262173/"
+          ]
+        },
+        {
+          "kit_id": "tamashii-15316",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂 ver. A.N.I.M.E.",
+          "series_key": "zeta",
+          "series_labels": {
+            "zh": "Z",
+            "en": "Z",
+            "ja": "Z",
+            "ko": "Z"
+          },
+          "names": {
+            "ja": "RX-77-3 ガンキャノン重装型 ver. A.N.I.M.E. ～ジャブロー基地仕様～",
+            "zh": "RX-77-3 钢加农重装型 ver. A.N.I.M.E. ~贾布罗基地样式~",
+            "ko": "RX-77-3 건캐논 중장형 ver. A.N.I.M.E. ~자브로 기지 사양~",
+            "en": "RX-77-3 ガンキャノン重装型 ver. A.N.I.M.E. - ジャブロー基地Type -"
+          },
+          "release_date": "2025-08",
+          "price_jpy": 9350,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15316/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000255657",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 レオン",
+            "zh": "HG 1 / 144 雷昂",
+            "ko": "HG 1/144 레온",
+            "en": "ＨＧ 1 / 144 レオン"
+          },
+          "release_date": "2025-06",
+          "price_jpy": 2640,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "p_bandai_wayback",
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102686060000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000258903/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-6",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Alpine",
+            "zh": "Alpine",
+            "ko": "Alpine",
+            "en": "Alpine"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-6/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-5",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Aston Martin",
+            "zh": "Aston Martin",
+            "ko": "Aston Martin",
+            "en": "Aston Martin"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-5/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-11",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 ACADEMY",
+            "zh": "F1 ACADEMY",
+            "ko": "F1 ACADEMY",
+            "en": "F1 ACADEMY"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-11/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-12",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Car",
+            "zh": "F1 Car",
+            "ko": "F1 Car",
+            "en": "F1 Car"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-12/"
+          ]
+        },
+        {
+          "kit_id": "lego-66796-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Collectible Race Car Series 1 - 6 Pack",
+            "zh": "F1 Collectible Race Car Series 1 - 6 Pack",
+            "ko": "F1 Collectible Race Car Series 1 - 6 Pack",
+            "en": "F1 Collectible Race Car Series 1 - 6 Pack"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name",
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/66796-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-13",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Collectible Race Car Series 1 - Complete - All Sets",
+            "zh": "F1 Collectible Race Car Series 1 - Complete - All Sets",
+            "ko": "F1 Collectible Race Car Series 1 - Complete - All Sets",
+            "en": "F1 Collectible Race Car Series 1 - Complete - All Sets"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name",
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-13/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-0",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Collectible Race Car Series 1 - Random Box",
+            "zh": "F1 Collectible Race Car Series 1 - Random Box",
+            "ko": "F1 Collectible Race Car Series 1 - Random Box",
+            "en": "F1 Collectible Race Car Series 1 - Random Box"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name",
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-0/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-14",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Collectible Race Car Series 1 - Sealed Box",
+            "zh": "F1 Collectible Race Car Series 1 - Sealed Box",
+            "ko": "F1 Collectible Race Car Series 1 - Sealed Box",
+            "en": "F1 Collectible Race Car Series 1 - Sealed Box"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name",
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-14/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-15",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "F1 Collectible Race Car Series 1 - Tower Box",
+            "zh": "F1 Collectible Race Car Series 1 - Tower Box",
+            "ko": "F1 Collectible Race Car Series 1 - Tower Box",
+            "en": "F1 Collectible Race Car Series 1 - Tower Box"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name",
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-15/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-3",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Ferrari",
+            "zh": "Ferrari",
+            "ko": "Ferrari",
+            "en": "Ferrari"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-3/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-10",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Haas",
+            "zh": "Haas",
+            "ko": "Haas",
+            "en": "Haas"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-10/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-4",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "McLaren",
+            "zh": "McLaren",
+            "ko": "McLaren",
+            "en": "McLaren"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-4/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-2",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Mercedes-AMG",
+            "zh": "Mercedes-AMG",
+            "ko": "Mercedes-AMG",
+            "en": "Mercedes-AMG"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-2/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "RB20",
+            "zh": "RB20",
+            "ko": "RB20",
+            "en": "RB20"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-9",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Sauber",
+            "zh": "Sauber",
+            "ko": "Sauber",
+            "en": "Sauber"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-9/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-8",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "VCARB",
+            "zh": "VCARB",
+            "ko": "VCARB",
+            "en": "VCARB"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-8/"
+          ]
+        },
+        {
+          "kit_id": "lego-71049-7",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Formula 1 Series 1",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Williams",
+            "zh": "Williams",
+            "ko": "Williams",
+            "en": "Williams"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71049-7/"
+          ]
+        },
+        {
+          "kit_id": "pbandai-wb-1000255653",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "witch",
+          "series_labels": {
+            "zh": "水星",
+            "en": "Witch",
+            "ja": "水星",
+            "ko": "수성"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ガンダムルブリスアノクタ",
+            "zh": "HG 1 / 144 魔灵高达·阿诺克塔",
+            "ko": "HG 1/144 건담 루브리스 아노크타",
+            "en": "ＨＧ 1 / 144 Gundamルブリスアノクタ"
+          },
+          "release_date": "2023-12",
+          "price_jpy": 2090,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "p_bandai_wayback",
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102660268000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000258887/"
+          ]
+        },
+        {
+          "kit_id": "tamashii-14523",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "SH_FIGUARTS",
+          "subline": "S.H.Figuarts",
+          "series_key": "witch",
+          "series_labels": {
+            "zh": "水星",
+            "en": "Witch",
+            "ja": "水星",
+            "ko": "수성"
+          },
+          "names": {
+            "ja": "スレッタ・マーキュリー (一般制服Ver.)＆オプションセット",
+            "zh": "斯莱塔·墨丘利 (一般制服Ver.)&配件包",
+            "ko": "슬레타 머큐리 (일반 교복 Ver.) & 옵션 세트",
+            "en": "スレッタ マーキュリー (一般制服Ver.)＆Option Set"
+          },
+          "release_date": "2023-12",
+          "price_jpy": 9350,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/14523/",
+            "https://tamashiiweb.com/item_brand/shfiguarts/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4-4573102595591000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "uc_side",
+          "series_labels": {
+            "zh": "UC外传",
+            "en": "UC Side Story",
+            "ja": "UC外伝",
+            "ko": "UC 외전"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ガンダム４号機",
+            "zh": "HG 1 / 144 高达4号机",
+            "ko": "HG 1/144 건담 4호기",
+            "en": "ＨＧ 1 / 144 Gundam４号機"
+          },
+          "release_date": "2020-05",
+          "price_jpy": 2750,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "price"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102595591000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810075318",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ ぽこ あ ポケモン コレクション モジャンボ（はかせ）",
+            "zh": "宝可梦 Moncolle 小手办 Pokopia 收藏 巨蔓藤(博士)",
+            "ko": "몬콜레 포코 아 포켓몬 컬렉션 덩쿠림보 (박사)",
+            "en": "モンコレ ぽこ あ Pokemon コレクション モジャンボ (はかせ)"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810075318.html",
+            "https://academy.co.kr/product/detail.html?product_no=2149"
+          ]
+        },
+        {
+          "kit_id": "aniplex-fate-itemcvhbvles",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "聖晶石販売ページ",
+            "zh": "圣晶石贩卖页面",
+            "ko": "성정석 판매 페이지",
+            "en": "聖晶石販売ページ"
+          },
+          "release_date": null,
+          "price_jpy": 1520,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemCVhbvlES.html"
+          ]
+        }
+      ],
+      "removed": [],
+      "watched": [
+        {
+          "kit_id": "mg-mg-1-100-4580886844623000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
+            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
+            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
+          },
+          "release_date": "2026-12",
+          "price_jpy": 8250,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102672636000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ゲルググメナース",
+            "zh": "HG 1 / 144 勇士险兆",
+            "ko": "HG 1/144 겔구그 메나스",
+            "en": "ＨＧ 1 / 144 Gelgoogメナース"
+          },
+          "release_date": "2024-10",
+          "price_jpy": 3190,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102672636000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262283/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102671868000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ギャンシュトローム(ヒルダ・ハーケン専用機)",
+            "zh": "HG 1 / 144 强人·激流(希尔达·哈肯专用机)",
+            "ko": "HG 1/144 걍 슈트롬(힐다 하켄 전용기)",
+            "en": "ＨＧ 1 / 144 ギャンシュトローム(ヒルダ ハーケンCustom機)"
+          },
+          "release_date": "2024-08",
+          "price_jpy": 3190,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671868000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262284/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102671844000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ブラックナイトスコードルドラ リデラード機&ダニエル機&リュー機 セット",
+            "zh": "HG 1 / 144 黑骑士小队 楼陀罗 利德拉德机&丹尼尔机&刘机 套装",
+            "ko": "HG 1/144 블랙 나이트 스쿼드 루드라 리데라드기 & 다니엘기 & 류기 세트",
+            "en": "ＨＧ 1 / 144 ブラックナイトスコードルドラ リデラード機&ダニエル機&リュー機 Set"
+          },
+          "release_date": "2024-07",
+          "price_jpy": 8910,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671844000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262282/"
+          ]
+        }
+      ],
+      "merged": [],
+      "backfilled": [
+        {
+          "kit_id": "aniplex-fate-itemzofuftqg",
+          "change_type": "added",
+          "franchise": "fate",
+          "grade_code": "FATE_GOODS",
+          "subline": "Aniplex+",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "劇場版『Fate / Grand Order -神聖円卓領域キャメロット-』 CAFE&DINER デフォルメイラスト コレクション缶バッジ",
+            "zh": "剧场版『Fate / Grand Order -神圣圆桌领域卡美洛-』 CAFE&DINER Q版插画 收藏吧唧",
+            "ko": "극장판『Fate/Grand Order -신성원탁영역 카멜롯-』CAFE&DINER 데포르메 일러스트 컬렉션 캔배지",
+            "en": "劇場版『Fate / Grand Order -神聖円卓領域キャメロット-』 CAFE&DINER デフォルメイラスト コレクション缶バッジ"
+          },
+          "release_date": "2021-05",
+          "price_jpy": 400,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "aniplex_plus_fate_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemzOFuFTqG.html"
+          ]
+        }
+      ],
+      "renamed": []
+    },
     {
       "date": "2026-12-01",
       "generated_at": "2026-12-01T09:12:07.486Z",
@@ -269006,26 +274108,6 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-08-24",
-      "generated_at": "2026-08-23T19:19:14.784Z",
-      "total_before": 8115,
-      "total_after": 8115,
-      "added_count": 0,
-      "changed_count": 0,
-      "removed_count": 0,
-      "watched_count": 0,
-      "premium_bandai_count": 0,
-      "bbx_count": 0,
-      "franchise_counts": {},
-      "reason_counts": {},
-      "interest_tags": [],
-      "watch_tags": [],
-      "added": [],
-      "changed": [],
-      "removed": [],
-      "watched": []
     }
   ]
 }
