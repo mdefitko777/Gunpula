@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
-  "generated_at": "2026-12-02T15:44:12.522Z",
+  "updated_at": "2026-12-03",
+  "generated_at": "2026-12-03T20:12:25.184Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,1638 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-02T15:43:51.851Z",
+    "generated_at": "2026-12-03T20:11:57.645Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T20:12:25.184Z",
+      "total_before": 42174,
+      "total_after": 42335,
+      "added_count": 160,
+      "changed_count": 23,
+      "removed_count": 0,
+      "watched_count": 1,
+      "merged_count": 0,
+      "backfilled_count": 0,
+      "renamed_count": 1,
+      "premium_bandai_count": 1,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "pokemon": 59,
+        "lego": 119,
+        "madoka": 1,
+        "gundam": 4
+      },
+      "reason_counts": {
+        "new": 160,
+        "image": 6,
+        "release": 2,
+        "source": 5,
+        "archive": 1,
+        "product_line": 4,
+        "name": 5,
+        "series": 5
+      },
+      "interest_tags": [
+        "pokemon",
+        "lego",
+        "seed",
+        "madoka",
+        "gundam",
+        "premium_bandai"
+      ],
+      "watch_tags": [
+        "seed"
+      ],
+      "added": [
+        {
+          "kit_id": "lego-71883-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Bounty",
+            "zh": "Destiny's Bounty",
+            "ko": "Destiny's Bounty",
+            "en": "Destiny's Bounty"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71883-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-11096-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Town",
+          "series_key": "lego_duplo",
+          "series_labels": {
+            "zh": "得宝",
+            "en": "Duplo",
+            "ja": "Duplo",
+            "ko": "듀플로"
+          },
+          "names": {
+            "ja": "3 in 1 Wild Animals with Babies",
+            "zh": "3 in 1 Wild Animals with Babies",
+            "ko": "3 in 1 Wild Animals with Babies",
+            "en": "3 in 1 Wild Animals with Babies"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/11096-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-11102-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Town",
+          "series_key": "lego_duplo",
+          "series_labels": {
+            "zh": "得宝",
+            "en": "Duplo",
+            "ja": "Duplo",
+            "ko": "듀플로"
+          },
+          "names": {
+            "ja": "Airport: First Time Flying on an Airplane",
+            "zh": "Airport: First Time Flying on an Airplane",
+            "ko": "Airport: First Time Flying on an Airplane",
+            "en": "Airport: First Time Flying on an Airplane"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/11102-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-72118-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Other",
+          "series_key": "lego_other",
+          "series_labels": {
+            "zh": "其他",
+            "en": "Other",
+            "ja": "Other",
+            "ko": "기타"
+          },
+          "names": {
+            "ja": "All-in-One Activator (with SMART Brick)",
+            "zh": "All-in-One Activator (with SMART Brick)",
+            "ko": "All-in-One Activator (with SMART Brick)",
+            "en": "All-in-One Activator (with SMART Brick)"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/72118-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-75464-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Star Wars",
+          "series_key": "lego_star_wars",
+          "series_labels": {
+            "zh": "星球大战",
+            "en": "Star Wars",
+            "ja": "Star Wars",
+            "ko": "스타워즈"
+          },
+          "names": {
+            "ja": "Anakin Skywalker's Jedi Starfighter",
+            "zh": "Anakin Skywalker's Jedi Starfighter",
+            "ko": "Anakin Skywalker's Jedi Starfighter",
+            "en": "Anakin Skywalker's Jedi Starfighter"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/75464-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-30745-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Frozen",
+          "series_key": "lego_disney",
+          "series_labels": {
+            "zh": "迪士尼",
+            "en": "Disney",
+            "ja": "Disney",
+            "ko": "디즈니"
+          },
+          "names": {
+            "ja": "Anna's Sandwich Stand Visit",
+            "zh": "Anna's Sandwich Stand Visit",
+            "ko": "Anna's Sandwich Stand Visit",
+            "en": "Anna's Sandwich Stand Visit"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/30745-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-43313-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Disney Princess",
+          "series_key": "lego_disney",
+          "series_labels": {
+            "zh": "迪士尼",
+            "en": "Disney",
+            "ja": "Disney",
+            "ko": "디즈니"
+          },
+          "names": {
+            "ja": "Ariel's Magical Underwater Palace",
+            "zh": "Ariel's Magical Underwater Palace",
+            "ko": "Ariel's Magical Underwater Palace",
+            "en": "Ariel's Magical Underwater Palace"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/43313-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71880-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Arin's Transforming Bike",
+            "zh": "Arin's Transforming Bike",
+            "ko": "Arin's Transforming Bike",
+            "en": "Arin's Transforming Bike"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71880-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-43310-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Disney Princess",
+          "series_key": "lego_disney",
+          "series_labels": {
+            "zh": "迪士尼",
+            "en": "Disney",
+            "ja": "Disney",
+            "ko": "디즈니"
+          },
+          "names": {
+            "ja": "Aurora's Mini Castle",
+            "zh": "Aurora's Mini Castle",
+            "ko": "Aurora's Mini Castle",
+            "en": "Aurora's Mini Castle"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/43310-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-11091-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Town",
+          "series_key": "lego_duplo",
+          "series_labels": {
+            "zh": "得宝",
+            "en": "Duplo",
+            "ja": "Duplo",
+            "ko": "듀플로"
+          },
+          "names": {
+            "ja": "Baby Farm Animal Nursery",
+            "zh": "Baby Farm Animal Nursery",
+            "ko": "Baby Farm Animal Nursery",
+            "en": "Baby Farm Animal Nursery"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/11091-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42706-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Friends",
+          "series_key": "lego_friends",
+          "series_labels": {
+            "zh": "好朋友",
+            "en": "Friends",
+            "ja": "Friends",
+            "ko": "프렌즈"
+          },
+          "names": {
+            "ja": "Baby Panda Playground",
+            "zh": "Baby Panda Playground",
+            "ko": "Baby Panda Playground",
+            "en": "Baby Panda Playground"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42706-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-11100-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Duplo",
+          "series_key": "lego_duplo",
+          "series_labels": {
+            "zh": "得宝",
+            "en": "Duplo",
+            "ja": "Duplo",
+            "ko": "듀플로"
+          },
+          "names": {
+            "ja": "Bath Time Fun: Animals in Floating Rings",
+            "zh": "Bath Time Fun: Animals in Floating Rings",
+            "ko": "Bath Time Fun: Animals in Floating Rings",
+            "en": "Bath Time Fun: Animals in Floating Rings"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/11100-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-30752-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Batman",
+          "series_key": "lego_super_heroes_dc",
+          "series_labels": {
+            "zh": "DC超级英雄",
+            "en": "Super Heroes DC",
+            "ja": "Super Heroes DC",
+            "ko": "DC 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Batman 1989 Batmobile",
+            "zh": "Batman 1989 Batmobile",
+            "ko": "Batman 1989 Batmobile",
+            "en": "Batman 1989 Batmobile"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/30752-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-40994-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Brickheadz",
+          "series_key": "lego_brickheadz",
+          "series_labels": {
+            "zh": "方头仔",
+            "en": "Brickheadz",
+            "ja": "Brickheadz",
+            "ko": "브릭헤즈"
+          },
+          "names": {
+            "ja": "Batman Figures 10th Anniversary",
+            "zh": "Batman Figures 10th Anniversary",
+            "ko": "Batman Figures 10th Anniversary",
+            "en": "Batman Figures 10th Anniversary"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/40994-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-31411-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Creator 3-in-1",
+          "series_key": "lego_creator",
+          "series_labels": {
+            "zh": "创意百变",
+            "en": "Creator",
+            "ja": "Creator",
+            "ko": "크리에이터"
+          },
+          "names": {
+            "ja": "Beautiful Butterflies with a Flower",
+            "zh": "Beautiful Butterflies with a Flower",
+            "ko": "Beautiful Butterflies with a Flower",
+            "en": "Beautiful Butterflies with a Flower"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/31411-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42726-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Friends",
+          "series_key": "lego_friends",
+          "series_labels": {
+            "zh": "好朋友",
+            "en": "Friends",
+            "ja": "Friends",
+            "ko": "프렌즈"
+          },
+          "names": {
+            "ja": "Birthday Pajama Party",
+            "zh": "Birthday Pajama Party",
+            "ko": "Birthday Pajama Party",
+            "en": "Birthday Pajama Party"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42726-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-30740-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Creator",
+          "series_key": "lego_creator",
+          "series_labels": {
+            "zh": "创意百变",
+            "en": "Creator",
+            "ja": "Creator",
+            "ko": "크리에이터"
+          },
+          "names": {
+            "ja": "Birthday Party Crab",
+            "zh": "Birthday Party Crab",
+            "ko": "Birthday Party Crab",
+            "en": "Birthday Party Crab"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/30740-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42714-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Friends",
+          "series_key": "lego_friends",
+          "series_labels": {
+            "zh": "好朋友",
+            "en": "Friends",
+            "ja": "Friends",
+            "ko": "프렌즈"
+          },
+          "names": {
+            "ja": "Birthday Party Cupcake",
+            "zh": "Birthday Party Cupcake",
+            "ko": "Birthday Party Cupcake",
+            "en": "Birthday Party Cupcake"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42714-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-30749-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Star Wars",
+          "series_key": "lego_star_wars",
+          "series_labels": {
+            "zh": "星球大战",
+            "en": "Star Wars",
+            "ja": "Star Wars",
+            "ko": "스타워즈"
+          },
+          "names": {
+            "ja": "Boba Fett's Starship",
+            "zh": "Boba Fett's Starship",
+            "ko": "Boba Fett's Starship",
+            "en": "Boba Fett's Starship"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/30749-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42708-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Friends",
+          "series_key": "lego_friends",
+          "series_labels": {
+            "zh": "好朋友",
+            "en": "Friends",
+            "ja": "Friends",
+            "ko": "프렌즈"
+          },
+          "names": {
+            "ja": "Bunny Spring Picnic",
+            "zh": "Bunny Spring Picnic",
+            "ko": "Bunny Spring Picnic",
+            "en": "Bunny Spring Picnic"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42708-1/"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "aniplex-madoka-itemmdrepkqw06",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "zh": "劇場版 魔法少女小圆〈瓦尔普吉斯的回天〉 ワス ノンスケールフィギュア",
+            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア"
+          },
+          "release_date": "2027-11",
+          "price_jpy": 8800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "good_smile_madoka_global"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemMDrePKqw06.html",
+            "https://www.goodsmile.com/ja/product/1148027"
+          ]
+        },
+        {
+          "kit_id": "lego-67022-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Super Heroes Marvel",
+          "series_key": "lego_super_heroes_marvel",
+          "series_labels": {
+            "zh": "漫威超级英雄",
+            "en": "Super Heroes Marvel",
+            "ja": "Super Heroes Marvel",
+            "ko": "마블 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Spider-Man 3 Logo: 2in1",
+            "zh": "Spider-Man 3 Logo: 2in1",
+            "ko": "Spider-Man 3 Logo: 2in1",
+            "en": "Spider-Man 3 Logo: 2in1"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/67022-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-30758-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Super Mario",
+          "series_key": "lego_super_mario",
+          "series_labels": {
+            "zh": "超级马力欧",
+            "en": "Super Mario",
+            "ja": "Super Mario",
+            "ko": "슈퍼 마리오"
+          },
+          "names": {
+            "ja": "Toad's Pizza Kitchen",
+            "zh": "Toad's Pizza Kitchen",
+            "ko": "Toad's Pizza Kitchen",
+            "en": "Toad's Pizza Kitchen"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/30758-1/"
+          ]
+        },
+        {
+          "kit_id": "academy-2178",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "몬콜레",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "몬콜레 MM 메가라이츄X",
+            "zh": "Moncolle MM 超级雷丘X",
+            "ko": "몬콜레 MM 메가라이츄X",
+            "en": "몬콜레 MM 메가라이츄X"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image",
+            "release"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2178"
+          ]
+        },
+        {
+          "kit_id": "academy-2179",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "몬콜레",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "몬콜레 MM 메가라이츄Y",
+            "zh": "Moncolle MM 超级雷丘Y",
+            "ko": "몬콜레 MM 메가라이츄Y",
+            "en": "몬콜레 MM 메가라이츄Y"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image",
+            "release"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2179"
+          ]
+        },
+        {
+          "kit_id": "lego-77984-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Jurassic World",
+          "series_key": "lego_jurassic_world",
+          "series_labels": {
+            "zh": "侏罗纪世界",
+            "en": "Jurassic World",
+            "ja": "Jurassic World",
+            "ko": "쥬라기 월드"
+          },
+          "names": {
+            "ja": "Jurassic Park Jeep Wrangler",
+            "zh": "Jurassic Park Jeep Wrangler",
+            "ko": "Jurassic Park Jeep Wrangler",
+            "en": "Jurassic Park Jeep Wrangler"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/77984-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-40903-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Botanicals",
+          "series_key": "lego_botanicals",
+          "series_labels": {
+            "zh": "植物",
+            "en": "Botanicals",
+            "ja": "Botanicals",
+            "ko": "보태니컬"
+          },
+          "names": {
+            "ja": "Mini Poinsettias",
+            "zh": "Mini Poinsettias",
+            "ko": "Mini Poinsettias",
+            "en": "Mini Poinsettias"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/40903-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-40914-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Promotional",
+          "series_key": "lego_promotional",
+          "series_labels": {
+            "zh": "赠品",
+            "en": "Promotional",
+            "ja": "Promotional",
+            "ko": "프로모션"
+          },
+          "names": {
+            "ja": "Retro Jukebox",
+            "zh": "Retro Jukebox",
+            "ko": "Retro Jukebox",
+            "en": "Retro Jukebox"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line",
+            "series"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/40914-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-40918-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Christmas",
+          "series_key": "lego_seasonal",
+          "series_labels": {
+            "zh": "节日",
+            "en": "Seasonal",
+            "ja": "Seasonal",
+            "ko": "시즌"
+          },
+          "names": {
+            "ja": "Winter Snow Globe",
+            "zh": "Winter Snow Globe",
+            "ko": "Winter Snow Globe",
+            "en": "Winter Snow Globe"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line",
+            "series"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/40918-1/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4573102692092000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "w",
+          "series_labels": {
+            "zh": "W",
+            "en": "W",
+            "ja": "W",
+            "ko": "W"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ガンダムグリープ",
+            "zh": "HG 1 / 144 格里普高达",
+            "ko": "HG 1/144 건담 그리프",
+            "en": "HG 1 / 144 Gundamグリープ"
+          },
+          "release_date": "2025-12",
+          "price_jpy": 4510,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "archive"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102692092000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000261453/"
+          ]
+        },
+        {
+          "kit_id": "tamashii-15316",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂 ver. A.N.I.M.E.",
+          "series_key": "uc_first",
+          "series_labels": {
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
+          },
+          "names": {
+            "ja": "RX-77-3 ガンキャノン重装型 ver. A.N.I.M.E. ～ジャブロー基地仕様～",
+            "zh": "RX-77-3 钢加农重装型 ver. A.N.I.M.E. ~贾布罗基地样式~",
+            "ko": "RX-77-3 건캐논 중장형 ver. A.N.I.M.E. ~자브로 기지 사양~",
+            "en": "RX-77-3 ガンキャノン重装型 ver. A.N.I.M.E. - ジャブロー基地Type -"
+          },
+          "release_date": "2025-08",
+          "price_jpy": 9350,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15316/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "tamashii-14911",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂 ver. A.N.I.M.E.",
+          "series_key": "zeta",
+          "series_labels": {
+            "zh": "Z",
+            "en": "Z",
+            "ja": "Z",
+            "ko": "Z"
+          },
+          "names": {
+            "ja": "RGC-80 ジム・キャノン ジャブロー基地仕様 ver. A.N.I.M.E.",
+            "zh": "RGC-80 吉姆加农 贾布罗基地样式 ver. A.N.I.M.E.",
+            "ko": "RGC-80 짐 캐논 자브로 기지 사양 ver. A.N.I.M.E.",
+            "en": "RGC-80 GM キャノン ジャブロー基地Type ver. A.N.I.M.E."
+          },
+          "release_date": "2024-09",
+          "price_jpy": 9350,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/14911/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "lego-10416-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Town",
+          "series_key": "lego_duplo",
+          "series_labels": {
+            "zh": "得宝",
+            "en": "Duplo",
+            "ja": "Duplo",
+            "ko": "듀플로"
+          },
+          "names": {
+            "ja": "Caring for Animals at the Farm",
+            "zh": "Caring for Animals at the Farm",
+            "ko": "Caring for Animals at the Farm",
+            "en": "Caring for Animals at the Farm"
+          },
+          "release_date": "2024",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/10416-1/"
+          ]
+        },
+        {
+          "kit_id": "tamashii-14523",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "SH_FIGUARTS",
+          "subline": "S.H.Figuarts",
+          "series_key": "option",
+          "series_labels": {
+            "zh": "配件",
+            "en": "Option",
+            "ja": "オプション",
+            "ko": "옵션"
+          },
+          "names": {
+            "ja": "スレッタ・マーキュリー (一般制服Ver.)＆オプションセット",
+            "zh": "斯莱塔·墨丘利 (一般制服Ver.)&配件包",
+            "ko": "슬레타 머큐리 (일반 교복 Ver.) & 옵션 세트",
+            "en": "スレッタ マーキュリー (一般制服Ver.)＆Option Set"
+          },
+          "release_date": "2023-12",
+          "price_jpy": 9350,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/14523/",
+            "https://tamashiiweb.com/item_brand/shfiguarts/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "lego-854235-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Key Chain",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Batman Key Chain",
+            "zh": "Batman Key Chain",
+            "ko": "Batman Key Chain",
+            "en": "Batman Key Chain"
+          },
+          "release_date": "2023",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/854235-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-10982-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Town",
+          "series_key": "lego_duplo",
+          "series_labels": {
+            "zh": "得宝",
+            "en": "Duplo",
+            "ja": "Duplo",
+            "ko": "듀플로"
+          },
+          "names": {
+            "ja": "Fruit and Vegetable Tractor",
+            "zh": "Fruit and Vegetable Tractor",
+            "ko": "Fruit and Vegetable Tractor",
+            "en": "Fruit and Vegetable Tractor"
+          },
+          "release_date": "2023",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/10982-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-744-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Universal Building Set",
+          "series_key": "lego_universal_building_set",
+          "series_labels": {
+            "zh": "通用拼砌套装",
+            "en": "Universal Building Set",
+            "ja": "Universal Building Set",
+            "ko": "유니버설 빌딩 세트"
+          },
+          "names": {
+            "ja": "Universal Building Set",
+            "zh": "Universal Building 套装",
+            "ko": "Universal Building 세트",
+            "en": "Universal Building Set"
+          },
+          "release_date": "1980",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/744-1/"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329428062",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "801 ぬいぐるみ ポケモン fit マギアナ",
+            "zh": "801 毛绒玩偶 宝可梦 fit 玛机雅娜",
+            "ko": "801 봉제인형 Pokémon fit 마기아나",
+            "en": "801 ぬいぐるみ Pokémon fit マギアナ"
+          },
+          "release_date": null,
+          "price_jpy": 1980,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329428062.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329400525",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "809 ぬいぐるみ ポケモン fit メルメタル",
+            "zh": "809 毛绒玩偶 宝可梦 fit 美录梅塔",
+            "ko": "809 봉제인형 Pokémon fit 멜메탈",
+            "en": "809 ぬいぐるみ Pokémon fit メルメタル"
+          },
+          "release_date": null,
+          "price_jpy": 2200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329400525.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-9900000009236",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "Pokemon Center Goods",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "Journey with You！Anniversary 未来への旅路 BOX",
+            "zh": "Journey with You!Anniversary 未来への旅路 BOX",
+            "ko": "Journey with You!Anniversary 未来への旅路 BOX",
+            "en": "Journey with You！Anniversary 未来への旅路 BOX"
+          },
+          "release_date": null,
+          "price_jpy": 6270,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/9900000009236.html"
+          ]
+        }
+      ],
+      "removed": [],
+      "watched": [
+        {
+          "kit_id": "lego-71883-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Bounty",
+            "zh": "Destiny's Bounty",
+            "ko": "Destiny's Bounty",
+            "en": "Destiny's Bounty"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71883-1/"
+          ]
+        }
+      ],
+      "merged": [],
+      "backfilled": [],
+      "renamed": [
+        {
+          "kit_id": "pokemon-center-4521329400518",
+          "change_type": "renamed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "808 ぬいぐるみ ポケモン fit メルタン",
+            "zh": "808 毛绒玩偶 宝可梦 fit 美录坦",
+            "ko": "808 ぬいぐるみ 포켓몬 fit メルタン",
+            "en": "808 ぬいぐるみ Pokémon fit メルタン"
+          },
+          "release_date": null,
+          "price_jpy": 2200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "renamed"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329400518.html"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "generated_at": "2026-12-02T15:44:12.522Z",
@@ -644,10 +2271,10 @@
             "ko": "마블 슈퍼 히어로"
           },
           "names": {
-            "ja": "Spider-Man 3 Logo",
-            "zh": "Spider-Man 3 Logo",
-            "ko": "Spider-Man 3 Logo",
-            "en": "Spider-Man 3 Logo"
+            "ja": "Spider-Man 3 Logo: 2in1",
+            "zh": "Spider-Man 3 Logo: 2in1",
+            "ko": "Spider-Man 3 Logo: 2in1",
+            "en": "Spider-Man 3 Logo: 2in1"
           },
           "release_date": "2027",
           "price_jpy": null,
@@ -9663,12 +11290,12 @@
           "franchise": "lego",
           "grade_code": "LEGO_SET",
           "subline": "Other",
-          "series_key": "lego_other",
+          "series_key": "lego_promotional",
           "series_labels": {
-            "zh": "其他",
-            "en": "Other",
-            "ja": "Other",
-            "ko": "기타"
+            "zh": "赠品",
+            "en": "Promotional",
+            "ja": "Promotional",
+            "ko": "프로모션"
           },
           "names": {
             "ja": "Retro Jukebox",
@@ -9737,12 +11364,12 @@
           "franchise": "lego",
           "grade_code": "LEGO_SET",
           "subline": "Other",
-          "series_key": "lego_other",
+          "series_key": "lego_seasonal",
           "series_labels": {
-            "zh": "其他",
-            "en": "Other",
-            "ja": "Other",
-            "ko": "기타"
+            "zh": "节日",
+            "en": "Seasonal",
+            "ja": "Seasonal",
+            "ko": "시즌"
           },
           "names": {
             "ja": "Winter Snow Globe",
@@ -16166,12 +17793,12 @@
           "franchise": "lego",
           "grade_code": "LEGO_SET",
           "subline": "Other",
-          "series_key": "lego_other",
+          "series_key": "lego_promotional",
           "series_labels": {
-            "zh": "其他",
-            "en": "Other",
-            "ja": "Other",
-            "ko": "기타"
+            "zh": "赠品",
+            "en": "Promotional",
+            "ja": "Promotional",
+            "ko": "프로모션"
           },
           "names": {
             "ja": "Retro Jukebox",
@@ -40688,3182 +42315,6 @@
       "watched": [],
       "merged": [],
       "backfilled": [],
-      "renamed": []
-    },
-    {
-      "date": "2026-11-03",
-      "generated_at": "2026-11-03T09:24:05.338Z",
-      "total_before": 10409,
-      "total_after": 10611,
-      "added_count": 55,
-      "changed_count": 120,
-      "removed_count": 0,
-      "watched_count": 43,
-      "merged_count": 0,
-      "backfilled_count": 98,
-      "premium_bandai_count": 73,
-      "bbx_count": 0,
-      "franchise_counts": {
-        "madoka": 45,
-        "pokemon": 10,
-        "gundam": 120
-      },
-      "reason_counts": {
-        "new": 55,
-        "release": 12,
-        "series": 108,
-        "source": 1
-      },
-      "interest_tags": [
-        "madoka",
-        "pokemon",
-        "gundam",
-        "premium_bandai",
-        "seed",
-        "00"
-      ],
-      "watch_tags": [
-        "seed",
-        "00"
-      ],
-      "added": [
-        {
-          "kit_id": "aniplex-madoka-itemmdrepkqw05",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 佐倉杏子 ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 佐仓杏子 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 사쿠라 쿄코 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 佐倉杏子 ノンスケールフィギュア"
-          },
-          "release_date": "2027-10",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemMDrePKqw05.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemmdrepkqw04",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 美樹さやか ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 美树沙耶香 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 미키 사야카 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 美樹さやか ノンスケールフィギュア"
-          },
-          "release_date": "2027-10",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemMDrePKqw04.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemmdrepkqw02",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 晓美焰 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 아케미 호무라 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア"
-          },
-          "release_date": "2027-09",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemMDrePKqw02.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemmdrepkqw03",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 巴麻美 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 토모에 마미 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア"
-          },
-          "release_date": "2027-09",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemMDrePKqw03.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemmdrepkqw",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 鹿目圆 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 카나메 마도카 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア"
-          },
-          "release_date": "2027-08",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemMDrePKqw.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemrfedmpec",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_ACTION",
-          "subline": "BUZZmod.",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら",
-            "zh": "BUZZmod. 『剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉』 晓美焰",
-            "ko": "BUZZmod. 『극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉』 아케미 호무라",
-            "en": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら"
-          },
-          "release_date": "2027-07",
-          "price_jpy": 12000,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemRfedMPeC.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemkbrpgnuo",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_ACTION",
-          "subline": "BUZZmod.",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか",
-            "zh": "BUZZmod. 『剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉』 鹿目圆",
-            "ko": "BUZZmod. 『극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉』 카나메 마도카",
-            "en": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 12000,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemKBrPGNuO.html"
-          ]
-        },
-        {
-          "kit_id": "ichibankuji-madoka-madomagi16",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "一番くじ",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "一番くじ『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』",
-            "zh": "一番赏『剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉』",
-            "ko": "제일복권 『극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉』",
-            "en": "一番くじ『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』"
-          },
-          "release_date": "2027-02-06",
-          "price_jpy": 870,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "ichiban_kuji_madoka_jp"
-          ],
-          "source_urls": [
-            "https://1kuji.com/products/madomagi16"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137651468",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬스터 봉제인형 싸리용(젖힌 모습)",
-            "zh": "宝可梦 毛绒玩偶 米立龙(上弓姿势)",
-            "ko": "포켓몬스터 봉제인형 싸리용(젖힌 모습)",
-            "en": "포켓몬스터 봉제인형 싸리용(젖힌 모습)"
-          },
-          "release_date": "2026-11-03",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137651468"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemcarfxvpv02",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 暁美ほむら お茶会 ケーキの歌Ver. ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 晓美焰 茶会 蛋糕之歌Ver. 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 아케미 호무라 다과회 케이크의 노래 Ver. 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 暁美ほむら お茶会 ケーキの歌Ver. ノンスケールフィギュア"
-          },
-          "release_date": "2026-11",
-          "price_jpy": 5300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemCaRfxvPv02.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemcarfxvpv05",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 佐倉杏子 お茶会 ケーキの歌Ver. ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 佐仓杏子 茶会 蛋糕之歌Ver. 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 사쿠라 쿄코 다과회 케이크의 노래 Ver. 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 佐倉杏子 お茶会 ケーキの歌Ver. ノンスケールフィギュア"
-          },
-          "release_date": "2026-11",
-          "price_jpy": 5300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemCaRfxvPv05.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemcarfxvpv01",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 鹿目まどか お茶会 ケーキの歌Ver. ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 鹿目圆 茶会 蛋糕之歌Ver. 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 카나메 마도카 다과회 케이크의 노래 Ver. 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 鹿目まどか お茶会 ケーキの歌Ver. ノンスケールフィギュア"
-          },
-          "release_date": "2026-11",
-          "price_jpy": 5300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemCaRfxvPv01.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemcarfxvpv03",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 巴マミ お茶会 ケーキの歌Ver. ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 巴麻美 茶会 蛋糕之歌Ver. 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 토모에 마미 다과회 케이크의 노래 Ver. 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 巴マミ お茶会 ケーキの歌Ver. ノンスケールフィギュア"
-          },
-          "release_date": "2026-11",
-          "price_jpy": 5300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemCaRfxvPv03.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemcarfxvpv04",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 美樹さやか お茶会 ケーキの歌Ver. ノンスケールフィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 美树沙耶香 茶会 蛋糕之歌Ver. 无比例手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 미키 사야카 다과회 케이크의 노래 Ver. 논스케일 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 美樹さやか お茶会 ケーキの歌Ver. ノンスケールフィギュア"
-          },
-          "release_date": "2026-11",
-          "price_jpy": 5300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemCaRfxvPv04.html"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2725383",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 暁美ほむら フィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 晓美焰 手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 아케미 호무라 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 暁美ほむら フィギュア"
-          },
-          "release_date": "2026-09-29",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2725383/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2725386",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 佐倉杏子 フィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 佐仓杏子 手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 사쿠라 쿄코 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 佐倉杏子 フィギュア"
-          },
-          "release_date": "2026-09-29",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2725386/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2725382",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 鹿目まどか フィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 鹿目圆 手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 카나메 마도카 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 鹿目まどか フィギュア"
-          },
-          "release_date": "2026-09-29",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2725382/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2725384",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 巴マミ フィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 巴麻美 手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 토모에 마미 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 巴マミ フィギュア"
-          },
-          "release_date": "2026-09-29",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2725384/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2725385",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 美樹さやか フィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 美树沙耶香 手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 미키 사야카 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 美樹さやか フィギュア"
-          },
-          "release_date": "2026-09-29",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2725385/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2841183",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PLUSH",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 Fluffy Puffy BIG～キュゥべえ～",
-            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 Fluffy Puffy BIG~丘比~",
-            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 Fluffy Puffy BIG ~큐베~",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 Fluffy Puffy BIG - キュゥべえ -"
-          },
-          "release_date": "2026-09-25",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2841183/"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "pbandai-wb-1000240542",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "HG 1 / 144 ストライクフリーダムガンダム弐式&光の翼エフェクトセット",
-            "zh": "HG 1 / 144 强袭自由高达二式&光之翼特效件套装",
-            "ko": "HG 1/144 스트라이크 프리덤 건담 니시키 & 빛의 날개 이펙트 세트",
-            "en": "HG 1 / 144 Strike Freedom Gundam弐式&光の翼エフェクトSet"
-          },
-          "release_date": "2026-03",
-          "price_jpy": 4620,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000240542/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000238465",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MGEX",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "MGEX 1 / 100 ストライクフリーダムガンダム [メカニカルクリア]",
-            "zh": "MGEX 1 / 100 强袭自由高达 [透明骨架版]",
-            "ko": "MGEX 1/100 스트라이크 프리덤 건담 [메카니컬 클리어]",
-            "en": "MGEX 1 / 100 Strike Freedom Gundam [メカニカルクリア]"
-          },
-          "release_date": "2026-01",
-          "price_jpy": 18700,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000238465/"
-          ]
-        },
-        {
-          "kit_id": "hg-hg-1-144-l-4573102665324000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "HG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ダークダガーＬ",
-            "zh": "HG 1 / 144 暗黑短剑L",
-            "ko": "HG 1/144 다크 대거 L",
-            "en": "ＨＧ 1 / 144 ダークダガーＬ"
-          },
-          "release_date": "2024-04",
-          "price_jpy": 1650,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102665324000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14830",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GNT-0000 00 QAN[T] [TRANS-AM MODE]",
-            "zh": "GNT-0000 00 QAN[T] [TRANS-AM MODE]",
-            "ko": "GNT-0000 더블오 퀀타 [트랜스암 모드]",
-            "en": "GNT-0000 00 QAN [T] [TRANS-AM MODE]"
-          },
-          "release_date": "2024-02-01",
-          "price_jpy": 3300,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14830/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14474",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "プロトザンユニット",
-            "zh": "原型斩组件",
-            "ko": "프로토 잔 유닛",
-            "en": "プロトザンユニット"
-          },
-          "release_date": "2023-10",
-          "price_jpy": 7150,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14474/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14357",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GNT-0000 00 QAN[T]",
-            "zh": "GNT-0000 00 QAN[T]",
-            "ko": "GNT-0000 더블오 퀀타",
-            "en": "GNT-0000 00 QAN [T]"
-          },
-          "release_date": "2023-09-30",
-          "price_jpy": 3300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14357/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13950",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GN-0000＋GNR-010 00 RAISER",
-            "zh": "GN-0000+GNR-010 00 RAISER",
-            "ko": "GN-0000+GNR-010 더블오라이저",
-            "en": "GN-0000＋GNR-010 00 RAISER"
-          },
-          "release_date": "2022-09-23",
-          "price_jpy": 4950,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13950/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb05",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA ミーティアユニット【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 流星装备【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA 미티어 유닛【프리미엄 반다이 한정】",
-            "en": "Mobile Suit Gundam GフレームFA ミーティアユニット[Premium BandaiLimited]"
-          },
-          "release_date": "2022-09",
-          "price_jpy": 11800,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb05/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13836",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "10th Anniversary トランザムライザー Full Particle ver.（事後販売）",
-            "zh": "10th Anniversary TRANS-AM强化模组 Full Particle ver.(后续贩售)",
-            "ko": "10th Anniversary 트랜스암 라이저 Full Particle ver.(사후 판매)",
-            "en": "10th Anniversary トランザムライザー Full Particle ver. (事後販売)"
-          },
-          "release_date": "2022-05",
-          "price_jpy": 27500,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13836/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000166358",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ガンダムアストレイレッドフレームインバージョン",
-            "zh": "HG 1 / 144 异端高达红色机反转型",
-            "ko": "HG 1/144 건담 어스트레이 레드 프레임 인버전",
-            "en": "ＨＧ 1 / 144 Gundam Astrayレッドフレームインバージョン"
-          },
-          "release_date": "2022-02",
-          "price_jpy": 1980,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000166358/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14833",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GN-001 GUNDAM EXIA [TRANS-AM MODE]",
-            "zh": "GN-001 GUNDAM EXIA [TRANS-AM MODE]",
-            "ko": "GN-001 건담 EXIA [TRANS-AM MODE]",
-            "en": "GN-001 GUNDAM EXIA [TRANS-AM MODE]"
-          },
-          "release_date": "2022-01-01",
-          "price_jpy": 3300,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14833/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13723",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "10th Anniversary トランザムライザー Full Particle ver.",
-            "zh": "10th Anniversary TRANS-AM强化模组 Full Particle ver.",
-            "ko": "10th Anniversary 트랜스암 라이저 Full Particle ver.",
-            "en": "10th Anniversary トランザムライザー Full Particle ver."
-          },
-          "release_date": "2021-11",
-          "price_jpy": 27500,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13723/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13600",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GN-001 GUNDAM EXIA",
-            "zh": "GN-001 GUNDAM EXIA",
-            "ko": "GN-001 건담 EXIA",
-            "en": "GN-001 GUNDAM EXIA"
-          },
-          "release_date": "2021-09-25",
-          "price_jpy": 3300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13600/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "hg-hg-1-144-4573102614032000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "HG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ウィンダム（ネオ・ロアノーク専用機）",
-            "zh": "HG 1 / 144 温达姆(尼奥·罗阿诺克专用机)",
-            "ko": "HG 1/144 윈담(네오 로아노크 전용기)",
-            "en": "ＨＧ 1 / 144 ウィンダム (ネオ ロアノークCustom機)"
-          },
-          "release_date": "2021-08",
-          "price_jpy": 1540,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102614032000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "mg-mg-1-100-4573102609205000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "MG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 テスタメントガンダム",
-            "zh": "MG 1 / 100 圣约高达",
-            "ko": "MG 1/100 테스타먼트 건담",
-            "en": "ＭＧ 1 / 100 テスタメントGundam"
-          },
-          "release_date": "2020-11",
-          "price_jpy": 6270,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102609205000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000140760",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GGG 機動戦士ガンダムOO グラハム・エーカー",
-            "zh": "GGG 机动战士高达00 格拉汉姆·艾卡",
-            "ko": "GGG 기동전사 건담 OO 그라함 에이커",
-            "en": "GGG Mobile Suit Gundam OO グラハム エーカー [Limited特典付き]"
-          },
-          "release_date": "2020-05",
-          "price_jpy": 13200,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000140760/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000138385",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ジンクスIV（量産機）",
-            "zh": "HG 1 / 144 GN-XIV(量产机)",
-            "ko": "HG 1/144 진엑스 IV(양산기)",
-            "en": "ＨＧ 1 / 144 ジンクスIV (量産機)"
-          },
-          "release_date": "2019-12",
-          "price_jpy": 2420,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000138385/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000128880",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 ジンクスIII （連邦カラー）",
-            "zh": "MG 1 / 100 GN-XIII (联邦配色)",
-            "ko": "MG 1/100 징크스III (연방 컬러)",
-            "en": "ＭＧ 1 / 100 ジンクスIII (連邦カラー)"
-          },
-          "release_date": "2018-12",
-          "price_jpy": 4644,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000128880/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-12235",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GNソードIIブラスター",
-            "zh": "GN剑II爆破型",
-            "ko": "GN 소드II 블래스터",
-            "en": "GNソードIIブラスター"
-          },
-          "release_date": "2018-01",
-          "price_jpy": 3850,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/12235/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000255643",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "PG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＰＧ 1 / 60 トランザムライザー クリアカラーボディ",
-            "zh": "PG 1 / 60 TRANS-AM强化模组 透明配色机身",
-            "ko": "PG 1/60 트랜스암 라이저 클리어 컬러 바디",
-            "en": "ＰＧ 1 / 60 トランザムライザー Clear Colorボディ [Reissue][２０２６年１０月発送]"
-          },
-          "release_date": "2017-09",
-          "price_jpy": 4180,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000255643/"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [
-        {
-          "kit_id": "pbandai-wb-1000240542",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "HG 1 / 144 ストライクフリーダムガンダム弐式&光の翼エフェクトセット",
-            "zh": "HG 1 / 144 强袭自由高达二式&光之翼特效件套装",
-            "ko": "HG 1/144 스트라이크 프리덤 건담 니시키 & 빛의 날개 이펙트 세트",
-            "en": "HG 1 / 144 Strike Freedom Gundam弐式&光の翼エフェクトSet"
-          },
-          "release_date": "2026-03",
-          "price_jpy": 4620,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000240542/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000238465",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MGEX",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "MGEX 1 / 100 ストライクフリーダムガンダム [メカニカルクリア]",
-            "zh": "MGEX 1 / 100 强袭自由高达 [透明骨架版]",
-            "ko": "MGEX 1/100 스트라이크 프리덤 건담 [메카니컬 클리어]",
-            "en": "MGEX 1 / 100 Strike Freedom Gundam [メカニカルクリア]"
-          },
-          "release_date": "2026-01",
-          "price_jpy": 18700,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000238465/"
-          ]
-        },
-        {
-          "kit_id": "hg-hg-1-144-l-4573102665324000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "HG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ダークダガーＬ",
-            "zh": "HG 1 / 144 暗黑短剑L",
-            "ko": "HG 1/144 다크 대거 L",
-            "en": "ＨＧ 1 / 144 ダークダガーＬ"
-          },
-          "release_date": "2024-04",
-          "price_jpy": 1650,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102665324000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14830",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GNT-0000 00 QAN[T] [TRANS-AM MODE]",
-            "zh": "GNT-0000 00 QAN[T] [TRANS-AM MODE]",
-            "ko": "GNT-0000 더블오 퀀타 [트랜스암 모드]",
-            "en": "GNT-0000 00 QAN [T] [TRANS-AM MODE]"
-          },
-          "release_date": "2024-02-01",
-          "price_jpy": 3300,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14830/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14474",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "プロトザンユニット",
-            "zh": "原型斩组件",
-            "ko": "프로토 잔 유닛",
-            "en": "プロトザンユニット"
-          },
-          "release_date": "2023-10",
-          "price_jpy": 7150,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14474/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14357",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GNT-0000 00 QAN[T]",
-            "zh": "GNT-0000 00 QAN[T]",
-            "ko": "GNT-0000 더블오 퀀타",
-            "en": "GNT-0000 00 QAN [T]"
-          },
-          "release_date": "2023-09-30",
-          "price_jpy": 3300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14357/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13950",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GN-0000＋GNR-010 00 RAISER",
-            "zh": "GN-0000+GNR-010 00 RAISER",
-            "ko": "GN-0000+GNR-010 더블오라이저",
-            "en": "GN-0000＋GNR-010 00 RAISER"
-          },
-          "release_date": "2022-09-23",
-          "price_jpy": 4950,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13950/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb05",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA ミーティアユニット【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 流星装备【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA 미티어 유닛【프리미엄 반다이 한정】",
-            "en": "Mobile Suit Gundam GフレームFA ミーティアユニット[Premium BandaiLimited]"
-          },
-          "release_date": "2022-09",
-          "price_jpy": 11800,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb05/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13836",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "10th Anniversary トランザムライザー Full Particle ver.（事後販売）",
-            "zh": "10th Anniversary TRANS-AM强化模组 Full Particle ver.(后续贩售)",
-            "ko": "10th Anniversary 트랜스암 라이저 Full Particle ver.(사후 판매)",
-            "en": "10th Anniversary トランザムライザー Full Particle ver. (事後販売)"
-          },
-          "release_date": "2022-05",
-          "price_jpy": 27500,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13836/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000166358",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ガンダムアストレイレッドフレームインバージョン",
-            "zh": "HG 1 / 144 异端高达红色机反转型",
-            "ko": "HG 1/144 건담 어스트레이 레드 프레임 인버전",
-            "en": "ＨＧ 1 / 144 Gundam Astrayレッドフレームインバージョン"
-          },
-          "release_date": "2022-02",
-          "price_jpy": 1980,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000166358/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-14833",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GN-001 GUNDAM EXIA [TRANS-AM MODE]",
-            "zh": "GN-001 GUNDAM EXIA [TRANS-AM MODE]",
-            "ko": "GN-001 건담 EXIA [TRANS-AM MODE]",
-            "en": "GN-001 GUNDAM EXIA [TRANS-AM MODE]"
-          },
-          "release_date": "2022-01-01",
-          "price_jpy": 3300,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/14833/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13723",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "10th Anniversary トランザムライザー Full Particle ver.",
-            "zh": "10th Anniversary TRANS-AM强化模组 Full Particle ver.",
-            "ko": "10th Anniversary 트랜스암 라이저 Full Particle ver.",
-            "en": "10th Anniversary トランザムライザー Full Particle ver."
-          },
-          "release_date": "2021-11",
-          "price_jpy": 27500,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13723/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-13600",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GN-001 GUNDAM EXIA",
-            "zh": "GN-001 GUNDAM EXIA",
-            "ko": "GN-001 건담 EXIA",
-            "en": "GN-001 GUNDAM EXIA"
-          },
-          "release_date": "2021-09-25",
-          "price_jpy": 3300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/13600/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "hg-hg-1-144-4573102614032000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "HG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ウィンダム（ネオ・ロアノーク専用機）",
-            "zh": "HG 1 / 144 温达姆(尼奥·罗阿诺克专用机)",
-            "ko": "HG 1/144 윈담(네오 로아노크 전용기)",
-            "en": "ＨＧ 1 / 144 ウィンダム (ネオ ロアノークCustom機)"
-          },
-          "release_date": "2021-08",
-          "price_jpy": 1540,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102614032000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "mg-mg-1-100-4573102609205000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "MG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 テスタメントガンダム",
-            "zh": "MG 1 / 100 圣约高达",
-            "ko": "MG 1/100 테스타먼트 건담",
-            "en": "ＭＧ 1 / 100 テスタメントGundam"
-          },
-          "release_date": "2020-11",
-          "price_jpy": 6270,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102609205000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000140760",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GGG 機動戦士ガンダムOO グラハム・エーカー",
-            "zh": "GGG 机动战士高达00 格拉汉姆·艾卡",
-            "ko": "GGG 기동전사 건담 OO 그라함 에이커",
-            "en": "GGG Mobile Suit Gundam OO グラハム エーカー [Limited特典付き]"
-          },
-          "release_date": "2020-05",
-          "price_jpy": 13200,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000140760/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000138385",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ジンクスIV（量産機）",
-            "zh": "HG 1 / 144 GN-XIV(量产机)",
-            "ko": "HG 1/144 진엑스 IV(양산기)",
-            "en": "ＨＧ 1 / 144 ジンクスIV (量産機)"
-          },
-          "release_date": "2019-12",
-          "price_jpy": 2420,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000138385/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000128880",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 ジンクスIII （連邦カラー）",
-            "zh": "MG 1 / 100 GN-XIII (联邦配色)",
-            "ko": "MG 1/100 징크스III (연방 컬러)",
-            "en": "ＭＧ 1 / 100 ジンクスIII (連邦カラー)"
-          },
-          "release_date": "2018-12",
-          "price_jpy": 4644,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000128880/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-12235",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "GNソードIIブラスター",
-            "zh": "GN剑II爆破型",
-            "ko": "GN 소드II 블래스터",
-            "en": "GNソードIIブラスター"
-          },
-          "release_date": "2018-01",
-          "price_jpy": 3850,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/12235/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000255643",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "PG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＰＧ 1 / 60 トランザムライザー クリアカラーボディ",
-            "zh": "PG 1 / 60 TRANS-AM强化模组 透明配色机身",
-            "ko": "PG 1/60 트랜스암 라이저 클리어 컬러 바디",
-            "en": "ＰＧ 1 / 60 トランザムライザー Clear Colorボディ [Reissue][２０２６年１０月発送]"
-          },
-          "release_date": "2017-09",
-          "price_jpy": 4180,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "series"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000255643/"
-          ]
-        }
-      ],
-      "merged": [],
-      "backfilled": [
-        {
-          "kit_id": "banpresto-madoka-2725387",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 BANPRESTO EVOLVE アルティメットまどかフィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 BANPRESTO EVOLVE 究极小圆手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 BANPRESTO EVOLVE 얼티밋 마도카 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 BANPRESTO EVOLVE アルティメットまどかフィギュア"
-          },
-          "release_date": "2025-04-24",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2725387/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2725388",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 BANPRESTO EVOLVE 悪魔ほむらフィギュア",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 BANPRESTO EVOLVE 恶魔焰手办",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 BANPRESTO EVOLVE 악마 호무라 피규어",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 BANPRESTO EVOLVE 悪魔ほむらフィギュア"
-          },
-          "release_date": "2025-04-24",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2725388/"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemqnxdomma",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "アルティメットまどか～叛逆の物語～ 1 / 8スケールフィギュア",
-            "zh": "究极小圆~叛逆的物语~ 1 / 8比例手办",
-            "ko": "얼티밋 마도카 ~반역의 이야기~ 1/8 스케일 피규어",
-            "en": "アルティメットまどか - 叛逆の物語 - 1 / 8スケールフィギュア"
-          },
-          "release_date": "2024-12",
-          "price_jpy": 31900,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemqnXdOmmA.html"
-          ]
-        },
-        {
-          "kit_id": "aniplex-madoka-itemxhwuynnx",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Aniplex+",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "悪魔ほむら～叛逆の物語～ 1 / 8スケールフィギュア",
-            "zh": "恶魔焰~叛逆的物语~ 1 / 8比例手办",
-            "ko": "악마 호무라 ~반역의 이야기~ 1/8 스케일 피규어",
-            "en": "悪魔ほむら - 叛逆の物語 - 1 / 8スケールフィギュア"
-          },
-          "release_date": "2024-11",
-          "price_jpy": 29700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_madoka_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemxHwUynnX.html"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2683612",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PLUSH",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 ちびぐるみ～キュゥべえ着ぐるみver.～",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 Q版玩偶~丘比玩偶装ver.~",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 치비구루미 ~큐베 인형탈 Ver.~",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 ちびぐるみ - キュゥべえ着ぐるみver. -"
-          },
-          "release_date": "2024-02-15",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2683612/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-3574",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "1/8スケールフィギュア",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "アルティメットまどか",
-            "zh": "究极小圆",
-            "ko": "얼티밋 마도카",
-            "en": "アルティメットまどか"
-          },
-          "release_date": "2024-02",
-          "price_jpy": 19800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/3574/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2683611",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PLUSH",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 めちゃもふぐっとぬいぐるみ～キュゥべえ～",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 超蓬松毛绒玩偶~丘比~",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 메차모후 굿 봉제인형 ~큐베~",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 めちゃもふぐっとぬいぐるみ - キュゥべえ -"
-          },
-          "release_date": "2024-01-25",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2683611/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2672163",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-佐倉杏子-",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 Serenus couture-佐仓杏子-",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 Serenus couture -사쿠라 쿄코-",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-佐倉杏子-"
-          },
-          "release_date": "2024-01-16",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2672163/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2672162",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-美樹さやか-",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 Serenus couture-美树沙耶香-",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 Serenus couture -미키 사야카-",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-美樹さやか-"
-          },
-          "release_date": "2024-01-16",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2672162/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2672164",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-巴マミ-",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 Serenus couture-巴麻美-",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 Serenus couture -토모에 마미-",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-巴マミ-"
-          },
-          "release_date": "2023-12-19",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2672164/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2661600",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-暁美ほむら-",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 Serenus couture-晓美焰-",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 Serenus couture -아케미 호무라-",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-暁美ほむら-"
-          },
-          "release_date": "2023-11-21",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2661600/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2661609",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-鹿目まどか-",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 Serenus couture-鹿目圆-",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 Serenus couture -카나메 마도카-",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Serenus couture-鹿目まどか-"
-          },
-          "release_date": "2023-10-24",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2661609/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-14098",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "ソフトビニール",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "［BINIVINI BABY］SOFT VINYL FIGURE 魔法少女まどか☆マギカ 鹿目まどか / 暁美ほむら / 巴マミ",
-            "zh": "[BINIVINI BABY]SOFT VINYL FIGURE 魔法少女小圆 鹿目圆 / 晓美焰 / 巴麻美",
-            "ko": "[BINIVINI BABY] SOFT VINYL FIGURE 마법소녀 마도카☆마기카 카나메 마도카 / 아케미 호무라 / 토모에 마미",
-            "en": "［BINIVINI BABY］SOFT VINYL FIGURE 魔法少女まどか☆マギカ 鹿目まどか / 暁美ほむら / 巴マミ"
-          },
-          "release_date": "2023-08",
-          "price_jpy": 7590,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/14098/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-madoka-2633404",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PLUSH",
-          "subline": "バンプレスト景品",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Fluffy Puffy～キュゥべえ＆べべ～",
-            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 Fluffy Puffy~丘比&贝贝~",
-            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 Fluffy Puffy ~큐베 & 베베~",
-            "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Fluffy Puffy - キュゥべえ＆べべ -"
-          },
-          "release_date": "2023-05-25",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_madoka_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2633404/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-13183",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "HELLO! GOOD SMILE",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 佐倉杏子",
-            "zh": "HELLO! GOOD SMILE 佐仓杏子",
-            "ko": "HELLO! GOOD SMILE 사쿠라 쿄코",
-            "en": "HELLO! GOOD SMILE 佐倉杏子"
-          },
-          "release_date": "2023-01",
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/13183/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-13181",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "HELLO! GOOD SMILE",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 巴マミ",
-            "zh": "HELLO! GOOD SMILE 巴麻美",
-            "ko": "HELLO! GOOD SMILE 토모에 마미",
-            "en": "HELLO! GOOD SMILE 巴マミ"
-          },
-          "release_date": "2023-01",
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/13181/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-13182",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "HELLO! GOOD SMILE",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 美樹さやか",
-            "zh": "HELLO! GOOD SMILE 美树沙耶香",
-            "ko": "HELLO! GOOD SMILE 미키 사야카",
-            "en": "HELLO! GOOD SMILE 美樹さやか"
-          },
-          "release_date": "2023-01",
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/13182/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-12957",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "HELLO! GOOD SMILE",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 暁美ほむら",
-            "zh": "HELLO! GOOD SMILE 晓美焰",
-            "ko": "HELLO! GOOD SMILE 아케미 호무라",
-            "en": "HELLO! GOOD SMILE 暁美ほむら"
-          },
-          "release_date": "2022-11",
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/12957/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-12956",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "HELLO! GOOD SMILE",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 鹿目まどか",
-            "zh": "HELLO! GOOD SMILE 鹿目圆",
-            "ko": "HELLO! GOOD SMILE 카나메 마도카",
-            "en": "HELLO! GOOD SMILE 鹿目まどか"
-          },
-          "release_date": "2022-11",
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/12956/"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-11902",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "1/8スケールフィギュア",
-          "series_key": "madoka_magireco",
-          "series_labels": {
-            "zh": "魔法纪录",
-            "en": "Magia Record",
-            "ja": "マギアレコード",
-            "ko": "마기아 레코드"
-          },
-          "names": {
-            "ja": "アリナ・グレイ",
-            "zh": "阿莉娜·格雷",
-            "ko": "아리나 그레이",
-            "en": "アリナ グレイ"
-          },
-          "release_date": "2022-10",
-          "price_jpy": 18150,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_en"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.info/ja/product/11902/"
-          ]
-        }
-      ],
       "renamed": []
     }
   ]
