@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
-  "generated_at": "2026-12-06T00:49:04.842Z",
+  "updated_at": "2026-12-07",
+  "generated_at": "2026-12-07T00:59:43.043Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,323 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-06T00:48:29.335Z",
+    "generated_at": "2026-12-07T00:59:17.918Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T00:59:43.043Z",
+      "total_before": 42362,
+      "total_after": 42364,
+      "added_count": 2,
+      "changed_count": 4,
+      "removed_count": 0,
+      "watched_count": 1,
+      "merged_count": 0,
+      "backfilled_count": 0,
+      "renamed_count": 0,
+      "premium_bandai_count": 0,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "lego": 4,
+        "gundam": 1,
+        "pokemon": 1
+      },
+      "reason_counts": {
+        "new": 2,
+        "release": 1,
+        "source": 2,
+        "name": 1
+      },
+      "interest_tags": [
+        "lego",
+        "gundam",
+        "seed",
+        "pokemon"
+      ],
+      "watch_tags": [
+        "seed"
+      ],
+      "added": [
+        {
+          "kit_id": "lego-42243-10",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Mighty Machines Series 1 - Sealed Box",
+            "zh": "Mighty Machines Series 1 - Sealed Box",
+            "ko": "Mighty Machines Series 1 - Sealed Box",
+            "en": "Mighty Machines Series 1 - Sealed Box"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-10/"
+          ]
+        },
+        {
+          "kit_id": "lego-4000050-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "LEGO Exclusive",
+          "series_key": "lego_lego_exclusive",
+          "series_labels": {
+            "zh": "乐高独家",
+            "en": "LEGO Exclusive",
+            "ja": "LEGO Exclusive",
+            "ko": "레고 단독"
+          },
+          "names": {
+            "ja": "LEGO Operaciones de México",
+            "zh": "LEGO Operaciones de México",
+            "ko": "LEGO Operaciones de México",
+            "en": "LEGO Operaciones de México"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/4000050-1/"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "tamashii-15982",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "FIGUARTS_MINI",
+          "subline": "Figuarts mini",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "Figuarts mini キラ・ヤマト （2026年12月発売）",
+            "zh": "Figuarts mini 基拉·大和 (2026年12月发售)",
+            "ko": "Figuarts mini 키라 야마토 (2026년 12월 발매)",
+            "en": "Figuarts mini キラ ヤマト (2026年12月発売)"
+          },
+          "release_date": "2026-12-26",
+          "price_jpy": 3850,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "release"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15982/",
+            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "academy-2127",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_FIGURE",
+          "subline": "완구",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 LCD 파트너즈 몬스터볼",
+            "zh": "포켓몬 LCD 파트너즈 몬스터볼",
+            "ko": "포켓몬 LCD 파트너즈 몬스터볼",
+            "en": "포켓몬 LCD 파트너즈 몬스터볼"
+          },
+          "release_date": "2026-11",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2127"
+          ]
+        },
+        {
+          "kit_id": "lego-40918-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Christmas",
+          "series_key": "lego_seasonal",
+          "series_labels": {
+            "zh": "节日",
+            "en": "Seasonal",
+            "ja": "Seasonal",
+            "ko": "시즌"
+          },
+          "names": {
+            "ja": "Winter Snow Globe",
+            "zh": "Winter Snow Globe",
+            "ko": "Winter Snow Globe",
+            "en": "Winter Snow Globe"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/40918-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-newark-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "LEGO Brand Store",
+          "series_key": "lego_lego_brand_store",
+          "series_labels": {
+            "zh": "乐高品牌零售店",
+            "en": "LEGO Brand Store",
+            "ja": "LEGO Brand Store",
+            "ko": "레고 스토어"
+          },
+          "names": {
+            "ja": "LEGO Store Grand Opening Exclusive Set, Christiana Mall, Newark, DE",
+            "zh": "LEGO Store Grand Opening Exclusive 套装, Christiana Mall, Newark, DE",
+            "ko": "LEGO Store Grand Opening Exclusive 세트, Christiana Mall, Newark, DE",
+            "en": "LEGO Store Grand Opening Exclusive Set, Christiana Mall, Newark, DE"
+          },
+          "release_date": "2010",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/NEWARK-1/"
+          ]
+        }
+      ],
+      "removed": [],
+      "watched": [
+        {
+          "kit_id": "tamashii-15982",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "FIGUARTS_MINI",
+          "subline": "Figuarts mini",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "Figuarts mini キラ・ヤマト （2026年12月発売）",
+            "zh": "Figuarts mini 基拉·大和 (2026年12月发售)",
+            "ko": "Figuarts mini 키라 야마토 (2026년 12월 발매)",
+            "en": "Figuarts mini キラ ヤマト (2026年12月発売)"
+          },
+          "release_date": "2026-12-26",
+          "price_jpy": 3850,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "release"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15982/",
+            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        }
+      ],
+      "merged": [],
+      "backfilled": [],
+      "renamed": []
+    },
     {
       "date": "2026-12-06",
       "generated_at": "2026-12-06T00:49:04.842Z",
@@ -21059,10 +21371,10 @@
             "ko": "포켓몬"
           },
           "names": {
-            "ja": "포켓몬 LCD 파트너즈 몬스터",
-            "zh": "宝可梦 LCD 伙伴 精灵",
-            "ko": "포켓몬 LCD 파트너즈 몬스터",
-            "en": "포켓몬 LCD 파트너즈 몬스터"
+            "ja": "포켓몬 LCD 파트너즈 몬스터볼",
+            "zh": "포켓몬 LCD 파트너즈 몬스터볼",
+            "ko": "포켓몬 LCD 파트너즈 몬스터볼",
+            "en": "포켓몬 LCD 파트너즈 몬스터볼"
           },
           "release_date": "2026-11",
           "price_jpy": null,
@@ -40207,2542 +40519,6 @@
       "merged": [],
       "backfilled": [],
       "renamed": []
-    },
-    {
-      "date": "2026-11-06",
-      "generated_at": "2026-11-06T06:04:20.342Z",
-      "total_before": 39198,
-      "total_after": 39299,
-      "added_count": 37,
-      "changed_count": 120,
-      "removed_count": 0,
-      "watched_count": 120,
-      "merged_count": 0,
-      "backfilled_count": 0,
-      "premium_bandai_count": 28,
-      "bbx_count": 37,
-      "franchise_counts": {
-        "gundam": 84,
-        "madoka": 29,
-        "pokemon": 7,
-        "beyblade": 37
-      },
-      "reason_counts": {
-        "new": 37,
-        "name": 111,
-        "series": 119
-      },
-      "interest_tags": [
-        "gundam",
-        "seed",
-        "madoka",
-        "pokemon",
-        "premium_bandai",
-        "beyblade",
-        "bbx",
-        "bbx_cx",
-        "bbx_limited",
-        "00",
-        "bbx_ux",
-        "bbx_bx"
-      ],
-      "watch_tags": [
-        "seed",
-        "00"
-      ],
-      "added": [
-        {
-          "kit_id": "tamashii-16254",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "エールストライクガンダム -THE GUNDAM BASE LIMITED-",
-            "zh": "翔翼型强袭高达 -THE GUNDAM BASE LIMITED-",
-            "ko": "에일 스트라이크건담 -THE 건담 BASE LIMITED-",
-            "en": "エールStrike Gundam -THE GUNDAM BASE LIMITED-"
-          },
-          "release_date": "2026-11",
-          "price_jpy": 33000,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16254/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1146449",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア",
-            "zh": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア",
-            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア"
-          },
-          "release_date": "2027-09",
-          "price_jpy": 8800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global",
-            "claynel_madoka_jp"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1146449",
-            "https://www.claynel.jp/products/?item_id=12521"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1146889",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア",
-            "zh": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア",
-            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア"
-          },
-          "release_date": "2027-09",
-          "price_jpy": 8800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global",
-            "claynel_madoka_jp"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1146889",
-            "https://www.claynel.jp/products/?item_id=12520"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1146448",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア",
-            "zh": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア",
-            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア",
-            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア"
-          },
-          "release_date": "2027-08",
-          "price_jpy": 8800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global",
-            "claynel_madoka_jp"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1146448",
-            "https://www.claynel.jp/products/?item_id=12405"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329455273",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "12インチ エルフーンのみがわりぬいぐるみ",
-            "zh": "12英寸 风妖精替身毛绒玩偶",
-            "ko": "12인치 엘풍 대타출동 봉제인형",
-            "en": "12インチ エルフーンのみがわりぬいぐるみ"
-          },
-          "release_date": null,
-          "price_jpy": 4840,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329455273.html"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1146963",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_ACTION",
-          "subline": "BUZZmod.",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら",
-            "zh": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら",
-            "ko": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら",
-            "en": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら"
-          },
-          "release_date": null,
-          "price_jpy": 12000,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1146963"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1146450",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_ACTION",
-          "subline": "BUZZmod.",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか",
-            "zh": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか",
-            "ko": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか",
-            "en": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか"
-          },
-          "release_date": null,
-          "price_jpy": 12000,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1146450"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g10642",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 暁美ほむら",
-            "zh": "HELLO! GOOD SMILE 暁美ほむら",
-            "ko": "HELLO! GOOD SMILE 暁美ほむら",
-            "en": "HELLO! GOOD SMILE 暁美ほむら"
-          },
-          "release_date": null,
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/10642"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1138609",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 鹿目まどか オーロラVer.",
-            "zh": "HELLO! GOOD SMILE 鹿目圆 极光Ver.",
-            "ko": "HELLO! GOOD SMILE 카나메 마도카 오로라 Ver.",
-            "en": "HELLO! GOOD SMILE 鹿目まどか オーロラVer."
-          },
-          "release_date": null,
-          "price_jpy": 2000,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1138609"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g10866",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_MINI",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "HELLO! GOOD SMILE 巴マミ",
-            "zh": "HELLO! GOOD SMILE 巴マミ",
-            "ko": "HELLO! GOOD SMILE 巴マミ",
-            "en": "HELLO! GOOD SMILE 巴マミ"
-          },
-          "release_date": null,
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/10866"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1147107",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "POP UP PARADE",
-          "series_key": "madoka_walpurgis",
-          "series_labels": {
-            "zh": "瓦尔普吉斯的回天",
-            "en": "Walpurgisnacht: Rising",
-            "ja": "ワルプルギスの廻天",
-            "ko": "발푸르기스의 회천"
-          },
-          "names": {
-            "ja": "POP UP PARADE SP 鹿目まどか 〈ワルプルギスの廻天〉 Ver.",
-            "zh": "POP UP PARADE SP 鹿目圆 〈瓦尔普吉斯的回天〉 Ver.",
-            "ko": "POP UP PARADE SP 카나메 마도카 〈발푸르기스의 회천〉 Ver.",
-            "en": "POP UP PARADE SP 鹿目まどか 〈ワルプルギスの廻天〉 Ver."
-          },
-          "release_date": null,
-          "price_jpy": 880,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1147107"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g55557",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "POP UP PARADE",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "POP UP PARADE 暁美ほむら",
-            "zh": "POP UP PARADE 晓美焰",
-            "ko": "POP UP PARADE 아케미 호무라",
-            "en": "POP UP PARADE 暁美ほむら"
-          },
-          "release_date": null,
-          "price_jpy": 4800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/55557"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g10524",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "POP UP PARADE",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "POP UP PARADE 佐倉杏子",
-            "zh": "POP UP PARADE 佐仓杏子",
-            "ko": "POP UP PARADE 사쿠라 쿄코",
-            "en": "POP UP PARADE 佐倉杏子"
-          },
-          "release_date": null,
-          "price_jpy": 4800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/10524"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g10018",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "POP UP PARADE",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "POP UP PARADE 鹿目まどか",
-            "zh": "POP UP PARADE 鹿目まどか",
-            "ko": "POP UP PARADE 鹿目まどか",
-            "en": "POP UP PARADE 鹿目まどか"
-          },
-          "release_date": null,
-          "price_jpy": 4800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/10018"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g10412",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "POP UP PARADE",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "POP UP PARADE 美樹さやか",
-            "zh": "POP UP PARADE 美树沙耶香",
-            "ko": "POP UP PARADE 미키 사야카",
-            "en": "POP UP PARADE 美樹さやか"
-          },
-          "release_date": null,
-          "price_jpy": 4800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/10412"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g55558",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_SCALE",
-          "subline": "POP UP PARADE",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "POP UP PARADE 百江なぎさ",
-            "zh": "POP UP PARADE 百江渚",
-            "ko": "POP UP PARADE 모모에 나기사",
-            "en": "POP UP PARADE 百江なぎさ"
-          },
-          "release_date": null,
-          "price_jpy": 4800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/55558"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329453880",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "エルフーンのみがわりぬいぐるみ",
-            "zh": "风妖精替身毛绒玩偶",
-            "ko": "엘풍 대타출동 봉제인형",
-            "en": "エルフーンのみがわりぬいぐるみ"
-          },
-          "release_date": null,
-          "price_jpy": 1760,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329453880.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329455259",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "エルフーンのみがわりぬいぐるみマスコット",
-            "zh": "风妖精替身毛绒挂件",
-            "ko": "엘풍 대타출동 봉제인형 마스코트",
-            "en": "エルフーンのみがわりぬいぐるみマスコット"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329455259.html"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g1137469",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PLUSH",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_rebellion",
-          "series_labels": {
-            "zh": "叛逆的物语",
-            "en": "Rebellion",
-            "ja": "叛逆の物語",
-            "ko": "반역의 이야기"
-          },
-          "names": {
-            "ja": "くりぱん ぬいぐるみ アルティメットまどか / 悪魔ほむら",
-            "zh": "Kuripan 毛绒玩偶 究极小圆 / 恶魔焰",
-            "ko": "쿠리판 봉제인형 얼티밋 마도카 / 악마 호무라",
-            "en": "くりぱん ぬいぐるみ アルティメットまどか / 悪魔ほむら"
-          },
-          "release_date": null,
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/1137469"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-madoka-g60079",
-          "change_type": "added",
-          "franchise": "madoka",
-          "grade_code": "MADOKA_PLUSH",
-          "subline": "Good Smile Company",
-          "series_key": "madoka_tv",
-          "series_labels": {
-            "zh": "魔法少女小圆",
-            "en": "Madoka Magica",
-            "ja": "まどか☆マギカ",
-            "ko": "마도카 마기카"
-          },
-          "names": {
-            "ja": "くりぱん ぬいぐるみ 鹿目まどか / 暁美ほむら / 巴マミ / 佐倉杏子 / 美樹さやか",
-            "zh": "Kuripan 毛绒玩偶 鹿目圆 / 晓美焰 / 巴麻美 / 佐仓杏子 / 美树沙耶香",
-            "ko": "쿠리판 봉제인형 카나메 마도카 / 아케미 호무라 / 토모에 마미 / 사쿠라 쿄코 / 미키 사야카",
-            "en": "くりぱん ぬいぐるみ 鹿目まどか / 暁美ほむら / 巴マミ / 佐倉杏子 / 美樹さやか"
-          },
-          "release_date": null,
-          "price_jpy": 4400,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "madoka"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "good_smile_madoka_global"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/ja/product/60079"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "tamashii-16191",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ブラックナイトスコード カルラ",
-            "zh": "黑骑士小队 迦楼罗",
-            "ko": "블랙 나이트 스쿼드 카루라",
-            "en": "ブラックナイトスコード カルラ"
-          },
-          "release_date": "2027-04",
-          "price_jpy": 26400,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16191/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16192",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ブラックナイトスコード カルラ専用エフェクトパーツセット",
-            "zh": "黑骑士小队 迦楼罗专用特效件套装",
-            "ko": "블랙 나이트 스쿼드 카루라 전용 이펙트 파츠 세트",
-            "en": "ブラックナイトスコード カルラCustomエフェクトParts Set"
-          },
-          "release_date": "2027-04",
-          "price_jpy": 6050,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16192/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "converge-core56",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "CONVERGE",
-          "subline": "FW GUNDAM CONVERGE CORE",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "FW GUNDAM CONVERGE CORE フリーダムガンダム＆プロヴィデンスガンダム【プレミアムバンダイ限定】",
-            "zh": "FW GUNDAM CONVERGE CORE 自由高达&天意高达【PREMIUM BANDAI 限定】",
-            "ko": "FW 건담 CONVERGE CORE 프리덤건담&프로비던스건담【프리미엄 반다이한정】",
-            "en": "FW GUNDAM CONVERGE CORE Freedom Gundam＆Providence Gundam [Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 6360,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/converge/core56/",
-            "https://www.bandai.co.jp/candy/gundam/converge/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16139",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ストライクノワールガンダム (20th MEMORIAL COLOR)",
-            "zh": "漆黑强袭高达 (20th MEMORIAL COLOR)",
-            "ko": "스트라이크 느와르 건담 (20th MEMORIAL COLOR)",
-            "en": "StrikeノワールGundam (20th MEMORIAL COLOR)"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 39600,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16139/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16032",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "TAMASHII_OTHER",
-          "subline": "ABSOLUTE ACT",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ストライクフリーダムガンダム",
-            "zh": "强袭自由高达",
-            "ko": "스트라이크 프리덤건담",
-            "en": "Strike Freedom Gundam"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 16500,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16032/",
-            "https://tamashiiweb.com/item_brand/absolute-act/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb33",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダム【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G 프레임 FA 데스티니건담【프리미엄 반다이한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam [Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb33/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb34",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダムSpecII[最終決戦イメージカラー]【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达SpecII[最终决战印象配色]【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA 데스티니건담SpecII [최종 결전 이미지 컬러]【프리미엄 반다이 한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam SpecII [Final Battleイメージカラー][Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb34/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16006",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ミーティア",
-            "zh": "流星装备",
-            "ko": "미티어",
-            "en": "ミーティア"
-          },
-          "release_date": "2027-02",
-          "price_jpy": 88000,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16006/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15971",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini カガリ・ユラ・アスハ",
-            "zh": "Figuarts mini 卡嘉莉·由拉·阿斯哈",
-            "ko": "Figuarts mini 카가리 유라 아스하",
-            "en": "Figuarts mini カガリ ユラ アスハ"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15971/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15970",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini シン・アスカ",
-            "zh": "Figuarts mini 飞鸟真",
-            "ko": "Figuarts mini 신 아스카",
-            "en": "Figuarts mini シン アスカ"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15970/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15969",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini ルナマリア・ホーク",
-            "zh": "Figuarts mini 露娜玛丽亚·霍克",
-            "ko": "Figuarts mini 루나마리아 호크",
-            "en": "Figuarts mini ルナマリア ホーク"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15969/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16151",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "インフィニットジャスティスガンダム（SEED FREEDOM ZERO Ver.）",
-            "zh": "无限正义高达(SEED FREEDOM ZERO Ver.)",
-            "ko": "인피니트 저스티스건담（SEED FREEDOM ZERO Ver.）",
-            "en": "Infinite Justice Gundam (SEED FREEDOM ZERO Ver.)"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 19800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16151/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16166",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ストライクガンダム ENGINEERING EDITION",
-            "zh": "强袭高达 ENGINEERING EDITION",
-            "ko": "스트라이크건담 ENGINEERING EDITION",
-            "en": "Strike Gundam ENGINEERING EDITION"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 19800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16166/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16165",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ライジングフリーダムガンダム ラディアンスグランジャー",
-            "zh": "飞升自由高达 光辉格兰杰",
-            "ko": "라이징 프리덤 건담 래디언스 그랜저",
-            "en": "Rising Freedom Gundam ラディアンスグランジャー"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 26400,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16165/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb35",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "victory",
-          "series_labels": {
-            "zh": "V",
-            "en": "V",
-            "ja": "V",
-            "ko": "V"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA V2アサルトバスターガンダム オプションパーツセット＆大口径ビームキャノン【PB限定】",
-            "zh": "机动战士高达 G FRAME FA V2突击爆破高达 配件包&大口径光束加农炮【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA V2어설트 버스터 건담 옵션 파츠 세트 & 대구경 빔 캐논【PB 한정】",
-            "en": "Mobile Suit Gundam GフレームFA V2 Assault Buster Gundam Option Parts Set＆大口径ビームキャノン[PBLimited]"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 4500,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb35/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15981",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini アスラン・ザラ （2026年12月発売）",
-            "zh": "Figuarts mini 阿斯兰·萨拉 (2026年12月发售)",
-            "ko": "Figuarts mini 아스란 자라 (2026년 12월 발매)",
-            "en": "Figuarts mini アスラン ザラ (2026年12月発売)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15981/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15982",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini キラ・ヤマト （2026年12月発売）",
-            "zh": "Figuarts mini 基拉·大和 (2026年12月发售)",
-            "ko": "Figuarts mini 키라 야마토 (2026년 12월 발매)",
-            "en": "Figuarts mini キラ ヤマト (2026年12月発売)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15982/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15983",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini ラクス・クライン （2026年12月発売）",
-            "zh": "Figuarts mini 拉克丝·克莱因 (2026年12月发售)",
-            "ko": "Figuarts mini 라크스 클라인 (2026년 12월 발매)",
-            "en": "Figuarts mini ラクス クライン (2026年12月発売)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15983/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000254949",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "RG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＲＧ 1 / 144 ガンダムアストレイゴールドフレーム天ハナ",
-            "zh": "RG 1 / 144 异端高达金色机天花",
-            "ko": "RG 1/144 건담 어스트레이 골드 프레임 아마츠 하나 (2026년)",
-            "en": "ＲＧ 1 / 144 Gundam Astrayゴールドフレーム天ハナ[Reissue]"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000254949/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15972",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ZGMF-X20A STRIKE FREEDOM GUNDAM RENEWAL",
-            "zh": "ZGMF-X20A STRIKE FREEDOM GUNDAM RENEWAL",
-            "ko": "ZGMF-X20A STRIKE FREEDOM 건담 RENEWAL",
-            "en": "ZGMF-X20A STRIKE FREEDOM GUNDAM RENEWAL"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 4400,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15972/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [
-        {
-          "kit_id": "tamashii-16191",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ブラックナイトスコード カルラ",
-            "zh": "黑骑士小队 迦楼罗",
-            "ko": "블랙 나이트 스쿼드 카루라",
-            "en": "ブラックナイトスコード カルラ"
-          },
-          "release_date": "2027-04",
-          "price_jpy": 26400,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16191/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16192",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ブラックナイトスコード カルラ専用エフェクトパーツセット",
-            "zh": "黑骑士小队 迦楼罗专用特效件套装",
-            "ko": "블랙 나이트 스쿼드 카루라 전용 이펙트 파츠 세트",
-            "en": "ブラックナイトスコード カルラCustomエフェクトParts Set"
-          },
-          "release_date": "2027-04",
-          "price_jpy": 6050,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16192/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "converge-core56",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "CONVERGE",
-          "subline": "FW GUNDAM CONVERGE CORE",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "FW GUNDAM CONVERGE CORE フリーダムガンダム＆プロヴィデンスガンダム【プレミアムバンダイ限定】",
-            "zh": "FW GUNDAM CONVERGE CORE 自由高达&天意高达【PREMIUM BANDAI 限定】",
-            "ko": "FW 건담 CONVERGE CORE 프리덤건담&프로비던스건담【프리미엄 반다이한정】",
-            "en": "FW GUNDAM CONVERGE CORE Freedom Gundam＆Providence Gundam [Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 6360,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/converge/core56/",
-            "https://www.bandai.co.jp/candy/gundam/converge/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16139",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ストライクノワールガンダム (20th MEMORIAL COLOR)",
-            "zh": "漆黑强袭高达 (20th MEMORIAL COLOR)",
-            "ko": "스트라이크 느와르 건담 (20th MEMORIAL COLOR)",
-            "en": "StrikeノワールGundam (20th MEMORIAL COLOR)"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 39600,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16139/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16032",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "TAMASHII_OTHER",
-          "subline": "ABSOLUTE ACT",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ストライクフリーダムガンダム",
-            "zh": "强袭自由高达",
-            "ko": "스트라이크 프리덤건담",
-            "en": "Strike Freedom Gundam"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 16500,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16032/",
-            "https://tamashiiweb.com/item_brand/absolute-act/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb33",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダム【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G 프레임 FA 데스티니건담【프리미엄 반다이한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam [Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb33/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb34",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダムSpecII[最終決戦イメージカラー]【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA 命运高达SpecII[最终决战印象配色]【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA 데스티니건담SpecII [최종 결전 이미지 컬러]【프리미엄 반다이 한정】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam SpecII [Final Battleイメージカラー][Premium BandaiLimited]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb34/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16006",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ミーティア",
-            "zh": "流星装备",
-            "ko": "미티어",
-            "en": "ミーティア"
-          },
-          "release_date": "2027-02",
-          "price_jpy": 88000,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16006/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15971",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini カガリ・ユラ・アスハ",
-            "zh": "Figuarts mini 卡嘉莉·由拉·阿斯哈",
-            "ko": "Figuarts mini 카가리 유라 아스하",
-            "en": "Figuarts mini カガリ ユラ アスハ"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15971/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15970",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini シン・アスカ",
-            "zh": "Figuarts mini 飞鸟真",
-            "ko": "Figuarts mini 신 아스카",
-            "en": "Figuarts mini シン アスカ"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15970/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15969",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini ルナマリア・ホーク",
-            "zh": "Figuarts mini 露娜玛丽亚·霍克",
-            "ko": "Figuarts mini 루나마리아 호크",
-            "en": "Figuarts mini ルナマリア ホーク"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15969/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16151",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "インフィニットジャスティスガンダム（SEED FREEDOM ZERO Ver.）",
-            "zh": "无限正义高达(SEED FREEDOM ZERO Ver.)",
-            "ko": "인피니트 저스티스건담（SEED FREEDOM ZERO Ver.）",
-            "en": "Infinite Justice Gundam (SEED FREEDOM ZERO Ver.)"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 19800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16151/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16166",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ストライクガンダム ENGINEERING EDITION",
-            "zh": "强袭高达 ENGINEERING EDITION",
-            "ko": "스트라이크건담 ENGINEERING EDITION",
-            "en": "Strike Gundam ENGINEERING EDITION"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 19800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16166/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16165",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ライジングフリーダムガンダム ラディアンスグランジャー",
-            "zh": "飞升自由高达 光辉格兰杰",
-            "ko": "라이징 프리덤 건담 래디언스 그랜저",
-            "en": "Rising Freedom Gundam ラディアンスグランジャー"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 26400,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16165/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "gframe-fapb35",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GFRAME",
-          "subline": "Mobile Suit Gundam G Frame FA",
-          "series_key": "victory",
-          "series_labels": {
-            "zh": "V",
-            "en": "V",
-            "ja": "V",
-            "ko": "V"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA V2アサルトバスターガンダム オプションパーツセット＆大口径ビームキャノン【PB限定】",
-            "zh": "机动战士高达 G FRAME FA V2突击爆破高达 配件包&大口径光束加农炮【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 G프레임 FA V2어설트 버스터 건담 옵션 파츠 세트 & 대구경 빔 캐논【PB 한정】",
-            "en": "Mobile Suit Gundam GフレームFA V2 Assault Buster Gundam Option Parts Set＆大口径ビームキャノン[PBLimited]"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 4500,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/gframe/faPb35/",
-            "https://www.bandai.co.jp/candy/gundam/gframe/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15981",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini アスラン・ザラ （2026年12月発売）",
-            "zh": "Figuarts mini 阿斯兰·萨拉 (2026年12月发售)",
-            "ko": "Figuarts mini 아스란 자라 (2026년 12월 발매)",
-            "en": "Figuarts mini アスラン ザラ (2026年12月発売)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15981/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15982",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini キラ・ヤマト （2026年12月発売）",
-            "zh": "Figuarts mini 基拉·大和 (2026年12月发售)",
-            "ko": "Figuarts mini 키라 야마토 (2026년 12월 발매)",
-            "en": "Figuarts mini キラ ヤマト (2026年12月発売)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15982/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15983",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "FIGUARTS_MINI",
-          "subline": "Figuarts mini",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "Figuarts mini ラクス・クライン （2026年12月発売）",
-            "zh": "Figuarts mini 拉克丝·克莱因 (2026年12月发售)",
-            "ko": "Figuarts mini 라크스 클라인 (2026년 12월 발매)",
-            "en": "Figuarts mini ラクス クライン (2026年12月発売)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15983/",
-            "https://tamashiiweb.com/item_brand/figuarts_mini/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000254949",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "RG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＲＧ 1 / 144 ガンダムアストレイゴールドフレーム天ハナ",
-            "zh": "RG 1 / 144 异端高达金色机天花",
-            "ko": "RG 1/144 건담 어스트레이 골드 프레임 아마츠 하나 (2026년)",
-            "en": "ＲＧ 1 / 144 Gundam Astrayゴールドフレーム天ハナ[Reissue]"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000254949/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-15972",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_UNIVERSE",
-          "subline": "GUNDAM UNIVERSE",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ZGMF-X20A STRIKE FREEDOM GUNDAM RENEWAL",
-            "zh": "ZGMF-X20A STRIKE FREEDOM GUNDAM RENEWAL",
-            "ko": "ZGMF-X20A STRIKE FREEDOM 건담 RENEWAL",
-            "en": "ZGMF-X20A STRIKE FREEDOM GUNDAM RENEWAL"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 4400,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "seed"
-          ],
-          "change_reasons": [
-            "name",
-            "series"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/15972/",
-            "https://tamashiiweb.com/item_brand/gundam_universe/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        }
-      ],
-      "merged": [],
-      "backfilled": [],
-      "renamed": [
-        {
-          "kit_id": "pokemon-center-4521329420752",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "760 ぬいぐるみ Pok&eacute;mon fit キテルグマ",
-            "zh": "760 毛绒玩偶 宝可梦 fit 穿着熊",
-            "ko": "760 봉제인형 Pokémon fit 이븐곰",
-            "en": "760 ぬいぐるみ Pok&eacute;mon fit キテルグマ"
-          },
-          "release_date": null,
-          "price_jpy": 1760,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329420752.html"
-          ]
-        }
-      ],
-      "renamed_count": 1
     }
   ]
 }
