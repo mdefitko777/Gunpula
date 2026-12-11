@@ -30,12 +30,27 @@ export function mdIdToLocal(id) {
   return s;
 }
 
-const cleanMove = (mv) => (mv && mv.name ? { name: nfkc(mv.name), type: nfkc(mv.type || "") || undefined } : null);
+/** Move as published: name/type, plus what the battle helper needs — category (Physical/Special: which attack stat
+ *  the move reads) and ar = the sheet's attack-roulette multiplier in percent (100 = neutral; Moves AR tab). */
+const cleanMove = (mv, moveAr = {}) => {
+  if (!mv || !mv.name) return null;
+  // a few sheet cells carry trailing junk ("Crunch ?? ?? ??", "Close Combat 10 20 50")
+  const name = nfkc(mv.name).replace(/(\s+(\?\?|\d+))+$/, "").trim();
+  const ar = moveAr[mv.name]?.ar ?? moveAr[name]?.ar;
+  return {
+    name,
+    type: nfkc(mv.type || "") || undefined,
+    category: /^(Physical|Special)$/.test(mv.category || "") ? mv.category : undefined,
+    ar: typeof ar === "number" ? ar : undefined,
+  };
+};
 
 export async function loadMezastarDex() {
   const stats = await J("stats_allsets.json");
   const pool = await J("pool.json");
   const bulbaJp = await J("bulba_jp_reference.json");
+  const moveAr = (await J("move_ar.json")).moves || {};
+  const wheels = (await J("ar_wheel.json")).tags || {};
   const intl = new Map();
   for (const x of stats) {
     const grade = Number((String(x.rarity).match(/^(\d)\s*★/) || [])[1]) || null;
@@ -47,8 +62,10 @@ export async function loadMezastarDex() {
       gimmick: x.gimmick || null,
       sheet_types: x.types || [],
       stats: { hp: x.hp, atk: x.atk, def: x.def, spa: x.spa, spd: x.spd, spe: x.spe, energy: x.pe },
-      move: cleanMove(x.move1),
-      move2: cleanMove(x.move2),
+      move: cleanMove(x.move1, moveAr),
+      move2: cleanMove(x.move2, moveAr),
+      // printed attack-roulette wheel of this tag [low, mid, high] (sheet columns 38–40); missing for some tags
+      wheel: wheels[x.id]?.w || null,
     });
   }
   const poolTypes = new Map((pool.tags || []).map((t) => [t.id, (t.types || []).map(nfkc)]));

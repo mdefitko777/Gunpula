@@ -1,6 +1,7 @@
 // Merge the international edition (one serial space shared by EN/HK, TC/TW, KR, SC/CN) into
 // mezastar-intl.json. Join key: printed serial (1-1-001, R-1-1); legacy and promo tags have no
 // serial and are joined by (set, species) or kept per region with stable synthetic ids.
+import { readFileSync } from "node:fs";
 import { nfkc, pad3, sha8, slug, uniq } from "./lib/util.mjs";
 import { assignPrintingIds, stickyTag } from "./lib/ids.mjs";
 
@@ -49,6 +50,9 @@ const groupFromGrade = (g) => (g === 6 ? "superstar" : g === 5 ? "star" : g >= 2
 const PROMO_CODE = /^mz-intl:P-[A-Z]-\d+$/;
 const normForm = (f) => nfkc(f || "").toLowerCase().replace(/\b(forme?|style|mode)\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 const formsCompatible = (a, b) => !a || !b || normForm(a) === normForm(b);
+
+// Gigantamax move names PokeAPI does not have (move-names-extra.json)
+const EXTRA_MOVE_NAMES = JSON.parse(readFileSync(new URL("./move-names-extra.json", import.meta.url), "utf8")).moves;
 
 export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null }) {
   /** species(+form) part of a synthetic id: 'lunala', 'urshifu-rapid-strike' */
@@ -428,9 +432,16 @@ export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null })
 
     if (mdx) {
       tag.stats = mdx.stats;
-      tag.move = mdx.move;
-      tag.move2 = mdx.move2;
+      const named = (mv) => {
+        if (!mv) return mv;
+        const n = poke.moveNames(mv.name) || EXTRA_MOVE_NAMES[mv.name];
+        if (!n) tag.anomalies.push(`move name not in PokeAPI: ${mv.name}`);
+        return { ...mv, ko: n?.ko, ja: n?.ja, zh: n?.zh_hans ?? n?.zh };
+      };
+      tag.move = named(mdx.move);
+      tag.move2 = named(mdx.move2);
       tag.gimmick = mdx.gimmick || null;
+      tag.wheel = mdx.wheel || null;
     }
   }
 
@@ -478,7 +489,7 @@ export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null })
       return {
         id: t.id, serial: t.serial, code: t.code, kind: t.kind, grade: t.grade, grade_src: t.grade_src, grade_group: t.grade_group,
         dex: t.dex, form: t.form, form_src: t.form_src, types: t.types, orientation: t.orientation, names: t.names, names_derived: t.names_derived,
-        sets: setsSorted, printings, stats: t.stats, move: t.move, move2: t.move2, gimmick: t.gimmick, promo_variant: t.promo_variant,
+        sets: setsSorted, printings, stats: t.stats, move: t.move, move2: t.move2, gimmick: t.gimmick, wheel: t.wheel, promo_variant: t.promo_variant,
         code_source: t.code_source, anomalies: uniq(t.anomalies),
         _sort: [ordOf.get(setsSorted[0]) ?? 999, KIND_ORDER[t.kind], t.serial && STD.test(t.serial) ? Number(t.serial.slice(-3)) : 0, t.id],
       };

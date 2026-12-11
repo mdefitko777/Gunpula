@@ -26,7 +26,7 @@ the committed revision, then commits only `data/atlas/mezastar-*`).
 | CN `www.pokemonmezastar.com.cn/chuckInformation?id=` `__NEXT_DATA__` | Next.js SSR | exact ★ grade only (no SC printings emitted); malformed codes and duplicated serials are normalised and logged |
 | JP `takaratomy-arts.co.jp/specials/pokemonmezastar/new/{1..4,st1..5,dc1..5,gs1..5}.html`, `/new/special/` | static HTML | JA names, grade group, kira flag, full + thumbnail images, 146 promos |
 | Bulbapedia MediaWiki API (`action=parse`, category `Mezastar expansion sets`, `Promotional tags (Mezastar)`, `Pokémon Mezastar`) | JSON | JP: EN species, types, exact grade, Gorgeous (`…G`), Ultra Beast (`…-U0n`) and Legacy rows, promo campaigns, set release dates; HK launch day |
-| `vendor/mezastar-dex` (MIT, see its README/LICENSE) | vendored JSON | international stats/energy/moves/gimmicks, community codes for legacy/promo tags, curated types; JP stats (from Bulbapedia) |
+| `vendor/mezastar-dex` (MIT, see its README/LICENSE) | vendored JSON | international stats/energy/moves/gimmicks, move attack-roulette multipliers (`move_ar.json`), per-tag roulette wheels (`ar_wheel.json`), community codes for legacy/promo tags, curated types; JP stats (from Bulbapedia) |
 | PokeAPI CSV at a pinned commit (`lib/pokeapi.mjs` `POKEAPI_SHA`): `pokemon_species_names`, `pokemon`, `pokemon_types`, `types`, `pokemon_forms`, `pokemon_form_names` | static CSV | dex numbers, ko/ja/zh-Hant/en fallback names incl. form names, form markers in TC/KR names, form-aware types, name validation |
 
 Politeness: one User-Agent `HobbyAtlasDataBot/1.0 (+https://github.com/mdefitko777/Gunpula)`, ≥1.1 s between
@@ -80,10 +80,18 @@ Printing ids are what the app keeps in the collection (one owned item per langua
   tags:[{id, serial?, code?, kind, grade?, grade_src?, grade_group, dex, form?, form_src?, types[], orientation?,
          names{ko,ja,en,zh_hant,zh?}, names_derived?[], sets[], base?, reprint_of?, promo_campaign?, promo_variant?,
          printings:[{id, region, name, img_front?, img_back?, img_thumb?, sets?, url?, variant?, kira?, src?, name_from?, delisted?}],
-         stats?{hp,atk,def,spa,spd,spe,energy}, move?{name,type}, move2?, gimmick?, code_source?, anomalies?[], delisted?}],
-  aliases?{<old id>: <new id>} }
+         stats?{hp,atk,def,spa,spd,spe,energy}, move?{name,type,category?,ar?,ko?,ja?,zh?}, move2?, gimmick?, wheel?[low,mid,high],
+         code_source?, anomalies?[], delisted?}],
+  aliases?{<old id>: <new id>},
+  support_tickets?:[{id, region, name, image?, status: current|past, url, move?, type?, dex?, set?}] }
 ```
 
+* **move** (battle helper in the app): `category` Physical/Special = which attack stat the move reads; `ar` = the
+  community sheet's attack-roulette multiplier for that move in percent (100 = neutral, Moves AR tab); `ko`/`ja`/`zh`
+  = official move names from PokeAPI (`moves.csv` + `move_names.csv`), Gigantamax moves from
+  `move-names-extra.json`. `move2` is the gimmick move (Max/Z/Mega…) when the tag has one. **wheel** = the tag's
+  printed attack-roulette values (sheet columns 38–40); missing for about half the tags.
+* **support_tickets** (KR): `set` = the 탄 the ticket came with (curated in `support-kr.json`).
 * **kind**: `standard | regular | legacy | promo | gorgeous`. **grade_group**: `superstar | star | normal | regular |
   legacy | promo | ultra_beast | special` (JP とくべつなタグ).
 * **grade** (international): KR exact ★ > CN exact ★ > mezastar-dex > grade group (★6/★5 only); `grade_src` says which.

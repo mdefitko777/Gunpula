@@ -77,13 +77,15 @@ const GIMMICK_FORM = /^(mega( [a-z])?|gigantamax|dynamax|crowned( sword| shield)
 
 export async function loadPokeApi() {
   const get = async (f) => parseCsv((await politeFetch(POKEAPI_CSV + f, { maxAgeMs: 30 * 86400e3, accept: "text/csv,*/*" })).text);
-  const [names, pokemon, ptypes, types, pforms, pformNames] = [
+  const [names, pokemon, ptypes, types, pforms, pformNames, moves, moveNameRows] = [
     await get("pokemon_species_names.csv"),
     await get("pokemon.csv"),
     await get("pokemon_types.csv"),
     await get("types.csv"),
     await get("pokemon_forms.csv"),
     await get("pokemon_form_names.csv"),
+    await get("moves.csv"),
+    await get("move_names.csv"),
   ];
   const species = new Map(); // dex -> {ja, ja_hrkt, ko, zh_hant, zh_hans, en}
   const langKey = (id) => Object.keys(LANG).find((k) => LANG[k] === Number(id));
@@ -276,5 +278,24 @@ export async function loadPokeApi() {
     return [...out];
   }
 
-  return { species, resolveEn, resolveLocal, typesFor, typeCombos, lookTypeCombos, name, displayName, nameAgrees, size: species.size };
+  // move names (battle helper in the app shows moves in the UI language): EN name -> {ko, ja, zh_hant, zh_hans}
+  const moveNamesById = new Map();
+  for (const r of moveNameRows) {
+    const key = langKey(r.local_language_id);
+    if (!key) continue;
+    if (!moveNamesById.has(r.move_id)) moveNamesById.set(r.move_id, {});
+    moveNamesById.get(r.move_id)[key] = r.name;
+  }
+  const moveByEn = new Map();
+  for (const m of moves) {
+    const n = moveNamesById.get(m.id);
+    if (!n) continue;
+    // identifier ("max-rockfall") and the EN name ("Max Rockfall") both resolve
+    moveByEn.set(normEn(m.identifier.replace(/-/g, " ")), n);
+    if (n.en) moveByEn.set(normEn(n.en), n);
+  }
+  /** "Psystrike" -> {ko, ja, zh_hant, zh_hans, en} or null */
+  const moveNames = (en) => (en ? moveByEn.get(normEn(en).replace(/[-‐]/g, " ").replace(/\s+/g, " ")) || moveByEn.get(normEn(en)) || null : null);
+
+  return { species, resolveEn, resolveLocal, typesFor, typeCombos, lookTypeCombos, name, displayName, nameAgrees, moveNames, size: species.size };
 }
