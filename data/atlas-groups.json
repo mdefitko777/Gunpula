@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "source": "Generated from data/kits.json, data/atlas-source-taxonomy.json (PokeAPI species), data/gget-series-sections.json, data/atlas/fate-roster.json (Atlas Academy + Mooncell + hand-kept works) and data/atlas/atlas-covers.json by scripts/build_atlas_groups.mjs",
   "channels": {
     "gundam": {
@@ -3280,12 +3280,13 @@
           "pokemon-center-4904790182297",
           "pokemon-center-4904790182303",
           "pokemon-center-4905330037589",
+          "pokemon-center-4905330037626",
           "pokemon-center-4905330037770",
           "pokemon-center-4905330037787",
           "pokemon-center-4905330037794",
           "pokemon-center-4905330037800"
         ],
-        "count": 235
+        "count": 236
       },
       {
         "id": "gen4",
@@ -5999,6 +6000,7 @@
           "pokemon-center-4521329423197",
           "pokemon-center-4521329423203",
           "pokemon-center-4521329423210",
+          "pokemon-center-4521329436319",
           "pokemon-center-4521329437248",
           "pokemon-center-4521329437255",
           "pokemon-center-4521329437262",
@@ -6006,7 +6008,7 @@
           "pokemon-center-4521329454153",
           "pokemon-center-4905330036360"
         ],
-        "count": 544
+        "count": 545
       },
       {
         "id": "pokemon_general",
@@ -6038,6 +6040,7 @@
           "banpresto-2882319",
           "moncolle-mega-lucario-z-roy",
           "banpresto-2842093",
+          "banpresto-2842104",
           "banpresto-2847582",
           "pokemon-kr-138599584",
           "banpresto-2842106",
@@ -6173,7 +6176,7 @@
           "pokemon-center-4521329452982",
           "pokemon-center-4521329454214"
         ],
-        "count": 141
+        "count": 142
       },
       {
         "id": "pokemon_common",
@@ -7680,8 +7683,8 @@
           "aniplex-fate-itemumgdeslp",
           "ichibankuji-fate-fate25",
           "aniplex-fate-itempxylcxnw",
+          "aniplex-fate-itemusluhsfz",
           "aniplex-fate-itemvkohhcgi",
-          "aniplex-fate-itemzofuftqg",
           "aniplex-fate-itemannmsgts",
           "aniplex-fate-itemdcbbdevv",
           "aniplex-fate-itemgwjerfwl",
@@ -7727,9 +7730,9 @@
           "aniplex-fate-itemqfviaadw",
           "aniplex-fate-itemrjalxvus",
           "aniplex-fate-itemrpwgksvy",
-          "aniplex-fate-itemusluhsfz",
           "aniplex-fate-itemvcijjxmv",
           "aniplex-fate-itemwhepkybs",
+          "aniplex-fate-itemzofuftqg",
           "goodsmile-fate-g7781"
         ],
         "count": 58
@@ -34895,6 +34898,56 @@
         "count": 30
       },
       {
+        "id": "lego_editions",
+        "kind": "theme",
+        "labels": {
+          "zh": "Editions",
+          "ko": "에디션",
+          "en": "Editions",
+          "ja": "Editions"
+        },
+        "subtitle": {
+          "zh": "",
+          "ko": "",
+          "en": "",
+          "ja": ""
+        },
+        "image": "https://cdn.rebrickable.com/media/sets/43057-1.jpg",
+        "cover_source": "newest set picture (Rebrickable)",
+        "cover_kind": "picture",
+        "kit_ids": [
+          "lego-43057-1",
+          "lego-43058-1",
+          "lego-43059-1",
+          "lego-11507-1",
+          "lego-4000351-1",
+          "lego-43011-1",
+          "lego-43012-1",
+          "lego-43013-1",
+          "lego-43014-1",
+          "lego-43015-1",
+          "lego-43016-1",
+          "lego-43017-1",
+          "lego-43018-1",
+          "lego-43019-1",
+          "lego-43020-1",
+          "lego-43022-1",
+          "lego-43023-1",
+          "lego-43024-1",
+          "lego-43026-1",
+          "lego-43027-1",
+          "lego-43028-1",
+          "lego-43029-1",
+          "lego-43030-1",
+          "lego-43031-1",
+          "lego-43032-1",
+          "lego-43033-1",
+          "lego-66818-1",
+          "lego-66823-1"
+        ],
+        "count": 28
+      },
+      {
         "id": "lego_agents",
         "kind": "theme",
         "labels": {
@@ -35043,55 +35096,6 @@
           "lego-31198-1",
           "lego-31199-1",
           "lego-31200-1"
-        ],
-        "count": 27
-      },
-      {
-        "id": "lego_editions",
-        "kind": "theme",
-        "labels": {
-          "zh": "Editions",
-          "ko": "에디션",
-          "en": "Editions",
-          "ja": "Editions"
-        },
-        "subtitle": {
-          "zh": "",
-          "ko": "",
-          "en": "",
-          "ja": ""
-        },
-        "image": "https://cdn.rebrickable.com/media/sets/43058-1.jpg",
-        "cover_source": "newest set picture (Rebrickable)",
-        "cover_kind": "picture",
-        "kit_ids": [
-          "lego-43058-1",
-          "lego-43059-1",
-          "lego-11507-1",
-          "lego-4000351-1",
-          "lego-43011-1",
-          "lego-43012-1",
-          "lego-43013-1",
-          "lego-43014-1",
-          "lego-43015-1",
-          "lego-43016-1",
-          "lego-43017-1",
-          "lego-43018-1",
-          "lego-43019-1",
-          "lego-43020-1",
-          "lego-43022-1",
-          "lego-43023-1",
-          "lego-43024-1",
-          "lego-43026-1",
-          "lego-43027-1",
-          "lego-43028-1",
-          "lego-43029-1",
-          "lego-43030-1",
-          "lego-43031-1",
-          "lego-43032-1",
-          "lego-43033-1",
-          "lego-66818-1",
-          "lego-66823-1"
         ],
         "count": 27
       },
@@ -49794,6 +49798,8 @@
           "goodsmile-nin-1137526",
           "goodsmile-nin-1141435",
           "goodsmile-nin-1142183",
+          "goodsmile-nin-1148072",
+          "goodsmile-nin-1148076",
           "goodsmile-nin-34674",
           "goodsmile-nin-35228",
           "goodsmile-nin-4243",
@@ -49805,7 +49811,7 @@
           "goodsmile-nin-6466",
           "ichibankuji-nin-kirby18"
         ],
-        "count": 105
+        "count": 107
       },
       {
         "id": "nintendo_zelda",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:55:36.008Z",
+  "updated_at": "2026-12-11T09:53:04.189Z",
   "sources": [
     {
       "source_id": "tamashii_news",
@@ -144,8 +144,12 @@
   ],
   "fetch_errors": [
     {
+      "source_id": "hamusuke_beyblade",
+      "message": "https://hamusuke.com/feed/ is not a feed"
+    },
+    {
       "source_id": "youtube_live",
-      "message": "https://www.youtube.com/watch?v=_TXw0KQtjq0 has no video data (ログインして bot ではないことを確認してください)"
+      "message": "https://www.youtube.com/watch?v=_TXw0KQtjq0 returned 429"
     }
   ],
   "replaced": {
@@ -163,6 +167,58 @@
     "tamashii-reveal-0abb669c96": "2026-11-13"
   },
   "announcements": [
+    {
+      "id": "bandai-youtube-avSlIKgRGV0",
+      "franchise": "pokemon",
+      "names": {
+        "ja": "「ポケモンプラモコレクション 63 セレクトシリーズ ディアルガ」登場!【BANDAI SPIRITS公式】#Shorts #BANDAISPIRITS #バンマニ",
+        "zh": null,
+        "ko": null,
+        "en": null
+      },
+      "status": "announced",
+      "announced_at": "2026-12-11",
+      "announced_at_basis": "first_seen",
+      "source_type": "youtube",
+      "source_name": "BANDAI Hobby Site YouTube",
+      "source_id": "bandai_hobby_youtube",
+      "source_url": "https://www.youtube.com/watch?v=avSlIKgRGV0",
+      "thumbnail_url": "../app/assets/announcements/bandai-youtube-avSlIKgRGV0.jpg",
+      "video_id": "avSlIKgRGV0",
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "candidate",
+      "notes": "Official video detected automatically. Confirm individual product reveals in CMS.",
+      "reviewed_at": null
+    },
+    {
+      "id": "bandai-youtube-RTAjZREj9E0",
+      "franchise": "gundam",
+      "names": {
+        "ja": "2026年12月12日発売予定 MG 1/100 ガンダムリバティアストレイ レッドフレーム PV",
+        "zh": null,
+        "ko": null,
+        "en": null
+      },
+      "status": "announced",
+      "announced_at": "2026-12-11",
+      "announced_at_basis": "first_seen",
+      "source_type": "youtube",
+      "source_name": "BANDAI Hobby Site YouTube",
+      "source_id": "bandai_hobby_youtube",
+      "source_url": "https://www.youtube.com/watch?v=RTAjZREj9E0",
+      "thumbnail_url": "../app/assets/announcements/bandai-youtube-RTAjZREj9E0.jpg",
+      "video_id": "RTAjZREj9E0",
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "candidate",
+      "notes": "Official video detected automatically. Confirm individual product reveals in CMS.",
+      "reviewed_at": null
+    },
     {
       "id": "frienda-2026-12-11-m75aC077yB",
       "franchise": "pokemon",
@@ -211,6 +267,56 @@
       "linked_kit_id": null,
       "confidence": "official",
       "notes": "gundam-official.com: ガンプラ",
+      "reviewed_at": null
+    },
+    {
+      "id": "gundam-official-iw3td4gon35kafhv6x7i1bvf",
+      "franchise": "gundam",
+      "names": {
+        "ja": "「ハロプラ Lite ハロ」全6種、ガンダムベース各店にて12月19日発売！パーツを取り外す工程をなくしたランナーレス仕様！",
+        "zh": null,
+        "ko": null,
+        "en": null
+      },
+      "status": "product_confirmed",
+      "announced_at": "2026-12-11",
+      "source_type": "news",
+      "source_name": "GUNDAM.INFO",
+      "source_id": "gundam_official_news",
+      "source_url": "https://gundam-official.com/news/iw3td4gon35kafhv6x7i1bvf",
+      "thumbnail_url": "https://gundam-official.com/media/7f8f1cdc99b31ee39d84085f81f2692b/7f8f1cdc99b31ee39d84085f81f2692b.jpg",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": "gundam-official.com: ガンプラ",
+      "reviewed_at": null
+    },
+    {
+      "id": "nintendo-kr-news-6l6bvzognnnklh4x6gox0k",
+      "franchise": "nintendo",
+      "names": {
+        "ja": "Nintendo Switch 2 『The Duskbloods』 2027년 3월 18일(목) 발매 결정. 특별 디자인의 Nintendo Switch 2 본체도 출시.",
+        "zh": null,
+        "ko": "Nintendo Switch 2 『The Duskbloods』 2027년 3월 18일(목) 발매 결정. 특별 디자인의 Nintendo Switch 2 본체도 출시.",
+        "en": null
+      },
+      "status": "product_confirmed",
+      "announced_at": "2026-12-11",
+      "source_type": "news",
+      "source_name": "한국닌텐도",
+      "source_id": "nintendo_kr_news",
+      "source_url": "https://www.nintendo.com/kr/news/article/6L6BVZoGnNnkLh4X6gOX0K",
+      "thumbnail_url": "../app/assets/announcements/nintendo-kr-news-6l6bvzognnnklh4x6gox0k.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": null,
       "reviewed_at": null
     },
     {
@@ -757,6 +863,110 @@
       "preorder_at": "2026-12-11T12:00:00+09:00",
       "preorder_date": "2026-12-11",
       "preorder_basis": "store_list"
+    },
+    {
+      "id": "stds-78984",
+      "franchise": "lego",
+      "names": {
+        "ja": "腕組みするドクター・ドゥームの威圧感…、レゴ(R)マーベル大人向けフィギュア新製品3月1日発売【予約受付中】",
+        "zh": null,
+        "ko": null,
+        "en": null
+      },
+      "status": "preorder_open",
+      "announced_at": "2026-12-11",
+      "source_type": "news",
+      "source_name": "スタッズ",
+      "source_id": "stds_lego",
+      "source_url": "https://stds.jp/lego-marve-67021-dr-doom-collectors-edtion/",
+      "thumbnail_url": "https://stds.jp/wp-content/uploads/2026/12/lego-marve-67021-dr-doom-collectors-edtion_title_.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "unofficial",
+      "notes": null,
+      "unofficial": true,
+      "reviewed_at": null
+    },
+    {
+      "id": "stds-78994",
+      "franchise": "lego",
+      "names": {
+        "ja": "カーナンバーが選べるフェラーリとキャデラックのF1マシン、レゴ®エディション新作 3月1日発売",
+        "zh": null,
+        "ko": null,
+        "en": null
+      },
+      "status": "product_confirmed",
+      "announced_at": "2026-12-11",
+      "source_type": "news",
+      "source_name": "スタッズ",
+      "source_id": "stds_lego",
+      "source_url": "https://stds.jp/lego-editions-2027-march-f1-machine/",
+      "thumbnail_url": "https://stds.jp/wp-content/uploads/2026/12/lego-editions-2027-march-f1-machine_title_.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "unofficial",
+      "notes": null,
+      "unofficial": true,
+      "reviewed_at": null
+    },
+    {
+      "id": "youtube-6q315eW73a4",
+      "franchise": "gundam",
+      "names": {
+        "ja": "【開封動画】1月27日(水)発売『機動戦士ガンダム 閃光のハサウェイ キルケーの魔女』Blu-ray(数量限定版)",
+        "zh": null,
+        "ko": null,
+        "en": null
+      },
+      "status": "announced",
+      "announced_at": "2026-12-11",
+      "announced_at_basis": "first_seen",
+      "source_type": "youtube",
+      "source_name": "ガンダムチャンネル YouTube",
+      "source_id": "gundam_channel_youtube",
+      "source_url": "https://www.youtube.com/watch?v=6q315eW73a4",
+      "thumbnail_url": "../app/assets/announcements/youtube-6q315eW73a4.jpg",
+      "video_id": "6q315eW73a4",
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "candidate",
+      "notes": "Official video detected automatically. Confirm individual product reveals in CMS.",
+      "reviewed_at": null
+    },
+    {
+      "id": "youtube-CU17X1eM0yg",
+      "franchise": "gundam",
+      "names": {
+        "ja": "2026年12月12日発売予定 MG 1/100 ガンダムリバティアストレイ レッドフレーム PV",
+        "zh": null,
+        "ko": null,
+        "en": null
+      },
+      "status": "announced",
+      "announced_at": "2026-12-11",
+      "announced_at_basis": "first_seen",
+      "source_type": "youtube",
+      "source_name": "ガンダムチャンネル YouTube",
+      "source_id": "gundam_channel_youtube",
+      "source_url": "https://www.youtube.com/watch?v=CU17X1eM0yg",
+      "thumbnail_url": "../app/assets/announcements/youtube-CU17X1eM0yg.jpg",
+      "video_id": "CU17X1eM0yg",
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "candidate",
+      "notes": "Official video detected automatically. Confirm individual product reveals in CMS.",
+      "reviewed_at": null
     },
     {
       "id": "gundam-official-bra4pf5ozhu1t8g5xfwi4p1n",
@@ -1591,6 +1801,31 @@
       "preorder_basis": "title"
     },
     {
+      "id": "nintendo-kr-news-jra4rkmzisle1fo8mjazq",
+      "franchise": "nintendo",
+      "names": {
+        "ja": "『Monster Hunter Wilds』 오늘 발매! 『Nintendo Switch 2 Monster Hunter Wilds 세트』도 판매 중.",
+        "zh": null,
+        "ko": "『Monster Hunter Wilds』 오늘 발매! 『Nintendo Switch 2 Monster Hunter Wilds 세트』도 판매 중.",
+        "en": null
+      },
+      "status": "released",
+      "announced_at": "2026-12-04",
+      "source_type": "news",
+      "source_name": "한국닌텐도",
+      "source_id": "nintendo_kr_news",
+      "source_url": "https://www.nintendo.com/kr/news/article/jrA4RKMzisLE1fO8mJAzQ",
+      "thumbnail_url": "../app/assets/announcements/nintendo-kr-news-jra4rkmzisle1fo8mjazq.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": null,
+      "reviewed_at": null
+    },
+    {
       "id": "pbandai-1000261122",
       "franchise": "gundam",
       "names": {
@@ -1859,6 +2094,31 @@
       "reviewed_at": null
     },
     {
+      "id": "nintendo-kr-news-6ie3amyfgqfmc6smanf7y2",
+      "franchise": "nintendo",
+      "names": {
+        "ja": "『제노블레이드 크로니클스 3 Nintendo Switch 2 Edition』 오늘 발매!",
+        "zh": null,
+        "ko": "『제노블레이드 크로니클스 3 Nintendo Switch 2 Edition』 오늘 발매!",
+        "en": null
+      },
+      "status": "released",
+      "announced_at": "2026-12-03",
+      "source_type": "news",
+      "source_name": "한국닌텐도",
+      "source_id": "nintendo_kr_news",
+      "source_url": "https://www.nintendo.com/kr/news/article/6Ie3amyFgQfMc6SmANf7Y2",
+      "thumbnail_url": "../app/assets/announcements/nintendo-kr-news-6ie3amyfgqfmc6smanf7y2.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": null,
+      "reviewed_at": null
+    },
+    {
       "id": "pbandai-1000261919",
       "franchise": "gundam",
       "names": {
@@ -2040,6 +2300,31 @@
       "confidence": "unofficial",
       "notes": null,
       "unofficial": true,
+      "reviewed_at": null
+    },
+    {
+      "id": "nintendo-kr-news-3lgh3qdzecpu0rsj43nn0t",
+      "franchise": "nintendo",
+      "names": {
+        "ja": "『별의 커비 월드 비욘드』의 발매가 2027년 3월 4일로 결정되었습니다. 커비 디자인의 Joy-Con 2도 동시 발매됩니다.",
+        "zh": null,
+        "ko": "『별의 커비 월드 비욘드』의 발매가 2027년 3월 4일로 결정되었습니다. 커비 디자인의 Joy-Con 2도 동시 발매됩니다.",
+        "en": null
+      },
+      "status": "released",
+      "announced_at": "2026-12-02",
+      "source_type": "news",
+      "source_name": "한국닌텐도",
+      "source_id": "nintendo_kr_news",
+      "source_url": "https://www.nintendo.com/kr/news/article/3Lgh3qdZecPu0rsj43Nn0T",
+      "thumbnail_url": "../app/assets/announcements/nintendo-kr-news-3lgh3qdzecpu0rsj43nn0t.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": null,
       "reviewed_at": null
     },
     {
@@ -2275,6 +2560,31 @@
       "preorder_at": "2026-12-01T11:00:00+09:00",
       "preorder_date": "2026-12-01",
       "preorder_basis": "title"
+    },
+    {
+      "id": "nintendo-kr-news-52wrln8wcdeqgilfynrd9q",
+      "franchise": "nintendo",
+      "names": {
+        "ja": "크리스마스에 선물하기 좋은 Nintendo Switch 2 본체와 소프트웨어, 굿즈를 소개합니다!",
+        "zh": null,
+        "ko": "크리스마스에 선물하기 좋은 Nintendo Switch 2 본체와 소프트웨어, 굿즈를 소개합니다!",
+        "en": null
+      },
+      "status": "product_confirmed",
+      "announced_at": "2026-12-01",
+      "source_type": "news",
+      "source_name": "한국닌텐도",
+      "source_id": "nintendo_kr_news",
+      "source_url": "https://www.nintendo.com/kr/news/article/52WRlN8wCdeqgIlFynRD9Q",
+      "thumbnail_url": "../app/assets/announcements/nintendo-kr-news-52wrln8wcdeqgilfynrd9q.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": null,
+      "reviewed_at": null
     },
     {
       "id": "pbandai-1000261215",
@@ -8552,6 +8862,31 @@
       "reviewed_at": null
     },
     {
+      "id": "pokemonkorea-goods-3b5a39d29e",
+      "franchise": "pokemon",
+      "names": {
+        "ja": "어서오세요! 포켓몬카페 피카 브이의 섞어 섞어 아라모드~ 반짝반짝 쿠킹!~ 출시!!",
+        "zh": null,
+        "ko": "어서오세요! 포켓몬카페 피카 브이의 섞어 섞어 아라모드~ 반짝반짝 쿠킹!~ 출시!!",
+        "en": null
+      },
+      "status": "released",
+      "announced_at": "2026-11-09",
+      "source_type": "news",
+      "source_name": "포켓몬코리아",
+      "source_id": "pokemon_korea_goods",
+      "source_url": "https://product.kyobobook.co.kr/detail/S000221846039",
+      "thumbnail_url": "https://pokemonkorea.co.kr/s3.php?key=home%2Fdata%2Fdata1_www%2Fnewdata%2F2026%2F11%2F2026-11-09_10-06-22-16d00c7b22e0cfb4.jpg",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": "Banner on pokemonkorea.co.kr/goods; the date is the day its picture was uploaded.",
+      "reviewed_at": null
+    },
+    {
       "id": "stds-78316",
       "franchise": "lego",
       "names": {
@@ -11728,6 +12063,31 @@
       "preorder_basis": "title"
     },
     {
+      "id": "pokemonkorea-goods-a6db28b290",
+      "franchise": "pokemon",
+      "names": {
+        "ja": "Pokémon Pokopia 몬콜레 상품 출시!!",
+        "zh": null,
+        "ko": "Pokémon Pokopia 몬콜레 상품 출시!!",
+        "en": null
+      },
+      "status": "released",
+      "announced_at": "2026-10-07",
+      "source_type": "news",
+      "source_name": "포켓몬코리아",
+      "source_id": "pokemon_korea_goods",
+      "source_url": "https://smartstore.naver.com/moncolle_korea/category/7f9868f6dbfd413a9ef7ed2350a11c72?cp=1",
+      "thumbnail_url": "../app/assets/announcements/pokemonkorea-goods-a6db28b290.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": "Banner on pokemonkorea.co.kr/goods; the date is the day its picture was uploaded.",
+      "reviewed_at": null
+    },
+    {
       "id": "bandai-news-2026-10-06-waWNzLzczOTQ",
       "franchise": "gundam",
       "names": {
@@ -12232,6 +12592,31 @@
       "linked_kit_id": null,
       "confidence": "official",
       "notes": "gundam-official.com: フィギュア",
+      "reviewed_at": null
+    },
+    {
+      "id": "pokemonkorea-goods-353450effa",
+      "franchise": "pokemon",
+      "names": {
+        "ja": "CU에서 포코피아 신상품을 만나보세요!!",
+        "zh": null,
+        "ko": "CU에서 포코피아 신상품을 만나보세요!!",
+        "en": null
+      },
+      "status": "released",
+      "announced_at": "2026-09-30",
+      "source_type": "news",
+      "source_name": "포켓몬코리아",
+      "source_id": "pokemon_korea_goods",
+      "source_url": "https://www.instagram.com/p/DdnaCB9k9zg/?stkn=MW0zZ2J1ZnRuZ3M2Mw==",
+      "thumbnail_url": "../app/assets/announcements/pokemonkorea-goods-353450effa.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": "Banner on pokemonkorea.co.kr/goods; the date is the day its picture was uploaded.",
       "reviewed_at": null
     },
     {
@@ -16112,6 +16497,31 @@
       "preorder_at": "2026-07-14T11:00:00+09:00",
       "preorder_date": "2026-07-14",
       "preorder_basis": "title"
+    },
+    {
+      "id": "pokemonkorea-goods-29b985ec2b",
+      "franchise": "pokemon",
+      "names": {
+        "ja": "조립하는 즐거움! 레고® 포켓몬™",
+        "zh": null,
+        "ko": "조립하는 즐거움! 레고® 포켓몬™",
+        "en": null
+      },
+      "status": "product_confirmed",
+      "announced_at": "2026-07-14",
+      "source_type": "news",
+      "source_name": "포켓몬코리아",
+      "source_id": "pokemon_korea_goods",
+      "source_url": "https://www.lego.com/ko-kr/themes/pokemon/about",
+      "thumbnail_url": "../app/assets/announcements/pokemonkorea-goods-29b985ec2b.webp",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "official",
+      "notes": "Banner on pokemonkorea.co.kr/goods; the date is the day its picture was uploaded.",
+      "reviewed_at": null
     },
     {
       "id": "bandai-news-2026-07-10-wMDI1NDQyNC8",

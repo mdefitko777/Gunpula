@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
-  "generated_at": "2026-12-10T08:19:17.906Z",
+  "updated_at": "2026-12-11",
+  "generated_at": "2026-12-11T09:53:55.578Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,1189 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-10T08:16:50.613Z",
+    "generated_at": "2026-12-11T09:53:33.610Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11T09:53:55.578Z",
+      "total_before": 42404,
+      "total_after": 42410,
+      "added_count": 6,
+      "changed_count": 23,
+      "removed_count": 0,
+      "watched_count": 0,
+      "merged_count": 0,
+      "backfilled_count": 0,
+      "renamed_count": 0,
+      "premium_bandai_count": 2,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "lego": 2,
+        "nintendo": 2,
+        "pokemon": 22,
+        "gundam": 2,
+        "madoka": 1
+      },
+      "reason_counts": {
+        "new": 6,
+        "source": 2,
+        "price": 1,
+        "image": 19,
+        "name": 1
+      },
+      "interest_tags": [
+        "lego",
+        "nintendo",
+        "pokemon",
+        "gundam",
+        "premium_bandai",
+        "madoka"
+      ],
+      "watch_tags": [],
+      "added": [
+        {
+          "kit_id": "lego-43057-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Editions",
+          "series_key": "lego_editions",
+          "series_labels": {
+            "zh": "Editions",
+            "en": "Editions",
+            "ja": "Editions",
+            "ko": "에디션"
+          },
+          "names": {
+            "ja": "F1 Race Week Calendar 2027",
+            "zh": "F1 Race Week Calendar 2027",
+            "ko": "F1 Race Week Calendar 2027",
+            "en": "F1 Race Week Calendar 2027"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/43057-1/"
+          ]
+        },
+        {
+          "kit_id": "banpresto-2842104",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PRIZE",
+          "subline": "バンプレスト景品",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケットモンスター もふぐっと カラーセレクションぬいぐるみ white～トゲキッス・ユキハミ～",
+            "zh": "宝可梦 蓬松 色彩精选毛绒玩偶 white~波克基斯·雪吞虫~",
+            "ko": "ポケットモンスター もふぐっと カラーセレクションぬいぐるみ white~トゲキッス・ユキハミ~",
+            "en": "ポケットモンスター もふぐっと カラーセレクションぬいぐるみ white - トゲキッス ユキハミ -"
+          },
+          "release_date": "2026-12-24",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "banpresto_prize_jp"
+          ],
+          "source_urls": [
+            "https://bsp-prize.jp/item/2842104/"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-nin-1148076",
+          "change_type": "added",
+          "franchise": "nintendo",
+          "grade_code": "NIN_ACTION",
+          "subline": "Good Smile Company",
+          "series_key": "nintendo_kirby",
+          "series_labels": {
+            "ko": "별의 커비",
+            "zh": "星之卡比",
+            "en": "Kirby",
+            "ja": "星のカービィ"
+          },
+          "names": {
+            "ja": "ねんどろいど カービィ べーしっく",
+            "zh": "ねんどろいど カービィ べーしっく",
+            "ko": "ねんどろいど カービィ べーしっく",
+            "en": "Nendoroid Kirby [Basic]"
+          },
+          "release_date": null,
+          "price_jpy": 3900,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "nintendo"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "good_smile_nintendo_jp"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.com/ja/product/1148076",
+            "https://www.goodsmile.com/en/product/1148076"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-nin-1148072",
+          "change_type": "added",
+          "franchise": "nintendo",
+          "grade_code": "NIN_ACTION",
+          "subline": "Good Smile Company",
+          "series_key": "nintendo_kirby",
+          "series_labels": {
+            "ko": "별의 커비",
+            "zh": "星之卡比",
+            "en": "Kirby",
+            "ja": "星のカービィ"
+          },
+          "names": {
+            "ja": "ねんどろいど ワドルディ べーしっく",
+            "zh": "ねんどろいど ワドルディ べーしっく",
+            "ko": "ねんどろいど ワドルディ べーしっく",
+            "en": "Nendoroid Waddle Dee [Basic]"
+          },
+          "release_date": null,
+          "price_jpy": 3900,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "nintendo"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "good_smile_nintendo_jp"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.com/ja/product/1148072",
+            "https://www.goodsmile.com/en/product/1148072"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329436319",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ふわふわ抱きぬいぐるみ ドオー",
+            "zh": "软绵绵抱き毛绒玩偶 土王",
+            "ko": "ふわふわ抱きぬいぐるみ ドオー",
+            "en": "ふわふわ抱きぬいぐるみ ドオー"
+          },
+          "release_date": null,
+          "price_jpy": 4950,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329436319.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4905330037626",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット エネコ",
+            "zh": "挂件 向尾喵",
+            "ko": "マスコット エネコ",
+            "en": "マスコット エネコ"
+          },
+          "release_date": null,
+          "price_jpy": 1650,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4905330037626.html"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "hg-hg-1-144-4580886844555000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "x",
+          "series_labels": {
+            "zh": "X",
+            "en": "X",
+            "ja": "X",
+            "ko": "X"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ガンダムアシュタロン",
+            "zh": "HG 1 / 144 阿斯塔隆高达",
+            "ko": "HG 1/144 건담アシュタロン",
+            "en": "HG 1 / 144 Gundamアシュタロン"
+          },
+          "release_date": "2026-11-28",
+          "price_jpy": 3960,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844555000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "lego-build-a-mini-2026",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Database Sets",
+          "series_key": "lego_other",
+          "series_labels": {
+            "zh": "其他",
+            "en": "Other",
+            "ja": "Other",
+            "ko": "기타"
+          },
+          "names": {
+            "ja": "2026 Build-A-Minifigure Station Exclusive Parts",
+            "zh": "2026 Build-A-Minifigure Station Exclusive Parts",
+            "ko": "2026 Build-A-Minifigure Station Exclusive Parts",
+            "en": "2026 Build-A-Minifigure Station Exclusive Parts"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/Build-a-Mini-2026/"
+          ]
+        },
+        {
+          "kit_id": "pokepla-09-poke-mon-model-kit-big-02-eevee",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit BIG",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション BIG 02 イーブイ",
+            "zh": "宝可梦拼装模型收藏 BIG 02 伊布",
+            "ko": "포켓몬 프라모 컬렉션 BIG 02 이브이",
+            "en": "Pokémon PLAMO COLLECTION BIG 02 Eevee"
+          },
+          "release_date": "2021-09-18",
+          "price_jpy": 3520,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102619815000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-22-poke-mon-model-kit-garchomp",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション 48 セレクトシリーズ ガブリアス",
+            "zh": "宝可梦拼装模型收藏 48 精选系列 烈咬陆鲨",
+            "ko": "포켓몬 프라모 컬렉션 48 셀렉트 시리즈 한카리아스",
+            "en": "Pokémon PLAMO COLLECTION 48 SELECT SERIES Garchomp"
+          },
+          "release_date": "2021-08-07",
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102619181000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-21-poke-mon-model-kit-greninja",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション 47 セレクトシリーズ ゲッコウガ",
+            "zh": "宝可梦拼装模型收藏 47 精选系列 甲贺忍蛙",
+            "ko": "포켓몬 프라모 컬렉션 47 셀렉트 시리즈 개굴닌자",
+            "en": "Pokémon PLAMO COLLECTION 47 SELECT SERIES Greninja"
+          },
+          "release_date": "2021-07-17",
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102617989000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-07-poke-mon-model-kit-quick-07-eevee-goodnight-pose",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit Quick!!",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション クイック!! 07 イーブイ(おやすみポーズ)",
+            "zh": "宝可梦拼装模型收藏 快速组装 07 伊布(晚安姿势)",
+            "ko": "포켓몬 프라모 컬렉션 퀵!! 07 이브이 (잠자는 포즈)",
+            "en": "Pokémon PLAMO COLLECTION QUICK!! 07 Eevee (Sleeping Pose)"
+          },
+          "release_date": "2021-06-19",
+          "price_jpy": 858,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102616708000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-05-poke-mon-model-kit-quick-05-scorbunny",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit Quick!!",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション クイック!! 05 ヒバニー",
+            "zh": "宝可梦拼装模型收藏 快速组装 05 炎兔儿",
+            "ko": "포켓몬 프라모 컬렉션 퀵!! 05 염버니",
+            "en": "Pokémon PLAMO COLLECTION QUICK!! 05 Scorbunny"
+          },
+          "release_date": "2021-04-24",
+          "price_jpy": 858,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102615558000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-06-poke-mon-model-kit-quick-06-piplup",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit Quick!!",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション クイック!! 06 ポッチャマ",
+            "zh": "宝可梦拼装模型收藏 快速组装 06 波加曼",
+            "ko": "포켓몬 프라모 컬렉션 퀵!! 06 팽도리",
+            "en": "Pokémon PLAMO COLLECTION QUICK!! 06 Piplup"
+          },
+          "release_date": "2021-04-24",
+          "price_jpy": 858,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102615565000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-08-poke-mon-model-kit-big-01-magikarp",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit BIG",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション BIG 01 コイキング",
+            "zh": "宝可梦拼装模型收藏 BIG 01 鲤鱼王",
+            "ko": "포켓몬 프라모 컬렉션 BIG 01 잉어킹",
+            "en": "Pokémon PLAMO COLLECTION BIG 01 Magikarp"
+          },
+          "release_date": "2021-03-20",
+          "price_jpy": 3520,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102613387000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-03-poke-mon-model-kit-quick-03-pikachu-battle-pose",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit Quick!!",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション クイック!! 03 ピカチュウ (バトルポーズ)",
+            "zh": "宝可梦拼装模型收藏 快速组装 03 皮卡丘 (战斗姿势)",
+            "ko": "포켓몬 프라모 컬렉션 퀵!! 03 피카츄 (배틀 포즈)",
+            "en": "Pokémon PLAMO COLLECTION QUICK!! 03 Pikachu (Battle Pose)"
+          },
+          "release_date": "2021-02-13",
+          "price_jpy": 858,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102607720000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-04-poke-mon-model-kit-quick-04-eevee",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit Quick!!",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション クイック!! 04 イーブイ",
+            "zh": "宝可梦拼装模型收藏 快速组装 04 伊布",
+            "ko": "포켓몬 프라모 컬렉션 퀵!! 04 이브이",
+            "en": "Pokémon PLAMO COLLECTION QUICK!! 04 Eevee"
+          },
+          "release_date": "2021-02-13",
+          "price_jpy": 858,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102607737000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-01-poke-mon-model-kit-quick-01-pikachu",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit Quick!!",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション クイック!! 01 ピカチュウ",
+            "zh": "宝可梦拼装模型收藏 快速组装 01 皮卡丘",
+            "ko": "포켓몬 프라모 컬렉션 퀵!! 01 피카츄",
+            "en": "Pokémon PLAMO COLLECTION QUICK!! 01 Pikachu"
+          },
+          "release_date": "2020-12-05",
+          "price_jpy": 858,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102607713000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-02-poke-mon-model-kit-quick-02-mew",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit Quick!!",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション クイック!! 02 ミュウ",
+            "zh": "宝可梦拼装模型收藏 快速组装 02 梦幻",
+            "ko": "포켓몬 프라모 컬렉션 퀵!! 02 뮤",
+            "en": "Pokémon PLAMO COLLECTION QUICK!! 02 Mew"
+          },
+          "release_date": "2020-12-05",
+          "price_jpy": 858,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102607744000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-20-poke-mon-model-kit-rayquaza",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション 46 セレクトシリーズ レックウザ",
+            "zh": "宝可梦拼装模型收藏 46 精选系列 烈空坐",
+            "ko": "포켓몬 프라모 컬렉션 46 셀렉트 시리즈 레쿠쟈",
+            "en": "Pokémon PLAMO COLLECTION 46 SELECT SERIES Rayquaza"
+          },
+          "release_date": "2020-11-14",
+          "price_jpy": 1650,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102607638000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-19-poke-mon-model-kit-gengar",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション 45 セレクトシリーズ ゲンガー",
+            "zh": "宝可梦拼装模型收藏 45 精选系列 耿鬼",
+            "ko": "포켓몬 프라모 컬렉션 45 셀렉트 시리즈 팬텀",
+            "en": "Pokémon PLAMO COLLECTION 45 SELECT SERIES Gengar"
+          },
+          "release_date": "2020-09-19",
+          "price_jpy": 1100,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102604415000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-18-poke-mon-model-kit-charizard-dragonite",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション 43 セレクトシリーズ リザードン (バトルVer.)&カイリュー VSセット",
+            "zh": "宝可梦拼装模型收藏 43 精选系列 喷火龙 (战斗Ver.)&快龙 VS套装",
+            "ko": "포켓몬 프라모 컬렉션 43 셀렉트 시리즈 리자몽 (배틀 Ver.) & 망나뇽 VS 세트",
+            "en": "Pokémon PLAMO COLLECTION 43 SELECT SERIES Charizard (Battle Ver.) & Dragonite VS Set"
+          },
+          "release_date": "2020-07-23",
+          "price_jpy": 1430,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102602701000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-17-poke-mon-model-kit-riolu-lucario",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション 44 セレクトシリーズ リオル&ルカリオ",
+            "zh": "宝可梦拼装模型收藏 44 精选系列 利欧路&路卡利欧",
+            "ko": "포켓몬 프라모 컬렉션 44 셀렉트 시리즈 리오르 & 루카리오",
+            "en": "Pokémon PLAMO COLLECTION 44 SELECT SERIES Riolu & Lucario"
+          },
+          "release_date": "2020-07-23",
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102602718000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-11-poke-mon-model-kit-eevee",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション42 セレクトシリーズ イーブイ",
+            "zh": "宝可梦拼装模型收藏42 精选系列 伊布",
+            "ko": "포켓몬 프라모 컬렉션 42 셀렉트 시리즈 이브이",
+            "en": "Pokémon PLAMO COLLECTION 42 SELECT SERIES Eevee"
+          },
+          "release_date": "2018-12-22",
+          "price_jpy": 836,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102555908000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokepla-10-poke-mon-model-kit-pikachu",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクション41 セレクトシリーズ ピカチュウ",
+            "zh": "宝可梦拼装模型收藏41 精选系列 皮卡丘",
+            "ko": "포켓몬 프라모 컬렉션 41 셀렉트 시리즈 피카츄",
+            "en": "Pokémon PLAMO COLLECTION 41 SELECT SERIES Pikachu"
+          },
+          "release_date": "2017-07-08",
+          "price_jpy": 836,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4549660176121000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-hws-ver-ka-4549660148326000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "cca",
+          "series_labels": {
+            "zh": "逆夏",
+            "en": "CCA",
+            "ja": "逆シャア",
+            "ko": "역샤아"
+          },
+          "names": {
+            "ja": "ＭＧ 1 / 100 νガンダム ＨＷＳ Ｖｅｒ．Ｋａ",
+            "zh": "MG 1 / 100 ν高达 HWS Ver.Ka",
+            "ko": "MG 1/100 ν건담 HWS Ver.Ka",
+            "en": "ＭＧ 1 / 100 νGundam ＨＷＳ Ｖｅｒ．Ｋａ"
+          },
+          "release_date": "2016-12",
+          "price_jpy": 10890,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "price"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4549660148326000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "pokepla-12-poke-mon-model-kit-mewtwo",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKEPLA",
+          "subline": "Pokemon Model Kit",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケモンプラモコレクションNo.32ミュウツー",
+            "zh": "宝可梦拼装模型收藏No.32超梦",
+            "ko": "포켓몬 프라모 컬렉션 No.32 뮤츠",
+            "en": "Pokémon PLAMO COLLECTION No.32 Mewtwo"
+          },
+          "release_date": "2013-07-13",
+          "price_jpy": 836,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_spirits_pokepla_jp",
+            "bandai_hobby_pokemon_satellite",
+            "bnkrmall_kr"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4543112826534000&grp_id=5325",
+            "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2&dsp_cnt=60&sort=salesdate&order=desc"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329350387",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "632 ぬいぐるみ ポケモン fit アイアント",
+            "zh": "632 毛绒玩偶 宝可梦 fit 铁蚁",
+            "ko": "632 봉제인형 Pokémon fit 아이앤트",
+            "en": "632 ぬいぐるみ Pokémon fit アイアント"
+          },
+          "release_date": null,
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329350387.html"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-madoka-g1148232",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Good Smile Company",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "魔法少女まどか☆マギカ － ナイトライト － 鹿目まどか",
+            "zh": "魔法少女小圆 - ナイトライト - 鹿目圆",
+            "ko": "魔法少女まどか☆マギカ - ナイトライト - 鹿目まどか",
+            "en": "魔法少女まどか☆マギカ － ナイトライト － 鹿目まどか"
+          },
+          "release_date": null,
+          "price_jpy": 6017,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "good_smile_madoka_global"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.com/ja/product/1148232"
+          ]
+        }
+      ],
+      "removed": [],
+      "watched": [],
+      "merged": [],
+      "backfilled": [],
+      "renamed": []
+    },
     {
       "date": "2026-12-10",
       "generated_at": "2026-12-10T08:19:17.906Z",
@@ -264671,3000 +265849,6 @@
         }
       ],
       "renamed_count": 1
-    },
-    {
-      "date": "2026-09-01",
-      "generated_at": "2026-08-31T23:22:44.418Z",
-      "total_before": 8244,
-      "total_after": 8252,
-      "added_count": 5,
-      "changed_count": 70,
-      "removed_count": 0,
-      "watched_count": 0,
-      "premium_bandai_count": 1,
-      "bbx_count": 0,
-      "franchise_counts": {
-        "gundam": 2,
-        "pokemon": 34,
-        "armored_core": 38,
-        "fate": 1
-      },
-      "reason_counts": {
-        "new": 5,
-        "image": 68,
-        "price": 1,
-        "source": 1,
-        "name": 1
-      },
-      "interest_tags": [
-        "gundam",
-        "pokemon",
-        "armored_core",
-        "fate",
-        "premium_bandai"
-      ],
-      "watch_tags": [],
-      "added": [
-        {
-          "kit_id": "tamashii-16049",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "cca",
-          "series_labels": {
-            "zh": "逆夏",
-            "en": "CCA",
-            "ja": "逆シャア",
-            "ko": "역샤아"
-          },
-          "names": {
-            "ja": "νガンダム",
-            "zh": "ν高达",
-            "ko": "ν건담",
-            "en": "νGundam"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 22000,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16049/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-122919151",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 미니책받침 (지우와 포켓몬 친구들)",
-            "zh": "宝可梦商店 迷你垫板 (小智和宝可梦伙伴们)",
-            "ko": "포켓몬 스토어 미니책받침 (지우와 포켓몬 친구들)",
-            "en": "포켓몬 스토어 미니책받침 (지우와 포켓몬 친구들)"
-          },
-          "release_date": "2024-09-30",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=122919151"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-114168621",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 포켓몬 미니 백팩(랜덤 상품)",
-            "zh": "宝可梦中心 宝可梦 迷你 背包(随机款)",
-            "ko": "포켓몬센터 포켓몬 미니 백팩(랜덤 상품)",
-            "en": "포켓몬센터 포켓몬 미니 백팩(랜덤 상품)"
-          },
-          "release_date": "2023-09-20",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=114168621"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329366579",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "653 ぬいぐるみ ポケモン fit フォッコ",
-            "zh": "653 毛绒玩偶 宝可梦 fit 火狐狸",
-            "ko": "653 봉제인형 Pokémon fit 푸호꼬",
-            "en": "653 ぬいぐるみ Pokémon fit フォッコ"
-          },
-          "release_date": null,
-          "price_jpy": 1430,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329366579.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329437118",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "カラビナ付きマスコット ポッチャマ",
-            "zh": "带登山扣挂件 波加曼",
-            "ko": "카라비너 포함 마스코트 팽도리",
-            "en": "カラビナ付きマスコット ポッチャマ"
-          },
-          "release_date": null,
-          "price_jpy": 1540,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329437118.html"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "acvi-4934054056057",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ラインアーク ホワイト・グリント＆V.O.Bセット",
-            "zh": "莱茵方舟 白色闪光&V.O.B套装",
-            "ko": "라인아크 화이트 글린트&V.O.B 세트",
-            "en": "ラインアーク ホワイト グリント＆V.O.BSet"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 12100,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056057/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054083237",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "クレスト CR-C98E2 強襲型Ver.",
-            "zh": "克雷斯特 CR-C98E2 强袭型Ver.",
-            "ko": "크레스트 CR-C98E2 강습형 Ver.",
-            "en": "クレスト CR-C98E2 強襲型Ver."
-          },
-          "release_date": "2026-10",
-          "price_jpy": 7920,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054083237/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054083220",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "クレスト CR-C90U3",
-            "zh": "克雷斯特 CR-C90U3",
-            "ko": "크레스트 CR-C90U3",
-            "en": "クレスト CR-C90U3"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 7920,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054083220/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476280",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(루카리오)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 别针徽章(路卡利欧)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(루카리오)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(루카리오)"
-          },
-          "release_date": "2026-08-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476280"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476282",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(리자몽)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 别针徽章(喷火龙)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(리자몽)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(리자몽)"
-          },
-          "release_date": "2026-08-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476282"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476278",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(망나뇽)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 别针徽章(快龙)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(망나뇽)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(망나뇽)"
-          },
-          "release_date": "2026-08-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476278"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476283",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(뮤츠)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 别针徽章(超梦)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(뮤츠)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(뮤츠)"
-          },
-          "release_date": "2026-08-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476283"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476281",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(팬텀)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 别针徽章(耿鬼)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(팬텀)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(팬텀)"
-          },
-          "release_date": "2026-08-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476281"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476279",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(피카츄)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 别针徽章(皮卡丘)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(피카츄)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 핀뱃지(피카츄)"
-          },
-          "release_date": "2026-08-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476279"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054081356",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "レイレナード 03-AALIYAH オルレア",
-            "zh": "雷雷纳德 03-AALIYAH 奥尔蕾亚",
-            "ko": "레이레너드 03-AALIYAH 오를레아",
-            "en": "レイレナード 03-AALIYAH オルレア"
-          },
-          "release_date": "2026-06-25",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054081356/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054048083",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "Kotobukiya Armored Core",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "SCHNEIDER NACHTREIHER / 40E 近接突撃型",
-            "zh": "施奈德 NACHTREIHER / 40E 近战突击型",
-            "ko": "SCHNEIDER NACHTREIHER / 40E 근접 돌격형",
-            "en": "SCHNEIDER NACHTREIHER / 40E 近接突撃型"
-          },
-          "release_date": "2026-06-24",
-          "price_jpy": 17050,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054048083/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054048328",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "Kotobukiya Armored Core",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "SCHNEIDER NACHTREIHER / 40E スティールヘイズ",
-            "zh": "施奈德 NACHTREIHER / 40E 钢铁迷雾",
-            "ko": "SCHNEIDER NACHTREIHER / 40E 스틸 헤이즈",
-            "en": "SCHNEIDER NACHTREIHER / 40E スティールヘイズ"
-          },
-          "release_date": "2025-12-25",
-          "price_jpy": 17050,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054048328/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4988601383523",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "Kotobukiya Armored Core",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "アーマード・コア ストラクチャーアーツ ノンスケールプラスチックモデルキット シリーズ Vol.１",
-            "zh": "装甲核心 Structure Arts 无比例塑料模型套件 系列 Vol.1",
-            "ko": "아머드 코어 스트럭처 아츠 논스케일 플라스틱 모델 키트 시리즈 Vol.1",
-            "en": "アーマード コア ストラクチャーアーツ ノンスケールプラスチックモデルキット シリーズ Vol.１"
-          },
-          "release_date": "2025-12-25",
-          "price_jpy": 14080,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4988601383523/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "hg-hg-1-144-4573102691859000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "HG",
-          "series_key": "g",
-          "series_labels": {
-            "zh": "G",
-            "en": "G",
-            "ja": "G",
-            "ko": "G"
-          },
-          "names": {
-            "ja": "HG 1 / 144 マンダラガンダム",
-            "zh": "HG 1 / 144 曼陀罗高达",
-            "ko": "HG 1/144 만다라 건담",
-            "en": "HG 1 / 144 マンダラGundam"
-          },
-          "release_date": "2025-11",
-          "price_jpy": 2915,
-          "is_limited": false,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_jp"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102691859000&grp_id=5325",
-            "https://p-bandai.jp/item/item-1000256716/"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065523",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "KT-104 / PERUN ハングドマン 再戦ver.",
-            "zh": "KT-104 / PERUN 吊人 再战ver.",
-            "ko": "KT-104 / PERUN 행드맨 재전 ver.",
-            "en": "KT-104 / PERUN ハングドマン 再戦ver."
-          },
-          "release_date": "2025-06-24",
-          "price_jpy": 10780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065523/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065516",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ナインボール ARMORED CORE Ver.",
-            "zh": "九球 装甲核心 Ver.",
-            "ko": "나인볼 ARMORED CORE Ver.",
-            "en": "ナインBall ARMORED CORE Ver."
-          },
-          "release_date": "2025-06-24",
-          "price_jpy": 6600,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065516/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054057047",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ミラージュ C01-GAEA",
-            "zh": "幻影 C01-GAEA",
-            "ko": "미라주 C01-GAEA",
-            "en": "ミラージュ C01-GAEA"
-          },
-          "release_date": "2025-06-24",
-          "price_jpy": 4180,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054057047/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065165",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "MATSUKAZE mdl.2 拠点防衛仕様",
-            "zh": "MATSUKAZE mdl.2 据点防卫规格",
-            "ko": "MATSUKAZE mdl.2 거점 방어 사양",
-            "en": "MATSUKAZE mdl.2 拠点防衛Type"
-          },
-          "release_date": "2025-05-23",
-          "price_jpy": 22000,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065165/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065035",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "オーバード・ウェポンセット",
-            "zh": "超限武器套组",
-            "ko": "오버드 웨폰 세트",
-            "en": "オーバード ウェポンSet"
-          },
-          "release_date": "2025-05-23",
-          "price_jpy": 9350,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065035/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065189",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "UCR-10 / A ヴェンジェンス",
-            "zh": "UCR-10 / A 复仇",
-            "ko": "UCR-10 / A 벤전스",
-            "en": "UCR-10 / A ヴェンジェンス"
-          },
-          "release_date": "2025-04-18",
-          "price_jpy": 10670,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065189/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065110",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "クレスト CR-C89E オラクルVer.",
-            "zh": "克雷斯特 CR-C89E 神谕Ver.",
-            "ko": "크레스트 CR-C89E 오라클 Ver.",
-            "en": "クレスト CR-C89E オラクルVer."
-          },
-          "release_date": "2025-04-18",
-          "price_jpy": 6380,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065110/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065080",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ミラージュ C03-HELIOS ウィクトーリアVer.",
-            "zh": "幻影 C03-HELIOS 维多利亚Ver.",
-            "ko": "미라주 C03-HELIOS 빅토리아 Ver.",
-            "en": "ミラージュ C03-HELIOS ウィクトーリアVer."
-          },
-          "release_date": "2025-03-19",
-          "price_jpy": 6600,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065080/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065172",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "レイレナード 03-AALIYAH シュープリス OP Ver.",
-            "zh": "雷雷纳德 03-AALIYAH 苦刑 OP Ver.",
-            "ko": "레이레너드 03-AALIYAH 슈프리스 OP Ver.",
-            "en": "レイレナード 03-AALIYAH シュープリス OP Ver."
-          },
-          "release_date": "2025-03-19",
-          "price_jpy": 8800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065172/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054066193",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "GA GAN01 サンシャインE フィードバック",
-            "zh": "GA GAN01 阳光E 反馈",
-            "ko": "GA GAN01 선샤인E 피드백",
-            "en": "GA GAN01 サンシャインE フィードバック"
-          },
-          "release_date": "2025-03-10",
-          "price_jpy": 6930,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054066193/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065028",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "UCR-10 / L AGNI（アグニ）",
-            "zh": "UCR-10 / L AGNI(阿耆尼)",
-            "ko": "UCR-10 / L AGNI(아그니)",
-            "en": "UCR-10 / L AGNI (アグニ)"
-          },
-          "release_date": "2025-03-10",
-          "price_jpy": 7150,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065028/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054065004",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "アーマード・コア ウェポンユニット018",
-            "zh": "装甲核心 武器组件018",
-            "ko": "아머드 코어 웨폰 유닛 018",
-            "en": "アーマード コア ウェポンユニット018"
-          },
-          "release_date": "2025-03-10",
-          "price_jpy": 2970,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054065004/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054064595",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "D-スタイル",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "D-スタイル ラインアーク ホワイト・グリント",
-            "zh": "D-Style Q版 莱茵方舟 白色闪光",
-            "ko": "D-스타일 라인아크 화이트 글린트",
-            "en": "D-スタイル ラインアーク ホワイト グリント"
-          },
-          "release_date": "2025-01-17",
-          "price_jpy": 3960,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054064595/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054064977",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "D-スタイル",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "D-スタイル ローゼンタール タイプ-オーギル ノブリス・オブリージュ",
-            "zh": "D-Style Q版 罗森塔尔 TYPE-HOGIRE 贵族义务",
-            "ko": "D-스타일 로젠탈 타입-오길 노블리스 오블리주",
-            "en": "D-スタイル ローゼンタール タイプ-オーギル ノブリス オブリージュ"
-          },
-          "release_date": "2025-01-17",
-          "price_jpy": 3960,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054064977/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054064984",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ミラージュ C04-ATLAS フォックス・アイ Ver.",
-            "zh": "幻影 C04-ATLAS 狐眼 Ver.",
-            "ko": "미라주 C04-ATLAS 폭스 아이 Ver.",
-            "en": "ミラージュ C04-ATLAS フォックス アイ Ver."
-          },
-          "release_date": "2025-01-17",
-          "price_jpy": 6600,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054064984/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054063499",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "レイレナード 03-AALIYAH クラースナヤ フルパッケージVer.",
-            "zh": "雷雷纳德 03-AALIYAH 红色 全套装备Ver.",
-            "ko": "레이레너드 03-AALIYAH 크라스나야 풀 패키지 Ver.",
-            "en": "レイレナード 03-AALIYAH クラースナヤ フルパッケージVer."
-          },
-          "release_date": "2024-12-24",
-          "price_jpy": 9680,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054063499/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054063291",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "クレスト CR-C840 / UL クレスト軽量級Ver.",
-            "zh": "克雷斯特 CR-C840 / UL 克雷斯特轻量级Ver.",
-            "ko": "크레스트 CR-C840 / UL 크레스트 경량급 Ver.",
-            "en": "クレスト CR-C840 / UL クレスト軽量級Ver."
-          },
-          "release_date": "2024-12-19",
-          "price_jpy": 4180,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054063291/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054062966",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "GA GAN01 サンシャインL",
-            "zh": "GA GAN01 阳光L",
-            "ko": "GA GAN01 선샤인L",
-            "en": "GA GAN01 サンシャインL"
-          },
-          "release_date": "2024-11-22",
-          "price_jpy": 6930,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054062966/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054063253",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "アスピナ X-SOBRERO フラジール",
-            "zh": "阿斯皮纳 X-SOBRERO 脆弱",
-            "ko": "아스피나 X-SOBRERO 프래질",
-            "en": "アスピナ X-SOBRERO フラジール"
-          },
-          "release_date": "2024-11-22",
-          "price_jpy": 6930,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054063253/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054063260",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "アスピナ ホワイト・グリント ARMORED CORE 4 Ver.",
-            "zh": "阿斯皮纳 白色闪光 装甲核心4 Ver.",
-            "ko": "아스피나 화이트 글린트 ARMORED CORE 4 Ver.",
-            "en": "アスピナ ホワイト グリント ARMORED CORE 4 Ver."
-          },
-          "release_date": "2024-11-22",
-          "price_jpy": 6380,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054063260/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-123241383",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_FIGURE",
-          "subline": "피규어",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 앉아 있는 포켓몬 2(랜덤 상품)",
-            "zh": "宝可梦中心 坐着的宝可梦 2(随机款)",
-            "ko": "포켓몬센터 앉아 있는 포켓몬 2(랜덤 상품)",
-            "en": "포켓몬센터 앉아 있는 포켓몬 2(랜덤 상품)"
-          },
-          "release_date": "2024-09-30",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "name",
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=123241383"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056040",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "レイレナード 04-ALICIA アンサング フルパッケージVer.",
-            "zh": "雷雷纳德 04-ALICIA 无名 全套装备Ver.",
-            "ko": "레이레너드 04-ALICIA 언성 풀 패키지 Ver.",
-            "en": "レイレナード 04-ALICIA アンサング フルパッケージVer."
-          },
-          "release_date": "2024-09-25",
-          "price_jpy": 10780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056040/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056033",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "オーメル TYPE-LAHIRE ステイシス フルパッケージVer.",
-            "zh": "奥梅尔 TYPE-LAHIRE 停滞 全套装备Ver.",
-            "ko": "오멜 TYPE-LAHIRE 스테이시스 풀 패키지 Ver.",
-            "en": "オーメル TYPE-LAHIRE ステイシス フルパッケージVer."
-          },
-          "release_date": "2024-07-26",
-          "price_jpy": 10780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056033/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056958",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "BFF 063AN アンビエント",
-            "zh": "BFF 063AN 环境",
-            "ko": "BFF 063AN 앰비언트",
-            "en": "BFF 063AN アンビエント"
-          },
-          "release_date": "2024-06-17",
-          "price_jpy": 5720,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056958/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056026",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "インテリオル ユニオン Y01-TELLUS（テルス） フルパッケージVer.",
-            "zh": "内政联合 Y01-TELLUS(泰勒斯) 全套装备Ver.",
-            "ko": "인테리올 유니온 Y01-TELLUS(텔루스) 풀 패키지 Ver.",
-            "en": "インテリオル ユニオン Y01-TELLUS (テルス) フルパッケージVer."
-          },
-          "release_date": "2024-05-22",
-          "price_jpy": 10780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056026/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054058488",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ナインボール=セラフ",
-            "zh": "九球·炽天使",
-            "ko": "나인볼=세라프",
-            "en": "ナインBall=セラフ"
-          },
-          "release_date": "2024-05-16",
-          "price_jpy": 9240,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054058488/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056941",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "アルゼブラ SOLUH バルバロイ",
-            "zh": "阿尔泽布拉 SOLUH 野蛮人",
-            "ko": "알제브라 SOLUH 바르바로이",
-            "en": "アルゼブラ SOLUH バルバロイ"
-          },
-          "release_date": "2024-04-16",
-          "price_jpy": 5940,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056941/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056699",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "Kotobukiya Armored Core",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "CO3 Malicious R.I.P.3 / M（ブルー・マグノリア搭乗機)",
-            "zh": "CO3 Malicious R.I.P.3 / M(蓝木兰座机)",
-            "ko": "CO3 Malicious R.I.P.3 / M(블루 매그놀리아 탑승기)",
-            "en": "CO3 Malicious R.I.P.3 / M (ブルー マグノリア搭乗機)"
-          },
-          "release_date": "2024-03-26",
-          "price_jpy": 8580,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056699/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056019",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ローゼンタール CR-HOGIRE ノブリス・オブリージュ フルパッケージVer.",
-            "zh": "罗森塔尔 CR-HOGIRE 贵族义务 全套装备Ver.",
-            "ko": "로젠탈 CR-HOGIRE 노블리스 오블리주 풀 패키지 Ver.",
-            "en": "ローゼンタール CR-HOGIRE ノブリス オブリージュ フルパッケージVer."
-          },
-          "release_date": "2024-03-26",
-          "price_jpy": 10780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056019/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054056934",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "Kotobukiya Armored Core",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ラインアーク WHITE-GLINT（ホワイト・グリント）",
-            "zh": "莱茵方舟 WHITE-GLINT(白色闪光)",
-            "ko": "라인아크 WHITE-GLINT(화이트 글린트)",
-            "en": "ラインアーク WHITE-GLINT (ホワイト グリント)"
-          },
-          "release_date": "2024-02-16",
-          "price_jpy": 7480,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054056934/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054106806",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ACV V.I.ウェポンセット",
-            "zh": "装甲核心V V.I.武器套组",
-            "ko": "ACV V.I. 웨폰 세트",
-            "en": "ACV V.I.ウェポンSet"
-          },
-          "release_date": "2018-12-19",
-          "price_jpy": 4290,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054106806/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054258963",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "アーマード・コア ウェポンユニット017",
-            "zh": "装甲核心 武器组件017",
-            "ko": "아머드 코어 웨폰 유닛 017",
-            "en": "アーマード コア ウェポンユニット017"
-          },
-          "release_date": "2018-12-19",
-          "price_jpy": 1100,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054258963/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "hobbysearch-fate-11298212",
-          "change_type": "changed",
-          "franchise": "fate",
-          "grade_code": "FATE_GOODS",
-          "subline": "ホビーサーチ",
-          "series_key": "fate_fgo",
-          "series_labels": {
-            "zh": "FGO",
-            "en": "FGO",
-            "ja": "FGO",
-            "ko": "FGO"
-          },
-          "names": {
-            "ja": "Reincarnation セイバー・リリィ～全て遠き理想郷(アヴァロン)～ (プラモデル)",
-            "zh": "Reincarnation セイバー・リリィ～全て遠き理想郷(アヴァロン)～ (拼装模型)",
-            "ko": "Reincarnation セイバー・リリィ～全て遠き理想郷(アヴァロン)～ (프라모델)",
-            "en": "Reincarnation セイバー リリィ - 全て遠き理想郷(アヴァロン) - (Model Kit)"
-          },
-          "release_date": null,
-          "price_jpy": 8459,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "fate"
-          ],
-          "change_reasons": [
-            "price"
-          ],
-          "source_ids": [
-            "hobby_search_fate_jp"
-          ],
-          "source_urls": [
-            "https://www.1999.co.jp/11298212"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-4237",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 52 セレクトシリーズ ギャラドス",
-            "zh": "宝可梦拼装模型收藏 52 精选系列 暴鲤龙",
-            "ko": "포켓몬 프라모 컬렉션 52 셀렉트 시리즈 갸라도스",
-            "en": "Pokémon PLAMO COLLECTION 52 SELECT SERIES Gyarados"
-          },
-          "release_date": null,
-          "price_jpy": 1300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_4237/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5028",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション No.54 セレクトシリーズ グラードン",
-            "zh": "宝可梦拼装模型收藏 No.54 精选系列 固拉多",
-            "ko": "포켓몬 프라모 컬렉션 No.54 셀렉트 시리즈 그란돈",
-            "en": "Pokémon PLAMO COLLECTION No.54 SELECT SERIES Groudon"
-          },
-          "release_date": null,
-          "price_jpy": 1650,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5028/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5411",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 55 セレクトシリーズ ハッサム",
-            "zh": "宝可梦拼装模型收藏 55 精选系列 巨钳螳螂",
-            "ko": "포켓몬 프라모 컬렉션 55 셀렉트 시리즈 핫삼",
-            "en": "Pokémon PLAMO COLLECTION 55 SELECT SERIES Scizor"
-          },
-          "release_date": null,
-          "price_jpy": 1400,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5411/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5467",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 56 セレクトシリーズ マスカーニャ",
-            "zh": "宝可梦拼装模型收藏 56 精选系列 魔幻假面喵",
-            "ko": "포켓몬 프라모 컬렉션 56 셀렉트 시리즈 마스카나",
-            "en": "Pokémon PLAMO COLLECTION 56 SELECT SERIES Meowscarada"
-          },
-          "release_date": null,
-          "price_jpy": 1600,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5467/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5497",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 57 セレクトシリーズ ソウブレイズ",
-            "zh": "宝可梦拼装模型收藏 57 精选系列 苍炎刃鬼",
-            "ko": "포켓몬 프라모 컬렉션 57 셀렉트 시리즈 파라블레이즈",
-            "en": "Pokémon PLAMO COLLECTION 57 SELECT SERIES Ceruledge"
-          },
-          "release_date": null,
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5497/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5568",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 58 セレクトシリーズ グレンアルマ",
-            "zh": "宝可梦拼装模型收藏 58 精选系列 红莲铠骑",
-            "ko": "포켓몬 프라모 컬렉션 58 셀렉트 시리즈 카디나르마",
-            "en": "Pokémon PLAMO COLLECTION 58 SELECT SERIES Armarouge"
-          },
-          "release_date": null,
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5568/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5958",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 59 セレクトシリーズ ミライドン",
-            "zh": "宝可梦拼装模型收藏 59 精选系列 密勒顿",
-            "ko": "포켓몬 프라모 컬렉션 59 셀렉트 시리즈 미라이돈",
-            "en": "Pokémon PLAMO COLLECTION 59 SELECT SERIES Miraidon"
-          },
-          "release_date": null,
-          "price_jpy": 2100,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5958/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5984",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 60 セレクトシリーズ コライドン",
-            "zh": "宝可梦拼装模型收藏 60 精选系列 故勒顿",
-            "ko": "포켓몬 프라모 컬렉션 60 셀렉트 시리즈 코라이돈",
-            "en": "Pokémon PLAMO COLLECTION 60 SELECT SERIES Koraidon"
-          },
-          "release_date": null,
-          "price_jpy": 2100,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5984/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-6780",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 61 セレクトシリーズ メガレックウザ",
-            "zh": "宝可梦拼装模型收藏 61 精选系列 超级烈空坐",
-            "ko": "포켓몬 프라모 컬렉션 61 셀렉트 시리즈 메가레쿠쟈",
-            "en": "Pokémon PLAMO COLLECTION 61 SELECT SERIES Mega Rayquaza"
-          },
-          "release_date": null,
-          "price_jpy": 2700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_6780/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7038",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 62 セレクトシリーズ カイオーガ",
-            "zh": "宝可梦拼装模型收藏 62 精选系列 盖欧卡",
-            "ko": "포켓몬 프라모 컬렉션 62 셀렉트 시리즈 가이오가",
-            "en": "Pokémon PLAMO COLLECTION 62 SELECT SERIES Kyogre"
-          },
-          "release_date": null,
-          "price_jpy": 1800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7038/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5174",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 18 ニャオハ",
-            "zh": "宝可梦拼装模型收藏 快速组装 18 新叶喵",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 18 나오하",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 18 Sprigatito"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5174/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5247",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 19 クワッス",
-            "zh": "宝可梦拼装模型收藏 快速组装 19 润水鸭",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 19 꾸왁스",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 19 Quaxly"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5247/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5372",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 20 ホゲータ",
-            "zh": "宝可梦拼装模型收藏 快速组装 20 呆火鳄",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 20 뜨아거",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 20 Fuecoco"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5372/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5450",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 21 コダック",
-            "zh": "宝可梦拼装模型收藏 快速组装 21 可达鸭",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 21 고라파덕",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 21 Psyduck"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5450/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5555",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 22 パモ",
-            "zh": "宝可梦拼装模型收藏 快速组装 22 布拨",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 22 빠모",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 22 Pawmi"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5555/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5947",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 23 ジラーチ",
-            "zh": "宝可梦拼装模型收藏 快速组装 23 基拉祈",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 23 지라치",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 23 Jirachi"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5947/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-6762",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 24 ピチュー",
-            "zh": "宝可梦拼装模型收藏 快速组装 24 皮丘",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 24 피츄",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 24 Pichu"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_6762/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7010",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 26 サンダース",
-            "zh": "宝可梦拼装模型收藏 快速组装 26 雷伊布",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 26 쥬피썬더",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 26 Jolteon"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7010/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7015",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 27 シャワーズ",
-            "zh": "宝可梦拼装模型收藏 快速组装 27 水伊布",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 27 샤미드",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 27 Vaporeon"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7015/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7120",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 28 ニャース",
-            "zh": "宝可梦拼装模型收藏 快速组装 28 喵喵",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 28 나옹",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 28 Meowth"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7120/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-7148",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 29 ヒコザル",
-            "zh": "宝可梦拼装模型收藏 快速组装 29 小火焰猴",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 29 불꽃숭이",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 29 Chimchar"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_7148/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5010",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション セレクトシリーズ 黒いレックウザ",
-            "zh": "宝可梦拼装模型收藏 精选系列 黑色烈空坐",
-            "ko": "포켓몬 프라모 컬렉션 셀렉트 시리즈 검은 레쿠쟈",
-            "en": "Pokémon PLAMO COLLECTION SELECT SERIES Black Rayquaza"
-          },
-          "release_date": null,
-          "price_jpy": 1500,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5010/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-4324",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 53 セレクトシリーズ メタグロス",
-            "zh": "宝可梦拼装模型收藏 53 精选系列 巨金怪",
-            "ko": "포켓몬 프라모 컬렉션 53 셀렉트 시리즈 메타그로스",
-            "en": "Pokémon PLAMO COLLECTION 53 SELECT SERIES Metagross"
-          },
-          "release_date": null,
-          "price_jpy": 1300,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_4324/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [],
-      "renamed": [
-        {
-          "kit_id": "pokemon-center-4521329316703",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "311 ぬいぐるみ Pok&eacute;mon fit プラスル",
-            "zh": "311 毛绒玩偶 宝可梦 fit 正电拍拍",
-            "ko": "311 봉제인형 Pokémon fit 플러시",
-            "en": "311 ぬいぐるみ Pok&eacute;mon fit プラスル"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329316703.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329316710",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "312 ぬいぐるみ Pok&eacute;mon fit マイナン",
-            "zh": "312 毛绒玩偶 宝可梦 fit 负电拍拍",
-            "ko": "312 봉제인형 Pokémon fit 마이농",
-            "en": "312 ぬいぐるみ Pok&eacute;mon fit マイナン"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329316710.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329339771",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "470 ぬいぐるみ Pok&eacute;mon fit リーフィア",
-            "zh": "470 毛绒玩偶 宝可梦 fit 叶伊布",
-            "ko": "470 봉제인형 Pokémon fit 리피아",
-            "en": "470 ぬいぐるみ Pok&eacute;mon fit リーフィア"
-          },
-          "release_date": null,
-          "price_jpy": 1540,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329339771.html"
-          ]
-        }
-      ],
-      "renamed_count": 3
     }
   ]
 }
