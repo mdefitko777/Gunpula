@@ -1,7 +1,7 @@
 # AGENTS.md — Gunpula
 
 Gunpula is the data pipeline behind **Hobby Atlas** (mdefitko777/hobby-atlas-v3, a personal Android app used by
-two people: the owner and their boyfriend) and the older Gunpula web catalog in `app/`. GitHub Actions read official
+two people: the owner and one other person) and the older Gunpula web catalog in `app/`. GitHub Actions read official
 sites every day, build `data/`, and publish it on GitHub Pages (`.github/workflows/publish-site.yml`).
 These are the rules for AI agents working here; several agents often edit in parallel, so the point is that the
 result reads as if one person wrote it.
