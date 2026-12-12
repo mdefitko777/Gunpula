@@ -28,6 +28,7 @@ import { loadMezastarDex, MD_SOURCE, MD_BULBA_SOURCE } from "./sources/mezastard
 import { mergeIntl, EDITION_INTL } from "./merge-intl.mjs";
 import { mergeJp, EDITION_JP } from "./merge-jp.mjs";
 import { addSimplifiedNames } from "../pokemon_zh_names.mjs";
+import { setLogo } from "./lib/logo.mjs";
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, v] = a.replace(/^--/, "").split("="); return [k, v ?? "1"]; }));
 const EDITIONS = (args.edition || "all") === "all" ? ["intl", "jp"] : [args.edition];
@@ -275,6 +276,7 @@ if (EDITIONS.includes("intl")) {
     s.releases.sort((a, b) => ({ KR: 0, TC: 1, EN: 2 })[a.region] - ({ KR: 0, TC: 1, EN: 2 })[b.region]);
     // fixed key order, so a name restored from the previous run does not count as a change
     s.names = Object.fromEntries(["en", "zh_hant", "ko", "ja"].filter((l) => s.names?.[l]).map((l) => [l, s.names[l]]));
+    s.logo = setLogo(s.id);
   }
   recount(merged.sets, tags, ["KR", "TC", "EN"]);
   const out = prune({
