@@ -81,6 +81,7 @@ Printing ids are what the app keeps in the collection (one owned item per langua
          names{ko,ja,en,zh_hant,zh?}, names_derived?[], sets[], base?, reprint_of?, promo_campaign?, promo_variant?,
          printings:[{id, region, name, img_front?, img_back?, img_thumb?, sets?, url?, variant?, kira?, src?, name_from?, delisted?}],
          stats?{hp,atk,def,spa,spd,spe,energy}, move?{name,type,category?,ar?,ko?,ja?,zh?}, move2?, gimmick?, wheel?[low,mid,high],
+         mega?{types[], stats{hp,atk,def,spa,spd,spe,energy}, wheel?[low,mid,high]},
          code_source?, anomalies?[], delisted?}],
   aliases?{<old id>: <new id>},
   support_tickets?:[{id, region, name, image?, status: current|past, url, move?, type?, dex?, set?}] }
@@ -90,7 +91,10 @@ Printing ids are what the app keeps in the collection (one owned item per langua
   community sheet's attack-roulette multiplier for that move in percent (100 = neutral, Moves AR tab); `ko`/`ja`/`zh`
   = official move names from PokeAPI (`moves.csv` + `move_names.csv`), Gigantamax moves from
   `move-names-extra.json`. `move2` is the gimmick move (Max/Z/Mega…) when the tag has one. **wheel** = the tag's
-  printed attack-roulette values (sheet columns 38–40); missing for about half the tags.
+  printed attack-roulette values (sheet columns 38–40); missing for about half the tags. Values players read off
+  the machine go into `wheels-seen.json`, which wins over the sheet.
+* **mega** = what a Mega Evolution tag turns into: types and stats computed from the main-series base stats at the
+  tag's level (`lib/mega.mjs`), `wheel` only when a player has read it (`wheels-seen.json`).
 * **support_tickets** (KR): `set` = the 탄 the ticket came with (curated in `support-kr.json`).
 * **kind**: `standard | regular | legacy | promo | gorgeous`. **grade_group**: `superstar | star | normal | regular |
   legacy | promo | ultra_beast | special` (JP とくべつなタグ).

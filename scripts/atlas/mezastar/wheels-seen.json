@@ -1,0 +1,17 @@
+{
+  "note": "Attack-roulette values read off the machine by players, used where the community sheet (vendor ar_wheel.json) is wrong or silent. Checked 2026-12-13. 'tags' replaces the printed wheel: 1-1-006 stops at 50, not 35 (shootdoy.github.io on a Korean machine; nickcat275/Mezastar_Team_Builder). 'mega' is the wheel after Mega Evolution: 10/20/60 was read for 1-1-010 and 1-1-015 (shootdoy.github.io). For the other tags only the highest value is known (nickcat275/Mezastar_Team_Builder), so low and mid keep the printed ones. Tags not listed keep their printed wheel.",
+  "tags": {
+    "1-1-006": [10, 20, 50]
+  },
+  "mega": {
+    "1-1-008": [10, 35, 60],
+    "1-1-009": [10, 20, 60],
+    "1-1-010": [10, 20, 60],
+    "1-1-015": [10, 20, 60],
+    "1-1-016": [10, 20, 50],
+    "1-2-007": [10, 20, 60],
+    "1-3-011": [10, 35, 60],
+    "1-3-012": [10, 20, 60],
+    "1-3-013": [10, 20, 50]
+  }
+}

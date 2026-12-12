@@ -4,6 +4,7 @@
 import { readFileSync } from "node:fs";
 import { nfkc, pad3, sha8, slug, uniq } from "./lib/util.mjs";
 import { assignPrintingIds, stickyTag } from "./lib/ids.mjs";
+import { megaOf } from "./lib/mega.mjs";
 
 export const EDITION_INTL = {
   id: "mz-intl",
@@ -53,6 +54,16 @@ const formsCompatible = (a, b) => !a || !b || normForm(a) === normForm(b);
 
 // Gigantamax move names PokeAPI does not have (move-names-extra.json)
 const EXTRA_MOVE_NAMES = JSON.parse(readFileSync(new URL("./move-names-extra.json", import.meta.url), "utf8")).moves;
+// wheels read off the machine, where the community sheet is wrong or silent (see its note)
+const WHEELS_SEEN = JSON.parse(readFileSync(new URL("./wheels-seen.json", import.meta.url), "utf8"));
+
+/** What a Mega Evolution tag turns into (lib/mega.mjs), or null. */
+export function megaFor(tag, poke) {
+  if (tag.gimmick !== "Mega Evolution" || !tag.stats || !tag.dex) return null;
+  const base = poke.baseStats(tag.dex), mega = poke.baseStats(tag.dex, tag.form);
+  if (!base || !mega || base === mega) return null;
+  return megaOf({ printed: tag.stats, base, mega, types: poke.typesFor(tag.dex, tag.form), wheel: WHEELS_SEEN.mega[tag.serial] });
+}
 
 export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null }) {
   /** species(+form) part of a synthetic id: 'lunala', 'urshifu-rapid-strike' */
@@ -441,7 +452,9 @@ export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null })
       tag.move = named(mdx.move);
       tag.move2 = named(mdx.move2);
       tag.gimmick = mdx.gimmick || null;
-      tag.wheel = mdx.wheel || null;
+      tag.wheel = WHEELS_SEEN.tags[local] || mdx.wheel || null;
+      tag.mega = megaFor(tag, poke);
+      if (tag.gimmick === "Mega Evolution" && !tag.mega) tag.anomalies.push("printed stats fit no level: Mega stats unknown");
     }
   }
 
@@ -489,7 +502,7 @@ export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null })
       return {
         id: t.id, serial: t.serial, code: t.code, kind: t.kind, grade: t.grade, grade_src: t.grade_src, grade_group: t.grade_group,
         dex: t.dex, form: t.form, form_src: t.form_src, types: t.types, orientation: t.orientation, names: t.names, names_derived: t.names_derived,
-        sets: setsSorted, printings, stats: t.stats, move: t.move, move2: t.move2, gimmick: t.gimmick, wheel: t.wheel, promo_variant: t.promo_variant,
+        sets: setsSorted, printings, stats: t.stats, move: t.move, move2: t.move2, gimmick: t.gimmick, wheel: t.wheel, mega: t.mega, promo_variant: t.promo_variant,
         code_source: t.code_source, anomalies: uniq(t.anomalies),
         _sort: [ordOf.get(setsSorted[0]) ?? 999, KIND_ORDER[t.kind], t.serial && STD.test(t.serial) ? Number(t.serial.slice(-3)) : 0, t.id],
       };
