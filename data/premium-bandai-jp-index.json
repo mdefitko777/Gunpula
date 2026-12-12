@@ -1,14 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:25:42.442Z",
+  "generated_at": "2026-12-12T19:16:54.207Z",
   "updated_at": "2026-12-13",
   "direct_p_bandai_status": "blocked",
   "scan_mode": "incremental",
   "scan_limit": 240,
-  "scanned_this_run": 240,
-  "failed_this_run": 3,
+  "scanned_this_run": 3,
+  "failed_this_run": 0,
   "hit_count": 1476,
   "entries": [
+    {
+      "kit_id": "ac30mm-4573102671707000",
+      "detail_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671707000&grp_id=5325",
+      "title": "30MM オプションパーツセット ARMORED CORE VI FIRES OF RUBICON WEAPON SET 01",
+      "p_bandai_urls": [],
+      "scanned_at": "2026-12-12T19:16:54.206Z"
+    },
+    {
+      "kit_id": "mg-mg-1-100-rx-78-3-g-3-ver-3-0-4573102671981000",
+      "detail_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671981000&grp_id=5325",
+      "title": "MG 1/100 ガンダムべース限定 RX-78-3 G-3ガンダム Ver.3.0",
+      "p_bandai_urls": [],
+      "scanned_at": "2026-12-12T19:16:54.156Z"
+    },
+    {
+      "kit_id": "sdcs-sd-4573102671738000",
+      "detail_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671738000&grp_id=5325",
+      "title": "SDガンダム クロスシルエット マイティーストライクフリーダムガンダム",
+      "p_bandai_urls": [
+        "https://p-bandai.jp/item/item-1000217717/"
+      ],
+      "scanned_at": "2026-12-12T19:16:54.105Z"
+    },
     {
       "kit_id": "eg-entry-grade-1-144-4573102656889000",
       "detail_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102656889000&grp_id=5325",
@@ -1915,32 +1938,6 @@
         "https://p-bandai.jp/item/item-1000260835/"
       ],
       "scanned_at": "2026-12-12T16:24:02.115Z"
-    },
-    {
-      "kit_id": "mg-mg-1-100-rx-78-3-g-3-ver-3-0-4573102671981000",
-      "detail_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671981000&grp_id=5325",
-      "title": "MG 1/100 ガンダムべース限定 RX-78-3 G-3ガンダム Ver.3.0",
-      "p_bandai_urls": [],
-      "scanned_at": "2026-12-12T10:16:52.386Z",
-      "last_error": "Command failed: curl --silent --show-error --location --max-time 8 --user-agent Gunpula catalog importer (+https://github.com/mdefitko777/Gunpula) --header Accept: text/html,application/xhtml+xml https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671981000&grp_id=5325\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
-    },
-    {
-      "kit_id": "sdcs-sd-4573102671738000",
-      "detail_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671738000&grp_id=5325",
-      "title": "SDガンダム クロスシルエット マイティーストライクフリーダムガンダム",
-      "p_bandai_urls": [
-        "https://p-bandai.jp/item/item-1000217717/"
-      ],
-      "scanned_at": "2026-12-12T10:16:51.912Z",
-      "last_error": "Command failed: curl --silent --show-error --location --max-time 8 --user-agent Gunpula catalog importer (+https://github.com/mdefitko777/Gunpula) --header Accept: text/html,application/xhtml+xml https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671738000&grp_id=5325\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
-    },
-    {
-      "kit_id": "ac30mm-4573102671707000",
-      "detail_url": "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671707000&grp_id=5325",
-      "title": "30MM オプションパーツセット ARMORED CORE VI FIRES OF RUBICON WEAPON SET 01",
-      "p_bandai_urls": [],
-      "scanned_at": "2026-12-12T10:16:51.044Z",
-      "last_error": "Command failed: curl --silent --show-error --location --max-time 8 --user-agent Gunpula catalog importer (+https://github.com/mdefitko777/Gunpula) --header Accept: text/html,application/xhtml+xml https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102671707000&grp_id=5325\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
     },
     {
       "kit_id": "mg-mg-1-100-4573102620651000",
