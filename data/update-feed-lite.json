@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
-  "generated_at": "2026-12-11T14:52:38.476Z",
+  "updated_at": "2026-12-12",
+  "generated_at": "2026-12-12T10:21:42.340Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,543 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-11T14:52:13.639Z",
+    "generated_at": "2026-12-12T10:21:17.650Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-12",
+      "generated_at": "2026-12-12T10:21:42.340Z",
+      "total_before": 42410,
+      "total_after": 42414,
+      "added_count": 3,
+      "changed_count": 9,
+      "removed_count": 0,
+      "watched_count": 0,
+      "merged_count": 0,
+      "backfilled_count": 0,
+      "renamed_count": 1,
+      "premium_bandai_count": 3,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "lego": 5,
+        "pokemon": 3,
+        "gundam": 4
+      },
+      "reason_counts": {
+        "new": 3,
+        "image": 1,
+        "price": 3,
+        "source": 4,
+        "name": 1
+      },
+      "interest_tags": [
+        "lego",
+        "pokemon",
+        "gundam",
+        "premium_bandai"
+      ],
+      "watch_tags": [],
+      "added": [
+        {
+          "kit_id": "lego-67021-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Avengers",
+          "series_key": "lego_super_heroes_marvel",
+          "series_labels": {
+            "zh": "漫威超级英雄",
+            "en": "Super Heroes Marvel",
+            "ja": "Super Heroes Marvel",
+            "ko": "마블 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Doctor Doom Collectors' Edition",
+            "zh": "Doctor Doom Collectors' Edition",
+            "ko": "Doctor Doom Collectors' Edition",
+            "en": "Doctor Doom Collectors' Edition"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/67021-1/"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329437125",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "カラビナ付きマスコット ツタージャ",
+            "zh": "带登山扣挂件 藤藤蛇",
+            "ko": "カラビナ付きマスコット ツタージャ",
+            "en": "カラビナ付きマスコット ツタージャ"
+          },
+          "release_date": null,
+          "price_jpy": 1540,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329437125.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904790186738",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ポケピース／ボールチェーンマスコット／プリン",
+            "zh": "Poképeace/珠链挂件/胖丁",
+            "ko": "ポケピース / 볼チェーンマスコット / プリン",
+            "en": "ポケピース／Ballチェーンマスコット／プリン"
+          },
+          "release_date": null,
+          "price_jpy": 2420,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904790186738.html"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "tamashii-16276",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂 ver. A.N.I.M.E.",
+          "series_key": "zeta",
+          "series_labels": {
+            "zh": "Z",
+            "en": "Z",
+            "ja": "Z",
+            "ko": "Z"
+          },
+          "names": {
+            "ja": "RX-110 ガブスレイ ver. A.N.I.M.E.",
+            "zh": "RX-110 加布斯雷 ver. A.N.I.M.E.",
+            "ko": "RX-110 가브스레이 ver. A.N.I.M.E.",
+            "en": "RX-110 ガブスレイ ver. A.N.I.M.E."
+          },
+          "release_date": "2027-05",
+          "price_jpy": 14300,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/16276/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "lego-build-a-mini-2026",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Database Sets",
+          "series_key": "lego_other",
+          "series_labels": {
+            "zh": "其他",
+            "en": "Other",
+            "ja": "Other",
+            "ko": "기타"
+          },
+          "names": {
+            "ja": "2026 Build-A-Minifigure Station Exclusive Parts",
+            "zh": "2026 Build-A-Minifigure Station Exclusive Parts",
+            "ko": "2026 Build-A-Minifigure Station Exclusive Parts",
+            "en": "2026 Build-A-Minifigure Station Exclusive Parts"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/Build-a-Mini-2026/"
+          ]
+        },
+        {
+          "kit_id": "lego-6671145-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Christmas",
+          "series_key": "lego_seasonal",
+          "series_labels": {
+            "zh": "节日",
+            "en": "Seasonal",
+            "ja": "Seasonal",
+            "ko": "시즌"
+          },
+          "names": {
+            "ja": "Mini Santa's Workshop",
+            "zh": "Mini Santa's Workshop",
+            "ko": "Mini Santa's Workshop",
+            "en": "Mini Santa's Workshop"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/6671145-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-910059-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "BrickLink Designer Program",
+          "series_key": "lego_bricklink_designer_program",
+          "series_labels": {
+            "zh": "BrickLink设计师计划",
+            "en": "BrickLink Designer Program",
+            "ja": "BrickLink Designer Program",
+            "ko": "브릭링크 디자이너 프로그램"
+          },
+          "names": {
+            "ja": "Privateer Frigate Fortuna",
+            "zh": "Privateer Frigate Fortuna",
+            "ko": "Privateer Frigate Fortuna",
+            "en": "Privateer Frigate Fortuna"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/910059-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-9788325348427-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Activity Books with LEGO Parts",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Jurassic World: Time to Play",
+            "zh": "Jurassic World: Time to Play",
+            "ko": "Jurassic World: Time to Play",
+            "en": "Jurassic World: Time to Play"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9788325348427-1/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-tr-6-ii-advance-of-z-4573102602350000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ガンダムＴＲ-６ ［キハールII］（ADVANCE OF Z ティターンズの旗のもとに）",
+            "zh": "HG 1 / 144 高达TR-6 [基哈尔II](ADVANCE OF Z 在提坦斯的旗帜下)",
+            "ko": "HG 1/144 건담 TR-6 [키하르II](ADVANCE OF Z 티탄즈의 깃발 아래)",
+            "en": "ＨＧ 1 / 144 GundamＴＲ-６ ［キハールII］ (ADVANCE OF Z ティターンズの旗のもとに)"
+          },
+          "release_date": "2020-06-01",
+          "price_jpy": 2970,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "price"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102602350000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-tr-6-ii-advance-of-z-4573102590640000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "aoz",
+          "series_labels": {
+            "zh": "AOZ",
+            "en": "AOZ",
+            "ja": "A.O.Z",
+            "ko": "AOZ"
+          },
+          "names": {
+            "ja": "ＨＧ 1 / 144 ガンダムＴＲ-６［ハイゼンスレイII・ラー］（ADVANCE OF Z ティターンズの旗のもとに）",
+            "zh": "HG 1 / 144 高达TR-6[海森斯雷II·拉](ADVANCE OF Z 在提坦斯的旗帜下)",
+            "ko": "HG 1/144 건담 TR-6 [하이젠슬레이II 라](ADVANCE OF Z 티탄즈의 깃발 아래)",
+            "en": "ＨＧ 1 / 144 GundamＴＲ-６［ハイゼンスレイII ラー］ (ADVANCE OF Z ティターンズの旗のもとに)"
+          },
+          "release_date": "2020-02-01",
+          "price_jpy": 6820,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "price"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102590640000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "hg-hguc-1-144-c1-4573102602404000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HGUC",
+          "series_key": "sentinel",
+          "series_labels": {
+            "zh": "前哨战",
+            "en": "Sentinel",
+            "ja": "センチネル",
+            "ko": "센티넬"
+          },
+          "names": {
+            "ja": "HGUC 1 / 144 ゼータプラスＣ１",
+            "zh": "HGUC 1 / 144 Z+C1",
+            "ko": "HGUC 1/144 제타 플러스 C1",
+            "en": "HGUC 1 / 144 ZetaプラスＣ１"
+          },
+          "release_date": "2016-11-05",
+          "price_jpy": 2860,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai"
+          ],
+          "change_reasons": [
+            "price"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_wayback"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102602404000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329349923",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "588 ぬいぐるみ ポケモン fit カブルモ",
+            "zh": "588 毛绒玩偶 宝可梦 fit 盖盖虫",
+            "ko": "588 봉제인형 Pokémon fit 딱정곤",
+            "en": "588 ぬいぐるみ Pokémon fit カブルモ"
+          },
+          "release_date": null,
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329349923.html"
+          ]
+        }
+      ],
+      "removed": [],
+      "watched": [],
+      "merged": [],
+      "backfilled": [],
+      "renamed": [
+        {
+          "kit_id": "pokemon-center-4904810996217",
+          "change_type": "renamed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ MS-21 ブラッキー",
+            "zh": "宝可梦 Moncolle 小手办 MS-21 月亮伊布",
+            "ko": "モンコレ MS-21 ブラッキー",
+            "en": "モンコレ MS-21 ブラッキー"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "renamed"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810996217.html"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "generated_at": "2026-12-11T14:52:38.476Z",
@@ -35719,1279 +36251,6 @@
           ],
           "source_urls": [
             "https://rebrickable.com/sets/6382642-1/"
-          ]
-        }
-      ],
-      "renamed": []
-    },
-    {
-      "date": "2026-11-11",
-      "generated_at": "2026-11-11T17:47:48.995Z",
-      "total_before": 39337,
-      "total_after": 39341,
-      "added_count": 3,
-      "changed_count": 266,
-      "removed_count": 0,
-      "watched_count": 7,
-      "merged_count": 0,
-      "backfilled_count": 1,
-      "renamed_count": 0,
-      "premium_bandai_count": 14,
-      "bbx_count": 0,
-      "franchise_counts": {
-        "fate": 82,
-        "pokemon": 22,
-        "gundam": 16,
-        "armored_core": 5
-      },
-      "reason_counts": {
-        "new": 3,
-        "archive": 12,
-        "name": 90,
-        "release": 21,
-        "limited": 2
-      },
-      "interest_tags": [
-        "fate",
-        "pokemon",
-        "gundam",
-        "premium_bandai",
-        "seed",
-        "00",
-        "armored_core"
-      ],
-      "watch_tags": [
-        "seed",
-        "00"
-      ],
-      "added": [
-        {
-          "kit_id": "aniplex-fate-itemlcncuvmq",
-          "change_type": "added",
-          "franchise": "fate",
-          "grade_code": "FATE_GOODS",
-          "subline": "Aniplex+",
-          "series_key": "fate_fgo",
-          "series_labels": {
-            "zh": "FGO",
-            "en": "FGO",
-            "ja": "FGO",
-            "ko": "FGO"
-          },
-          "names": {
-            "ja": "スパイラル・ラダー「DNA」",
-            "zh": "Spiral Ladder「DNA」",
-            "ko": "스파이럴 래더 「DNA」",
-            "en": "スパイラル ラダー「DNA」"
-          },
-          "release_date": "2027-02-24",
-          "price_jpy": 2750,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "fate"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "aniplex_plus_fate_jp"
-          ],
-          "source_urls": [
-            "https://online.aniplex.co.jp/itemLcnCUvmq.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137700113",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Garden Wedding 봉제인형 피카츄(수컷의 모습)",
-            "zh": "宝可梦中心 宝可梦 Garden Wedding 毛绒玩偶 皮卡丘(雄性的样子)",
-            "ko": "포켓몬센터 포켓몬 Garden Wedding 봉제인형 피카츄(수컷의 모습)",
-            "en": "포켓몬센터 Pokémon Garden Wedding 봉제인형 피카츄(수컷의 모습)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137700113"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137702286",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Garden Wedding 봉제인형 피카츄(암컷의 모습)",
-            "zh": "宝可梦中心 宝可梦 Garden Wedding 毛绒玩偶 皮卡丘(雌性的样子)",
-            "ko": "포켓몬센터 포켓몬 Garden Wedding 봉제인형 피카츄(암컷의 모습)",
-            "en": "포켓몬센터 Pokémon Garden Wedding 봉제인형 피카츄(암컷의 모습)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137702286"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "mg-mg-1-100-4573102591395000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "MG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 スラッシュザクファントム（イザーク・ジュール専用機）",
-            "zh": "MG 1 / 100 斩击扎古幻影(伊扎克·焦尔专用机)",
-            "ko": "MG 1/100 슬래시 자쿠 팬텀(이자크 쥴 전용기)",
-            "en": "ＭＧ 1 / 100 スラッシュZakuファントム (イザーク ジュールCustom機)"
-          },
-          "release_date": "2020-04",
-          "price_jpy": 5390,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102591395000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "pg-pg-1-60-4573102591333000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "PG",
-          "subline": "PG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＰＧ 1 / 60 ストライクガンダム用 パーフェクトストライクガンダム拡張パーツ",
-            "zh": "PG 1 / 60 强袭高达用 完美强袭高达扩展配件",
-            "ko": "PG 1/60 스트라이크 건담용 퍼펙트 스트라이크 건담 확장 파츠",
-            "en": "ＰＧ 1 / 60 Strike Gundam用 パーフェクトStrike Gundam拡張パーツ"
-          },
-          "release_date": "2020-02-01",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102591333000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "mg-mg-1-100-4573102590046000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "MG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 ブラストインパルスガンダム",
-            "zh": "MG 1 / 100 爆破型脉冲高达",
-            "ko": "MG 1/100 블라스트 임펄스건담",
-            "en": "ＭＧ 1 / 100 ブラストImpulse Gundam"
-          },
-          "release_date": "2020-01",
-          "price_jpy": 5500,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102590046000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000138385",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ジンクスIV（量産機）",
-            "zh": "HG 1 / 144 GN-XIV(量产机)",
-            "ko": "HG 1/144 진엑스 IV(양산기)",
-            "en": "ＨＧ 1 / 144 ジンクスIV (量産機)"
-          },
-          "release_date": "2019-12",
-          "price_jpy": 2420,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000138385/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000130813",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 ダブルオークアンタフルセイバー ［スペシャルコーティング］",
-            "zh": "MG 1 / 100 00 Qan[T] 全刃式 [特别涂层版]",
-            "ko": "MG 1/100 더블오 퀀터 풀 세이버 ［스페셜 코팅］",
-            "en": "ＭＧ 1 / 100 ダブルオーQan [T]フルセイバー ［スペシャルコーティング］"
-          },
-          "release_date": "2019-10",
-          "price_jpy": 11880,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000130813/"
-          ]
-        },
-        {
-          "kit_id": "rg-rg-1-144-4573102580863000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "RG",
-          "subline": "RG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＲＧ 1 / 144 パーフェクトストライクガンダム",
-            "zh": "RG 1 / 144 完美强袭高达",
-            "ko": "RG 1/144 퍼펙트 스트라이크건담",
-            "en": "ＲＧ 1 / 144 パーフェクトStrike Gundam"
-          },
-          "release_date": "2019-09",
-          "price_jpy": 4400,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102580863000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "rg-rg-1-144-ver-4543112968241000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "RG",
-          "subline": "RG",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＲＧ 1 / 144 トランザムライザー グロスインジェクションＶｅｒ．",
-            "zh": "RG 1 / 144 TRANS-AM强化模组 光泽注塑Ver.",
-            "ko": "RG 1/144 트랜스암 라이저 글로스 인젝션 Ver.",
-            "en": "ＲＧ 1 / 144 トランザムライザー グロスインジェクションＶｅｒ．"
-          },
-          "release_date": "2015-06",
-          "price_jpy": 3300,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4543112968241000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054083251",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "ミラージュ C02-URANUS ウラヌス",
-            "zh": "幻影 C02-URANUS 天王星",
-            "ko": "미라주 C02-URANUS 우라노스",
-            "en": "ミラージュ C02-URANUS ウラヌス"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 9900,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054083251/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-fate-g1142291",
-          "change_type": "changed",
-          "franchise": "fate",
-          "grade_code": "NENDOROID",
-          "subline": "Nendoroid Doll",
-          "series_key": "fate_stay_night",
-          "series_labels": {
-            "zh": "stay night",
-            "en": "stay night",
-            "ja": "stay night",
-            "ko": "stay night"
-          },
-          "names": {
-            "ja": "Nendoroid Doll Outfit Set: Saber - Casual Outfit Ver.",
-            "zh": "粘土人Doll 服装套装: Saber - 便服 Ver.",
-            "ko": "Nendoroid Doll Outfit 세트: Saber - Casual Outfit Ver.",
-            "en": "Nendoroid Doll Outfit Set: Saber - Casual Outfit Ver."
-          },
-          "release_date": "2027-02",
-          "price_jpy": 5500,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "fate"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "good_smile_fate_global",
-            "hobby_search_fate_jp"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/en/product/1142291"
-          ]
-        },
-        {
-          "kit_id": "goodsmile-fate-g1142290",
-          "change_type": "changed",
-          "franchise": "fate",
-          "grade_code": "NENDOROID",
-          "subline": "Nendoroid Doll",
-          "series_key": "fate_stay_night",
-          "series_labels": {
-            "zh": "stay night",
-            "en": "stay night",
-            "ja": "stay night",
-            "ko": "stay night"
-          },
-          "names": {
-            "ja": "Nendoroid Doll Saber: Casual Outfit Ver.",
-            "zh": "粘土人Doll Saber: 便服 Ver.",
-            "ko": "넨도로이드 돌 세이버: 캐주얼 의상 Ver.",
-            "en": "Nendoroid Doll Saber: Casual Outfit Ver."
-          },
-          "release_date": "2027-02",
-          "price_jpy": 9800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "fate"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "good_smile_fate_global",
-            "hobby_search_fate_jp"
-          ],
-          "source_urls": [
-            "https://www.goodsmile.com/en/product/1142290"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054088713",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "クレスト CR-C75U2 デルタVer.",
-            "zh": "克雷斯特 CR-C75U2 德尔塔Ver.",
-            "ko": "크레스트 CR-C75U2 델타 Ver.",
-            "en": "クレスト CR-C75U2 デルタVer."
-          },
-          "release_date": "2027-02",
-          "price_jpy": 9900,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054088713/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "acvi-4934054083244",
-          "change_type": "changed",
-          "franchise": "armored_core",
-          "grade_code": "ACVI",
-          "subline": "V.I.シリーズ",
-          "series_key": "armored_core",
-          "series_labels": {
-            "zh": "AC",
-            "en": "Armored Core",
-            "ja": "AC",
-            "ko": "AC"
-          },
-          "names": {
-            "ja": "クレスト CR-C75U2 白兵戦Ver.",
-            "zh": "克雷斯特 CR-C75U2 白刃战Ver.",
-            "ko": "크레스트 CR-C75U2 백병전 Ver.",
-            "en": "クレスト CR-C75U2 白兵戦Ver."
-          },
-          "release_date": "2027-01",
-          "price_jpy": 9900,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "armored_core"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "kotobukiya_armored_core_jp"
-          ],
-          "source_urls": [
-            "https://shop.kotobukiya.co.jp/shop/g/g4934054083244/",
-            "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90"
-          ]
-        },
-        {
-          "kit_id": "artifact-pro02",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "ARTIFACT",
-          "subline": "Gundam Artifact",
-          "series_key": "thunderbolt",
-          "series_labels": {
-            "zh": "雷霆宙域",
-            "en": "Thunderbolt",
-            "ja": "サンダーボルト",
-            "ko": "썬더볼트"
-          },
-          "names": {
-            "ja": "ガンダムアーティファクトPRO フルアーマー・ガンダム",
-            "zh": "高达 ARTIFACT PRO 全装甲高达",
-            "ko": "건담 아티팩트 PRO 풀 아머 건담",
-            "en": "GundamアーティファクトPRO フルアーマー Gundam"
-          },
-          "release_date": "2026-11-23",
-          "price_jpy": 6500,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/artifact/pro02",
-            "https://www.bandai.co.jp/candy/gundam/artifact/"
-          ]
-        },
-        {
-          "kit_id": "artifact-pro01",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "ARTIFACT",
-          "subline": "Gundam Artifact",
-          "series_key": "msv",
-          "series_labels": {
-            "zh": "MSV",
-            "en": "MSV",
-            "ja": "MSV",
-            "ko": "MSV"
-          },
-          "names": {
-            "ja": "ガンダムアーティファクトPRO 高機動型ザクII（黒い三連星仕様）",
-            "zh": "高达 ARTIFACT PRO 高机动型扎古II(黑色三连星样式)",
-            "ko": "건담 아티팩트 PRO 고기동형 자쿠II (검은 삼연성 사양)",
-            "en": "GundamアーティファクトPRO High Mobility TypeZakuII (黒い三連星Type)"
-          },
-          "release_date": "2026-11-23",
-          "price_jpy": 5800,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "bandai_candy_gundam_jp"
-          ],
-          "source_urls": [
-            "https://www.bandai.co.jp/candy/gundam/artifact/pro01",
-            "https://www.bandai.co.jp/candy/gundam/artifact/"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476284",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 레더 캔버스 토트백",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 皮革帆布 托特包",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 레더 캔버스 토트백",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 레더 캔버스 토트백"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476284"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476276",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(글레이시아)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 金属 钥匙圈(冰伊布)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(글레이시아)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(글레이시아)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476276"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476277",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(님피아)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 金属 钥匙圈(仙子伊布)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(님피아)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(님피아)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476277"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476275",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(리피아)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 金属 钥匙圈(叶伊布)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(리피아)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(리피아)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476275"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476272",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(부스터)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 金属 钥匙圈(火伊布)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(부스터)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(부스터)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476272"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-136476274",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어 오리지널",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(블래키)",
-            "zh": "宝可梦商店 「ETERNAL ANTIQUE METAL」 金属 钥匙圈(月亮伊布)",
-            "ko": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(블래키)",
-            "en": "포켓몬 스토어 「ETERNAL ANTIQUE METAL」 메탈 키링(블래키)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=136476274"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [
-        {
-          "kit_id": "mg-mg-1-100-4573102591395000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "MG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 スラッシュザクファントム（イザーク・ジュール専用機）",
-            "zh": "MG 1 / 100 斩击扎古幻影(伊扎克·焦尔专用机)",
-            "ko": "MG 1/100 슬래시 자쿠 팬텀(이자크 쥴 전용기)",
-            "en": "ＭＧ 1 / 100 スラッシュZakuファントム (イザーク ジュールCustom機)"
-          },
-          "release_date": "2020-04",
-          "price_jpy": 5390,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102591395000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "pg-pg-1-60-4573102591333000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "PG",
-          "subline": "PG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＰＧ 1 / 60 ストライクガンダム用 パーフェクトストライクガンダム拡張パーツ",
-            "zh": "PG 1 / 60 强袭高达用 完美强袭高达扩展配件",
-            "ko": "PG 1/60 스트라이크 건담용 퍼펙트 스트라이크 건담 확장 파츠",
-            "en": "ＰＧ 1 / 60 Strike Gundam用 パーフェクトStrike Gundam拡張パーツ"
-          },
-          "release_date": "2020-02-01",
-          "price_jpy": 8800,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102591333000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "mg-mg-1-100-4573102590046000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "MG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 ブラストインパルスガンダム",
-            "zh": "MG 1 / 100 爆破型脉冲高达",
-            "ko": "MG 1/100 블라스트 임펄스건담",
-            "en": "ＭＧ 1 / 100 ブラストImpulse Gundam"
-          },
-          "release_date": "2020-01",
-          "price_jpy": 5500,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102590046000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000138385",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 ジンクスIV（量産機）",
-            "zh": "HG 1 / 144 GN-XIV(量产机)",
-            "ko": "HG 1/144 진엑스 IV(양산기)",
-            "en": "ＨＧ 1 / 144 ジンクスIV (量産機)"
-          },
-          "release_date": "2019-12",
-          "price_jpy": 2420,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000138385/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000130813",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "MG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＭＧ 1 / 100 ダブルオークアンタフルセイバー ［スペシャルコーティング］",
-            "zh": "MG 1 / 100 00 Qan[T] 全刃式 [特别涂层版]",
-            "ko": "MG 1/100 더블오 퀀터 풀 세이버 ［스페셜 코팅］",
-            "en": "ＭＧ 1 / 100 ダブルオーQan [T]フルセイバー ［スペシャルコーティング］"
-          },
-          "release_date": "2019-10",
-          "price_jpy": 11880,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000130813/"
-          ]
-        },
-        {
-          "kit_id": "rg-rg-1-144-4573102580863000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "RG",
-          "subline": "RG",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "ＲＧ 1 / 144 パーフェクトストライクガンダム",
-            "zh": "RG 1 / 144 完美强袭高达",
-            "ko": "RG 1/144 퍼펙트 스트라이크건담",
-            "en": "ＲＧ 1 / 144 パーフェクトStrike Gundam"
-          },
-          "release_date": "2019-09",
-          "price_jpy": 4400,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "archive"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102580863000&grp_id=5325"
-          ]
-        },
-        {
-          "kit_id": "rg-rg-1-144-ver-4543112968241000",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "RG",
-          "subline": "RG",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ＲＧ 1 / 144 トランザムライザー グロスインジェクションＶｅｒ．",
-            "zh": "RG 1 / 144 TRANS-AM强化模组 光泽注塑Ver.",
-            "ko": "RG 1/144 트랜스암 라이저 글로스 인젝션 Ver.",
-            "en": "ＲＧ 1 / 144 トランザムライザー グロスインジェクションＶｅｒ．"
-          },
-          "release_date": "2015-06",
-          "price_jpy": 3300,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "00"
-          ],
-          "change_reasons": [
-            "name"
-          ],
-          "source_ids": [
-            "bandai_spirits_products_jp",
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4543112968241000&grp_id=5325"
-          ]
-        }
-      ],
-      "merged": [],
-      "backfilled": [
-        {
-          "kit_id": "pbandai-wb-1000141492",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "HG",
-          "subline": "プレミアムバンダイ",
-          "series_key": "unicorn",
-          "series_labels": {
-            "zh": "UC",
-            "en": "Unicorn",
-            "ja": "UC",
-            "ko": "UC"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 シナンジュ・スタイン（ユニコーンＶｅｒ．）",
-            "zh": "HG 1 / 144 新安洲·原石(UC版)",
-            "ko": "HG 1/144 시난주 스타인 (유니콘 Ver.)",
-            "en": "ＨＧ 1 / 144 Sinanju スタイン (UnicornＶｅｒ．)"
-          },
-          "release_date": "2020-01",
-          "price_jpy": 2860,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000141492/"
           ]
         }
       ],
