@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T08:37:35.040Z",
-  "updated_at": "2026-12-14",
+  "generated_at": "2026-12-15T14:42:49.522Z",
+  "updated_at": "2026-12-15",
   "catalog": {
     "byFranchise": {
       "armored_core": 64,
-      "beyblade": 159,
+      "beyblade": 162,
       "effects": 51,
       "fate": 2739,
-      "gundam": 5737,
-      "lego": 28891,
+      "gundam": 5740,
+      "lego": 28906,
       "madoka": 256,
       "nintendo": 511,
-      "pokemon": 4011
+      "pokemon": 4018
     },
     "bySeries": {
       "beyblade_bx": 68,
-      "beyblade_limited": 47,
+      "beyblade_limited": 50,
       "beyblade_ux": 22,
       "beyblade_cx": 22
     }
@@ -29,7 +29,7 @@
         {
           "source_id": "bandai_spirits_products_jp",
           "label": "BANDAI SPIRITS Gunpla",
-          "catalog_count": 3467
+          "catalog_count": 3468
         },
         {
           "source_id": "tamashii_web_jp",
@@ -44,17 +44,17 @@
         {
           "source_id": "takara_tomy_beyblade_x_jp",
           "label": "Takara Tomy BEYBLADE X",
-          "catalog_count": 159
+          "catalog_count": 162
         },
         {
           "source_id": "rebrickable_lego",
           "label": "Rebrickable LEGO catalog",
-          "catalog_count": 28891
+          "catalog_count": 28906
         },
         {
           "source_id": "bandai_spirits_pokepla_jp",
           "label": "BANDAI SPIRITS Pokepla",
-          "catalog_count": 98
+          "catalog_count": 99
         },
         {
           "source_id": "pokemon_center_jp",
@@ -114,17 +114,17 @@
         {
           "source_id": "pokemon_store_kr",
           "label": "Pokemon Store Korea",
-          "catalog_count": 2431
+          "catalog_count": 2437
         },
         {
           "source_id": "bnkrmall_kr",
           "label": "BANDAI NAMCO Korea Mall (Pokemon)",
-          "catalog_count": 203
+          "catalog_count": 202
         },
         {
           "source_id": "academy_kr",
           "label": "Academy Science (Pokemon)",
-          "catalog_count": 393
+          "catalog_count": 392
         },
         {
           "source_id": "nintendo_store_kr",
@@ -260,7 +260,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://p-bandai.jp/hobby/a0001/list-da20-n3/",
-      "duration_ms": 844,
+      "duration_ms": 563,
       "item_count": 40,
       "direct_status": "ok",
       "access_method": "direct",
@@ -272,16 +272,16 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
-      "duration_ms": 1348,
-      "item_count": 159,
-      "catalog_count": 159,
+      "duration_ms": 1255,
+      "item_count": 162,
+      "catalog_count": 162,
       "buckets": {
         "bx": 60,
-        "limited": 55,
+        "limited": 58,
         "ux": 22,
         "cx": 22
       },
-      "message": "Official lineup parsed 159 BBX products; catalog currently has 159"
+      "message": "Official lineup parsed 162 BBX products; catalog currently has 162"
     },
     {
       "source_id": "kotobukiya_armored_core_jp",
@@ -289,7 +289,7 @@
       "status": "warning",
       "http_status": 202,
       "final_url": "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90",
-      "duration_ms": 100,
+      "duration_ms": 95,
       "item_count": 0,
       "catalog_count": 42,
       "access_method": "kotobukiya_official_shop_jp",
@@ -301,7 +301,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://bandai-hobby.net/site/gunpla.html",
-      "duration_ms": 511,
+      "duration_ms": 465,
       "message": "reachable"
     },
     {
@@ -310,7 +310,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.bandai.co.jp/candy/gundam/",
-      "duration_ms": 1548,
+      "duration_ms": 1349,
       "message": "reachable"
     },
     {
@@ -319,7 +319,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://gashapon.jp/products/result.php?free=%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0",
-      "duration_ms": 1440,
+      "duration_ms": 2242,
       "message": "reachable"
     },
     {
@@ -328,7 +328,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://tamashiiweb.com/item_character/gundam_series/",
-      "duration_ms": 1582,
+      "duration_ms": 1461,
       "message": "reachable"
     },
     {
@@ -337,7 +337,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2",
-      "duration_ms": 704,
+      "duration_ms": 954,
       "message": "reachable"
     },
     {
@@ -346,7 +346,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.pokemoncenter-online.com/plush-toys/",
-      "duration_ms": 784,
+      "duration_ms": 952,
       "message": "reachable"
     },
     {
@@ -355,7 +355,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/",
-      "duration_ms": 1367,
+      "duration_ms": 1395,
       "message": "reachable"
     },
     {
@@ -364,7 +364,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://1kuji.com/products/search?index_master_search=47",
-      "duration_ms": 1218,
+      "duration_ms": 1126,
       "message": "reachable"
     },
     {
@@ -373,7 +373,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://bsp-prize.jp/title/IP00002054/",
-      "duration_ms": 1761,
+      "duration_ms": 1474,
       "message": "reachable"
     }
   ]

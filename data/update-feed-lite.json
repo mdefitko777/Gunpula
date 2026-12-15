@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
-  "generated_at": "2026-12-14T08:37:58.650Z",
+  "updated_at": "2026-12-15",
+  "generated_at": "2026-12-15T14:43:17.235Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,2584 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-14T08:37:35.040Z",
+    "generated_at": "2026-12-15T14:42:49.522Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-15",
+      "generated_at": "2026-12-15T14:43:17.235Z",
+      "total_before": 42419,
+      "total_after": 42447,
+      "added_count": 27,
+      "changed_count": 28895,
+      "removed_count": 1,
+      "watched_count": 28,
+      "merged_count": 0,
+      "backfilled_count": 2,
+      "renamed_count": 0,
+      "premium_bandai_count": 2,
+      "bbx_count": 4,
+      "franchise_counts": {
+        "beyblade": 4,
+        "gundam": 5,
+        "lego": 28904,
+        "pokemon": 9
+      },
+      "reason_counts": {
+        "new": 27,
+        "name": 2,
+        "source": 8,
+        "image": 28890,
+        "removed": 1
+      },
+      "interest_tags": [
+        "beyblade",
+        "bbx",
+        "bbx_bx",
+        "bbx_limited",
+        "beyblade_limited",
+        "00",
+        "bbx_ux",
+        "gundam",
+        "seed",
+        "lego",
+        "pokemon",
+        "premium_bandai"
+      ],
+      "watch_tags": [
+        "seed",
+        "00"
+      ],
+      "added": [
+        {
+          "kit_id": "gundam-merch-4582770156539000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "GUNDAM_MERCH",
+          "subline": "Gundam Gashapon Merchandise",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
+            "zh": "【万代南梦宫游乐场限定】机动战士高达 MSMECHANICAL BUST 强袭自由高达 SPECIAL",
+            "ko": "【バンダイナムコアミューズメント한정】기동전사 건담 MSメカニカルバスト 스트라이크 프리덤건담 SPECIAL",
+            "en": "[バンダイナムコアミューズメントLimited]Mobile Suit Gundam MSメカニカルバスト Strike Freedom Gundam SPECIAL"
+          },
+          "release_date": "2027-01",
+          "price_jpy": 500,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_gashapon_products_jp"
+          ],
+          "source_urls": [
+            "https://gashapon.jp/products/detail.php?jan_code=4582770156539000",
+            "https://gashapon.jp/products/result.php?free=%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-bx00-4d7d1ca1",
+          "change_type": "added",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Booster",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "BX-00 【アプリ・イベント限定】 サイクロプスアイ7-55FB メタルコート:グリーン",
+            "zh": "BX-00 【App/活动限定】 サイクロプスアイ7-55FB 金属镀层:绿色",
+            "ko": "BX-00 【アプリ・イベント한정】 サイクロプスアイ7-55FB メタルコート:グリーン",
+            "en": "BX-00 [アプリ イベントLimited] サイクロプスアイ7-55FB メタルコート:グリーン"
+          },
+          "release_date": "2026-12-23",
+          "price_jpy": 1800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_bx",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-bx00-96a777b8",
+          "change_type": "added",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Tool",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "BX-00 【アプリ・イベント限定】 ストリングランチャー ホワイト×ゴールド",
+            "zh": "BX-00 【App/活动限定】 拉线发射器 白色×金色",
+            "ko": "BX-00 【アプリ・イベント한정】 ストリングランチャー ホワイト×ゴールド",
+            "en": "BX-00 [アプリ イベントLimited] ストリングランチャー ホワイト×ゴールド"
+          },
+          "release_date": "2026-12-23",
+          "price_jpy": 1200,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_bx",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-ux00-md",
+          "change_type": "added",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Booster",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "UX-00 【アプリ・イベント限定】 メテオドラグーン3-70J メタルコート:オレンジ",
+            "zh": "UX-00 【App/活动限定】 陨星龙骑士3-70J 金属镀层:橙色",
+            "ko": "UX-00 【アプリ・イベント한정】 メテオドラグーン3-70J メタルコート:オレンジ",
+            "en": "UX-00 [アプリ イベントLimited] メテオドラグーン3-70J メタルコート:オレンジ"
+          },
+          "release_date": "2026-12-23",
+          "price_jpy": 1800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_ux",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-md.html",
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4580886845286000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
+            "zh": "HG 1 / 144 村雨改(初期生产型)",
+            "ko": "HG 1/144 무라사메 改(初期生産型)",
+            "en": "HG 1 / 144 ムラサメ改(初期生産型)"
+          },
+          "release_date": "2026-12-19",
+          "price_jpy": 2970,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "gundam-merch-4582770129472000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "GUNDAM_MERCH",
+          "subline": "Gundam 00 Gashapon Merchandise",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "GUNDAM × hololive production カプセルラバーマスコット2",
+            "zh": "GUNDAM × hololive production 扭蛋橡胶挂件2",
+            "ko": "건담 × hololive production カプセルラバーマスコット2",
+            "en": "GUNDAM × hololive production カプセルラバーマスコット2"
+          },
+          "release_date": "2026-12",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_gashapon_products_jp"
+          ],
+          "source_urls": [
+            "https://gashapon.jp/products/detail.php?jan_code=4582770129472000",
+            "https://gashapon.jp/products/result.php?free=%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000"
+          ]
+        },
+        {
+          "kit_id": "lego-pick-a-brick-2027",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Database Sets",
+          "series_key": "lego_other",
+          "series_labels": {
+            "zh": "其他",
+            "en": "Other",
+            "ja": "Other",
+            "ko": "기타"
+          },
+          "names": {
+            "ja": "2027 Pick-a-Brick and Bricks & Pieces Parts",
+            "zh": "2027 Pick-a-Brick and Bricks & Pieces Parts",
+            "ko": "2027 Pick-a-Brick and Bricks & Pieces Parts",
+            "en": "2027 Pick-a-Brick and Bricks & Pieces Parts"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/Pick-a-Brick-2027/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-3",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Champion Knight",
+            "zh": "Champion Knight",
+            "ko": "Champion Knight",
+            "en": "Champion Knight"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-3/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-5",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Cyber Samurai",
+            "zh": "Cyber Samurai",
+            "ko": "Cyber Samurai",
+            "en": "Cyber Samurai"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-5/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-11",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Dog Agility Trainer",
+            "zh": "Dog Agility Trainer",
+            "ko": "Dog Agility Trainer",
+            "en": "Dog Agility Trainer"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-11/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-2",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Florist",
+            "zh": "Florist",
+            "ko": "Florist",
+            "en": "Florist"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-2/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-12",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Gameshow Host",
+            "zh": "Gameshow Host",
+            "ko": "Gameshow Host",
+            "en": "Gameshow Host"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-12/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-8",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Gondola Fan",
+            "zh": "Gondola Fan",
+            "ko": "Gondola Fan",
+            "en": "Gondola Fan"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-8/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-7",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Kaiju Crab Monster",
+            "zh": "Kaiju Crab Monster",
+            "ko": "Kaiju Crab Monster",
+            "en": "Kaiju Crab Monster"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-7/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-6",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Neo Drifter",
+            "zh": "Neo Drifter",
+            "ko": "Neo Drifter",
+            "en": "Neo Drifter"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-6/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-13",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Series 30 - Complete - All Sets",
+            "zh": "Series 30 - Complete - All Sets",
+            "ko": "Series 30 - Complete - All Sets",
+            "en": "Series 30 - Complete - All Sets"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-13/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-4",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Spa Customer",
+            "zh": "Spa Customer",
+            "ko": "Spa Customer",
+            "en": "Spa Customer"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-4/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Spring Elf",
+            "zh": "Spring Elf",
+            "ko": "Spring Elf",
+            "en": "Spring Elf"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-10",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Teddy Bear Fan",
+            "zh": "Teddy Bear Fan",
+            "ko": "Teddy Bear Fan",
+            "en": "Teddy Bear Fan"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-10/"
+          ]
+        },
+        {
+          "kit_id": "lego-71054-9",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Treehouse Defender",
+            "zh": "Treehouse Defender",
+            "ko": "Treehouse Defender",
+            "en": "Treehouse Defender"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-9/"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "lego-71883-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Bounty",
+            "zh": "Destiny's Bounty",
+            "ko": "Destiny's Bounty",
+            "en": "Destiny's Bounty"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71883-1/"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-4580886844623000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
+            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
+            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
+          },
+          "release_date": "2026-12-12",
+          "price_jpy": 8250,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000261880/"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-bx00-sl",
+          "change_type": "changed",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Tool",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "BX-00 【B4ストア限定】 ストリングランチャー B4ストア限定カラーVer.",
+            "zh": "BX-00 【B4商店限定】拉线发射器 B4商店限定配色Ver.",
+            "ko": "BX-00 【B4 스토어 한정】 스트링 런처 B4 스토어 한정 컬러 Ver.",
+            "en": "BX-00 [B4ストアLimited] ストリングランチャー B4ストアLimitedカラーVer."
+          },
+          "release_date": "2026-03-28",
+          "price_jpy": 1100,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_bx",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-sl.html",
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "lego-42229-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Fast and Furious Mitsubishi Eclipse Car",
+            "zh": "Fast and Furious Mitsubishi Eclipse Car",
+            "ko": "Fast and Furious Mitsubishi Eclipse Car",
+            "en": "Fast and Furious Mitsubishi Eclipse Car"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42229-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011029-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Ninjago: Destiny's Bounty Adventures",
+            "zh": "Ninjago: Destiny's Bounty Adventures",
+            "ko": "Ninjago: Destiny's Bounty Adventures",
+            "en": "Ninjago: Destiny's Bounty Adventures"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011029-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-9780241786161-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Story Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian",
+            "zh": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian",
+            "ko": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian",
+            "en": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9780241786161-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5008691-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Bags, Totes, & Luggage",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Space Backpack – Stargazer",
+            "zh": "Space Backpack – Stargazer",
+            "ko": "Space Backpack – Stargazer",
+            "en": "Space Backpack – Stargazer"
+          },
+          "release_date": "2024",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5008691-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5008690-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Space Lunch Bag – Stargazer",
+            "zh": "Space Lunch Bag – Stargazer",
+            "ko": "Space Lunch Bag – Stargazer",
+            "en": "Space Lunch Bag – Stargazer"
+          },
+          "release_date": "2024",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5008690-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71797-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny’s Bounty - Race Against Time",
+            "zh": "Destiny’s Bounty - Race Against Time",
+            "ko": "Destiny’s Bounty - Race Against Time",
+            "en": "Destiny’s Bounty - Race Against Time"
+          },
+          "release_date": "2023",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71797-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71749-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Final Flight of Destiny's Bounty",
+            "zh": "Final Flight of Destiny's Bounty",
+            "ko": "Final Flight of Destiny's Bounty",
+            "en": "Final Flight of Destiny's Bounty"
+          },
+          "release_date": "2021",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71749-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-wlb6701-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Activity Books with LEGO Parts",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Ninjago: Destiny's Bounty Adventure Box",
+            "zh": "Ninjago: Destiny's Bounty Adventure Box",
+            "ko": "Ninjago: Destiny's Bounty Adventure Box",
+            "en": "Ninjago: Destiny's Bounty Adventure Box"
+          },
+          "release_date": "2021",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/WLB6701-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71705-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Bounty",
+            "zh": "Destiny's Bounty",
+            "ko": "Destiny's Bounty",
+            "en": "Destiny's Bounty"
+          },
+          "release_date": "2020",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71705-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-854033-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Role Play Toys and Costumes",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Ninjago Sword of Destiny",
+            "zh": "Ninjago Sword of Destiny",
+            "ko": "Ninjago Sword of Destiny",
+            "en": "Ninjago Sword of Destiny"
+          },
+          "release_date": "2020",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/854033-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-70650-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Wing",
+            "zh": "Destiny's Wing",
+            "ko": "Destiny's Wing",
+            "en": "Destiny's Wing"
+          },
+          "release_date": "2018",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/70650-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-70618-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "The LEGO Ninjago Movie",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Bounty",
+            "zh": "Destiny's Bounty",
+            "ko": "Destiny's Bounty",
+            "en": "Destiny's Bounty"
+          },
+          "release_date": "2017",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/70618-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-70623-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Shadow",
+            "zh": "Destiny's Shadow",
+            "ko": "Destiny's Shadow",
+            "en": "Destiny's Shadow"
+          },
+          "release_date": "2017",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/70623-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-9781405286190-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Activity Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Star Wars: Galactic Freedom Fighters",
+            "zh": "Star Wars: Galactic Freedom Fighters",
+            "ko": "Star Wars: Galactic Freedom Fighters",
+            "en": "Star Wars: Galactic Freedom Fighters"
+          },
+          "release_date": "2017",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9781405286190-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-75145-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Star Wars",
+          "series_key": "lego_star_wars",
+          "series_labels": {
+            "zh": "星球大战",
+            "en": "Star Wars",
+            "ja": "Star Wars",
+            "ko": "스타워즈"
+          },
+          "names": {
+            "ja": "Eclipse Fighter",
+            "zh": "Eclipse Fighter",
+            "ko": "Eclipse Fighter",
+            "en": "Eclipse Fighter"
+          },
+          "release_date": "2016",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/75145-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-70738-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Final Flight of Destiny's Bounty",
+            "zh": "Final Flight of Destiny's Bounty",
+            "ko": "Final Flight of Destiny's Bounty",
+            "en": "Final Flight of Destiny's Bounty"
+          },
+          "release_date": "2015",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/70738-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-9781782761990-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Story Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Ninjago: Volume 8: Destiny of Doom",
+            "zh": "Ninjago: Volume 8: Destiny of Doom",
+            "ko": "Ninjago: Volume 8: Destiny of Doom",
+            "en": "Ninjago: Volume 8: Destiny of Doom"
+          },
+          "release_date": "2015",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9781782761990-1/"
+          ]
+        }
+      ],
+      "removed": [
+        {
+          "kit_id": "lego-lglke135h-1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Key Chain",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Zombie Key Light",
+            "zh": "Zombie Key Light",
+            "ko": "Zombie Key Light",
+            "en": "Zombie Key Light"
+          },
+          "release_date": "2018",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/LGLKE135H-1/"
+          ]
+        }
+      ],
+      "watched": [
+        {
+          "kit_id": "gundam-merch-4582770156539000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "GUNDAM_MERCH",
+          "subline": "Gundam Gashapon Merchandise",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
+            "zh": "【万代南梦宫游乐场限定】机动战士高达 MSMECHANICAL BUST 强袭自由高达 SPECIAL",
+            "ko": "【バンダイナムコアミューズメント한정】기동전사 건담 MSメカニカルバスト 스트라이크 프리덤건담 SPECIAL",
+            "en": "[バンダイナムコアミューズメントLimited]Mobile Suit Gundam MSメカニカルバスト Strike Freedom Gundam SPECIAL"
+          },
+          "release_date": "2027-01",
+          "price_jpy": 500,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_gashapon_products_jp"
+          ],
+          "source_urls": [
+            "https://gashapon.jp/products/detail.php?jan_code=4582770156539000",
+            "https://gashapon.jp/products/result.php?free=%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0"
+          ]
+        },
+        {
+          "kit_id": "lego-71883-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Bounty",
+            "zh": "Destiny's Bounty",
+            "ko": "Destiny's Bounty",
+            "en": "Destiny's Bounty"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71883-1/"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-bx00-4d7d1ca1",
+          "change_type": "added",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Booster",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "BX-00 【アプリ・イベント限定】 サイクロプスアイ7-55FB メタルコート:グリーン",
+            "zh": "BX-00 【App/活动限定】 サイクロプスアイ7-55FB 金属镀层:绿色",
+            "ko": "BX-00 【アプリ・イベント한정】 サイクロプスアイ7-55FB メタルコート:グリーン",
+            "en": "BX-00 [アプリ イベントLimited] サイクロプスアイ7-55FB メタルコート:グリーン"
+          },
+          "release_date": "2026-12-23",
+          "price_jpy": 1800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_bx",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-bx00-96a777b8",
+          "change_type": "added",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Tool",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "BX-00 【アプリ・イベント限定】 ストリングランチャー ホワイト×ゴールド",
+            "zh": "BX-00 【App/活动限定】 拉线发射器 白色×金色",
+            "ko": "BX-00 【アプリ・イベント한정】 ストリングランチャー ホワイト×ゴールド",
+            "en": "BX-00 [アプリ イベントLimited] ストリングランチャー ホワイト×ゴールド"
+          },
+          "release_date": "2026-12-23",
+          "price_jpy": 1200,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_bx",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-ux00-md",
+          "change_type": "added",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Booster",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "UX-00 【アプリ・イベント限定】 メテオドラグーン3-70J メタルコート:オレンジ",
+            "zh": "UX-00 【App/活动限定】 陨星龙骑士3-70J 金属镀层:橙色",
+            "ko": "UX-00 【アプリ・イベント한정】 メテオドラグーン3-70J メタルコート:オレンジ",
+            "en": "UX-00 [アプリ イベントLimited] メテオドラグーン3-70J メタルコート:オレンジ"
+          },
+          "release_date": "2026-12-23",
+          "price_jpy": 1800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_ux",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-md.html",
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4580886845286000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
+            "zh": "HG 1 / 144 村雨改(初期生产型)",
+            "ko": "HG 1/144 무라사메 改(初期生産型)",
+            "en": "HG 1 / 144 ムラサメ改(初期生産型)"
+          },
+          "release_date": "2026-12-19",
+          "price_jpy": 2970,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "seed"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-4580886844623000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
+            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
+            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
+          },
+          "release_date": "2026-12-12",
+          "price_jpy": 8250,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000261880/"
+          ]
+        },
+        {
+          "kit_id": "gundam-merch-4582770129472000",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "GUNDAM_MERCH",
+          "subline": "Gundam 00 Gashapon Merchandise",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "GUNDAM × hololive production カプセルラバーマスコット2",
+            "zh": "GUNDAM × hololive production 扭蛋橡胶挂件2",
+            "ko": "건담 × hololive production カプセルラバーマスコット2",
+            "en": "GUNDAM × hololive production カプセルラバーマスコット2"
+          },
+          "release_date": "2026-12",
+          "price_jpy": 500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "bandai_gashapon_products_jp"
+          ],
+          "source_urls": [
+            "https://gashapon.jp/products/detail.php?jan_code=4582770129472000",
+            "https://gashapon.jp/products/result.php?free=%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A000"
+          ]
+        },
+        {
+          "kit_id": "beyblade-x-bx00-sl",
+          "change_type": "changed",
+          "franchise": "beyblade",
+          "grade_code": "BEYBLADE_X",
+          "subline": "BEYBLADE X Tool",
+          "series_key": "beyblade_limited",
+          "series_labels": {
+            "zh": "限定",
+            "en": "Limited",
+            "ja": "限定",
+            "ko": "한정"
+          },
+          "names": {
+            "ja": "BX-00 【B4ストア限定】 ストリングランチャー B4ストア限定カラーVer.",
+            "zh": "BX-00 【B4商店限定】拉线发射器 B4商店限定配色Ver.",
+            "ko": "BX-00 【B4 스토어 한정】 스트링 런처 B4 스토어 한정 컬러 Ver.",
+            "en": "BX-00 [B4ストアLimited] ストリングランチャー B4ストアLimitedカラーVer."
+          },
+          "release_date": "2026-03-28",
+          "price_jpy": 1100,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "beyblade",
+            "bbx",
+            "bbx_bx",
+            "bbx_limited",
+            "beyblade_limited",
+            "00"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "takara_tomy_beyblade_x_jp"
+          ],
+          "source_urls": [
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-sl.html",
+            "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/"
+          ]
+        },
+        {
+          "kit_id": "lego-42229-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Fast and Furious Mitsubishi Eclipse Car",
+            "zh": "Fast and Furious Mitsubishi Eclipse Car",
+            "ko": "Fast and Furious Mitsubishi Eclipse Car",
+            "en": "Fast and Furious Mitsubishi Eclipse Car"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42229-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011029-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Ninjago: Destiny's Bounty Adventures",
+            "zh": "Ninjago: Destiny's Bounty Adventures",
+            "ko": "Ninjago: Destiny's Bounty Adventures",
+            "en": "Ninjago: Destiny's Bounty Adventures"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011029-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-9780241786161-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Story Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian",
+            "zh": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian",
+            "ko": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian",
+            "en": "Ninjago: Quill of Destiny: Attack of the Scroll Guardian"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9780241786161-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5008691-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Bags, Totes, & Luggage",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Space Backpack – Stargazer",
+            "zh": "Space Backpack – Stargazer",
+            "ko": "Space Backpack – Stargazer",
+            "en": "Space Backpack – Stargazer"
+          },
+          "release_date": "2024",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5008691-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5008690-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Houseware",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Space Lunch Bag – Stargazer",
+            "zh": "Space Lunch Bag – Stargazer",
+            "ko": "Space Lunch Bag – Stargazer",
+            "en": "Space Lunch Bag – Stargazer"
+          },
+          "release_date": "2024",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5008690-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71797-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny’s Bounty - Race Against Time",
+            "zh": "Destiny’s Bounty - Race Against Time",
+            "ko": "Destiny’s Bounty - Race Against Time",
+            "en": "Destiny’s Bounty - Race Against Time"
+          },
+          "release_date": "2023",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71797-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71749-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Final Flight of Destiny's Bounty",
+            "zh": "Final Flight of Destiny's Bounty",
+            "ko": "Final Flight of Destiny's Bounty",
+            "en": "Final Flight of Destiny's Bounty"
+          },
+          "release_date": "2021",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71749-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-wlb6701-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Activity Books with LEGO Parts",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Ninjago: Destiny's Bounty Adventure Box",
+            "zh": "Ninjago: Destiny's Bounty Adventure Box",
+            "ko": "Ninjago: Destiny's Bounty Adventure Box",
+            "en": "Ninjago: Destiny's Bounty Adventure Box"
+          },
+          "release_date": "2021",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/WLB6701-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-71705-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Bounty",
+            "zh": "Destiny's Bounty",
+            "ko": "Destiny's Bounty",
+            "en": "Destiny's Bounty"
+          },
+          "release_date": "2020",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71705-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-854033-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Role Play Toys and Costumes",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Ninjago Sword of Destiny",
+            "zh": "Ninjago Sword of Destiny",
+            "ko": "Ninjago Sword of Destiny",
+            "en": "Ninjago Sword of Destiny"
+          },
+          "release_date": "2020",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/854033-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-70650-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Ninjago",
+          "series_key": "lego_ninjago",
+          "series_labels": {
+            "zh": "幻影忍者",
+            "en": "Ninjago",
+            "ja": "Ninjago",
+            "ko": "닌자고"
+          },
+          "names": {
+            "ja": "Destiny's Wing",
+            "zh": "Destiny's Wing",
+            "ko": "Destiny's Wing",
+            "en": "Destiny's Wing"
+          },
+          "release_date": "2018",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "lego",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/70650-1/"
+          ]
+        }
+      ],
+      "merged": [],
+      "backfilled": [
+        {
+          "kit_id": "lego-5006071-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Key Chain",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Zombie Key Light",
+            "zh": "Zombie Key Light",
+            "ko": "Zombie Key Light",
+            "en": "Zombie Key Light"
+          },
+          "release_date": "2018",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5006071-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-4294196-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Photo Frame Fire Fighter",
+            "zh": "Photo Frame Fire Fighter",
+            "ko": "Photo Frame Fire Fighter",
+            "en": "Photo Frame Fire Fighter"
+          },
+          "release_date": "2006",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/4294196-1/"
+          ]
+        }
+      ],
+      "renamed": []
+    },
     {
       "date": "2026-12-14",
       "generated_at": "2026-12-14T08:37:58.650Z",
@@ -6115,10 +8688,10 @@
             "ko": "테크닉"
           },
           "names": {
-            "ja": "Mighty Machines Series 1 - Sealed Box",
-            "zh": "Mighty Machines Series 1 - Sealed Box",
-            "ko": "Mighty Machines Series 1 - Sealed Box",
-            "en": "Mighty Machines Series 1 - Sealed Box"
+            "ja": "Mighty Machines Series 2 - Sealed Box",
+            "zh": "Mighty Machines Series 2 - Sealed Box",
+            "ko": "Mighty Machines Series 2 - Sealed Box",
+            "en": "Mighty Machines Series 2 - Sealed Box"
           },
           "release_date": "2027",
           "price_jpy": null,
@@ -30534,2442 +33107,6 @@
       ],
       "merged": [],
       "backfilled": [],
-      "renamed": []
-    },
-    {
-      "date": "2026-11-14",
-      "generated_at": "2026-11-14T23:12:23.760Z",
-      "total_before": 39432,
-      "total_after": 41564,
-      "added_count": 187,
-      "changed_count": 1149,
-      "removed_count": 0,
-      "watched_count": 2,
-      "merged_count": 2,
-      "backfilled_count": 1161,
-      "renamed_count": 0,
-      "premium_bandai_count": 1,
-      "bbx_count": 0,
-      "franchise_counts": {
-        "lego": 13,
-        "pokemon": 235,
-        "gundam": 3
-      },
-      "reason_counts": {
-        "new": 120,
-        "source": 24,
-        "image": 98,
-        "product_line": 4,
-        "release": 24,
-        "name": 11
-      },
-      "interest_tags": [
-        "lego",
-        "pokemon",
-        "gundam",
-        "00",
-        "premium_bandai"
-      ],
-      "watch_tags": [
-        "00"
-      ],
-      "added": [
-        {
-          "kit_id": "lego-75467-1",
-          "change_type": "added",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Star Wars",
-          "series_key": "lego_star_wars",
-          "series_labels": {
-            "zh": "星球大战",
-            "en": "Star Wars",
-            "ja": "Star Wars",
-            "ko": "스타워즈"
-          },
-          "names": {
-            "ja": "A New Hope Movie Poster",
-            "zh": "A New Hope Movie Poster",
-            "ko": "A New Hope Movie Poster",
-            "en": "A New Hope Movie Poster"
-          },
-          "release_date": "2027",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/75467-1/"
-          ]
-        },
-        {
-          "kit_id": "lego-75466-1",
-          "change_type": "added",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Star Wars",
-          "series_key": "lego_star_wars",
-          "series_labels": {
-            "zh": "星球大战",
-            "en": "Star Wars",
-            "ja": "Star Wars",
-            "ko": "스타워즈"
-          },
-          "names": {
-            "ja": "Darth Vader 2 in 1 Wall Art",
-            "zh": "Darth Vader 2 in 1 Wall Art",
-            "ko": "Darth Vader 2 in 1 Wall Art",
-            "en": "Darth Vader 2 in 1 Wall Art"
-          },
-          "release_date": "2027",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/75466-1/"
-          ]
-        },
-        {
-          "kit_id": "lego-75480-1",
-          "change_type": "added",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Star Wars",
-          "series_key": "lego_star_wars",
-          "series_labels": {
-            "zh": "星球大战",
-            "en": "Star Wars",
-            "ja": "Star Wars",
-            "ko": "스타워즈"
-          },
-          "names": {
-            "ja": "Duel on Bespin",
-            "zh": "Duel on Bespin",
-            "ko": "Duel on Bespin",
-            "en": "Duel on Bespin"
-          },
-          "release_date": "2027",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/75480-1/"
-          ]
-        },
-        {
-          "kit_id": "lego-75470-1",
-          "change_type": "added",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Star Wars",
-          "series_key": "lego_star_wars",
-          "series_labels": {
-            "zh": "星球大战",
-            "en": "Star Wars",
-            "ja": "Star Wars",
-            "ko": "스타워즈"
-          },
-          "names": {
-            "ja": "Mustafar Duel",
-            "zh": "Mustafar Duel",
-            "ko": "Mustafar Duel",
-            "en": "Mustafar Duel"
-          },
-          "release_date": "2027",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/75470-1/"
-          ]
-        },
-        {
-          "kit_id": "lego-75478-1",
-          "change_type": "added",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Star Wars",
-          "series_key": "lego_star_wars",
-          "series_labels": {
-            "zh": "星球大战",
-            "en": "Star Wars",
-            "ja": "Star Wars",
-            "ko": "스타워즈"
-          },
-          "names": {
-            "ja": "Rebel Y-Wing Starfighter",
-            "zh": "Rebel Y-Wing Starfighter",
-            "ko": "Rebel Y-Wing Starfighter",
-            "en": "Rebel Y-Wing Starfighter"
-          },
-          "release_date": "2027",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/75478-1/"
-          ]
-        },
-        {
-          "kit_id": "lego-75495-1",
-          "change_type": "added",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Star Wars",
-          "series_key": "lego_star_wars",
-          "series_labels": {
-            "zh": "星球大战",
-            "en": "Star Wars",
-            "ja": "Star Wars",
-            "ko": "스타워즈"
-          },
-          "names": {
-            "ja": "Stormtrooper (Concept Art) Helmet",
-            "zh": "Stormtrooper (Concept Art) Helmet",
-            "ko": "Stormtrooper (Concept Art) Helmet",
-            "en": "Stormtrooper (Concept Art) Helmet"
-          },
-          "release_date": "2027",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/75495-1/"
-          ]
-        },
-        {
-          "kit_id": "lego-75482-1",
-          "change_type": "added",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Star Wars",
-          "series_key": "lego_star_wars",
-          "series_labels": {
-            "zh": "星球大战",
-            "en": "Star Wars",
-            "ja": "Star Wars",
-            "ko": "스타워즈"
-          },
-          "names": {
-            "ja": "Up-Scaled Luke Skywalker Minifigure",
-            "zh": "Up-Scaled Luke Skywalker Minifigure",
-            "ko": "Up-Scaled Luke Skywalker Minifigure",
-            "en": "Up-Scaled Luke Skywalker Minifigure"
-          },
-          "release_date": "2027",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/75482-1/"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137676452",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 A4 클리어파일 2장 세트 ポケモン Pokopia",
-            "zh": "宝可梦中心 A4 文件夹 2张套装 宝可梦 Pokopia",
-            "ko": "포켓몬센터 A4 클리어파일 2장 세트 포켓몬 Pokopia",
-            "en": "포켓몬센터 A4 클리어파일 2장 세트 Pokémon Pokopia"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137676452"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137676445",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 B6 노트 ポケモン Pokopia",
-            "zh": "宝可梦中心 B6 笔记本 宝可梦 Pokopia",
-            "ko": "포켓몬센터 B6 노트 포켓몬 Pokopia",
-            "en": "포켓몬센터 B6 노트 Pokémon Pokopia"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137676445"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137676446",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "포켓몬 스토어",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 LED 라이트 ポケモン Pokopia 피카츄(창백한 색)",
-            "zh": "宝可梦中心 LED 灯 宝可梦 Pokopia 皮卡丘(苍白色)",
-            "ko": "포켓몬센터 LED 라이트 포켓몬 Pokopia 피카츄(창백한 색)",
-            "en": "포켓몬센터 LED 라이트 Pokémon Pokopia 피카츄(창백한 색)"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137676446"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504078",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! A4 클리어파일",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! A4 文件夹",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! A4 클리어파일",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! A4 클리어파일"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504078"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504085",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 디저트 피규어 키링 마휘핑",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 甜点手办钥匙圈 霜奶仙",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 디저트 피규어 키링 마휘핑",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 디저트 피규어 키링 마휘핑"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504085"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504083",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 디저트 피규어 키링 알로라 라이츄",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 甜点手办钥匙圈 阿罗拉 雷丘",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 디저트 피규어 키링 알로라 라이츄",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 디저트 피규어 키링 알로라 라이츄"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504083"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504084",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 디저트 피규어 키링 조로아",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 甜点手办钥匙圈 索罗亚",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 디저트 피규어 키링 조로아",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 디저트 피규어 키링 조로아"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504084"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504098",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "리빙",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 리버시블 블랭킷",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 双面毯子",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 리버시블 블랭킷",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 리버시블 블랭킷"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504098"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137603336",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "리빙",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 머그컵&플레이트 세트",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 马克杯&盘子套装",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 머그컵&플레이트 세트",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 머그컵&플레이트 세트"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137603336"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504086",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 모양 메모",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 造型便签",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 모양 메모",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 모양 메모"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504086"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504081",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 아크릴 키링 컬렉션(랜덤 상품)",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 亚克力钥匙圈收藏(随机款)",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 아크릴 키링 컬렉션(랜덤 상품)",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 아크릴 키링 컬렉션(랜덤 상품)"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504081"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504082",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 조각 스티커",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 贴纸片",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 조각 스티커",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 조각 스티커"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504082"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504097",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 쫀득 팬케이크 느낌 파우치 알로라 라이츄",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 软糯松饼风收纳包 阿罗拉 雷丘",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 쫀득 팬케이크 느낌 파우치 알로라 라이츄",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 쫀득 팬케이크 느낌 파우치 알로라 라이츄"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504097"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "tamashii-16258",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ガンダムキュリオス",
-            "zh": "主天使高达",
-            "ko": "건담큐리오스",
-            "en": "Gundam Kyrios"
-          },
-          "release_date": "2027-06",
-          "price_jpy": 38500,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16258/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16259",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ガンダムデュナメス",
-            "zh": "力天使高达",
-            "ko": "건담듀나메스",
-            "en": "Gundam Dynames"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 33000,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16259/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137529060",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 밀로틱",
-            "zh": "宝可梦中心 闪闪亮亮☆ 闪粉 毛绒玩偶 美纳斯",
-            "ko": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 밀로틱",
-            "en": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 밀로틱"
-          },
-          "release_date": "2026-11-12",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137529060"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137529057",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 샤미드",
-            "zh": "宝可梦中心 闪闪亮亮☆ 闪粉 毛绒玩偶 水伊布",
-            "ko": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 샤미드",
-            "en": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 샤미드"
-          },
-          "release_date": "2026-11-12",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137529057"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137700113",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Garden Wedding 봉제인형 피카츄(수컷의 모습)",
-            "zh": "宝可梦中心 宝可梦 Garden Wedding 毛绒玩偶 皮卡丘(雄性的样子)",
-            "ko": "포켓몬센터 포켓몬 Garden Wedding 봉제인형 피카츄(수컷의 모습)",
-            "en": "포켓몬센터 Pokémon Garden Wedding 봉제인형 피카츄(수컷의 모습)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137700113"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137702286",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Garden Wedding 봉제인형 피카츄(암컷의 모습)",
-            "zh": "宝可梦中心 宝可梦 Garden Wedding 毛绒玩偶 皮卡丘(雌性的样子)",
-            "ko": "포켓몬센터 포켓몬 Garden Wedding 봉제인형 피카츄(암컷의 모습)",
-            "en": "포켓몬센터 Pokémon Garden Wedding 봉제인형 피카츄(암컷의 모습)"
-          },
-          "release_date": "2026-11-11",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137702286"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137593192",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 Sean Wotherspoon ✕ ポケモン Center 봉제인형 리자몽",
-            "zh": "宝可梦中心 Sean Wotherspoon ✕ 宝可梦中心 毛绒玩偶 喷火龙",
-            "ko": "포켓몬센터 Sean Wotherspoon ✕ 포켓몬 Center 봉제인형 리자몽",
-            "en": "포켓몬센터 Sean Wotherspoon ✕ Pokémon Center 봉제인형 리자몽"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137593192"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137592460",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 Sean Wotherspoon ✕ ポケモン Center 봉제인형 이상해씨",
-            "zh": "宝可梦中心 Sean Wotherspoon ✕ 宝可梦中心 毛绒玩偶 妙蛙种子",
-            "ko": "포켓몬센터 Sean Wotherspoon ✕ 포켓몬 Center 봉제인형 이상해씨",
-            "en": "포켓몬센터 Sean Wotherspoon ✕ Pokémon Center 봉제인형 이상해씨"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137592460"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137593509",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 Sean Wotherspoon ✕ ポケモン Center 봉제인형 피카츄",
-            "zh": "宝可梦中心 Sean Wotherspoon ✕ 宝可梦中心 毛绒玩偶 皮卡丘",
-            "ko": "포켓몬센터 Sean Wotherspoon ✕ 포켓몬 Center 봉제인형 피카츄",
-            "en": "포켓몬센터 Sean Wotherspoon ✕ Pokémon Center 봉제인형 피카츄"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137593509"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504096",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 마스코트 마휘핑",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 挂件 霜奶仙",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 마스코트 마휘핑",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 마스코트 마휘핑"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504096"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504094",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 마스코트 알로라 라이츄",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 挂件 阿罗拉 雷丘",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 마스코트 알로라 라이츄",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 마스코트 알로라 라이츄"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504094"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504095",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 마스코트 조로아",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 挂件 索罗亚",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 마스코트 조로아",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 마스코트 조로아"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504095"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504089",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 봉제인형 빠모",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 毛绒玩偶 布拨",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 봉제인형 빠모",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 봉제인형 빠모"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504089"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504088",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 봉제인형 조로아크",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 毛绒玩偶 索罗亚克",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 봉제인형 조로아크",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 봉제인형 조로아크"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504088"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504091",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 봉제인형 포트데스(위작폼)",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 毛绒玩偶 怖思壶(赝品形态)",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 봉제인형 포트데스(위작폼)",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 봉제인형 포트데스(위작폼)"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504091"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504090",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 봉제인형 피카츄",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 毛绒玩偶 皮卡丘",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 봉제인형 피카츄",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 봉제인형 피카츄"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504090"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137504093",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 ポケモン Magic Hour Illusion! 포즈 마스코트 크로뱃",
-            "zh": "宝可梦中心 宝可梦 Magic Hour Illusion! 姿势 挂件 叉字蝠",
-            "ko": "포켓몬센터 포켓몬 Magic Hour Illusion! 포즈 마스코트 크로뱃",
-            "en": "포켓몬센터 Pokémon Magic Hour Illusion! 포즈 마스코트 크로뱃"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137504093"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137529058",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 네오라이트",
-            "zh": "宝可梦中心 闪闪亮亮☆ 闪粉 毛绒玩偶 霓虹鱼",
-            "ko": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 네오라이트",
-            "en": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 네오라이트"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137529058"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137529053",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 코산호",
-            "zh": "宝可梦中心 闪闪亮亮☆ 闪粉 毛绒玩偶 太阳珊瑚",
-            "ko": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 코산호",
-            "en": "포켓몬센터 반짝반짝☆ 글리터 봉제인형 코산호"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137529053"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-137676460",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "봉제인형",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 봉제인형 ポケモン Pokopia 피카츄(창백한 색)",
-            "zh": "宝可梦中心 毛绒玩偶 宝可梦 Pokopia 皮卡丘(苍白色)",
-            "ko": "포켓몬센터 봉제인형 포켓몬 Pokopia 피카츄(창백한 색)",
-            "en": "포켓몬센터 봉제인형 Pokémon Pokopia 피카츄(창백한 색)"
-          },
-          "release_date": "2026-11-05",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=137676460"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [
-        {
-          "kit_id": "tamashii-16258",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ガンダムキュリオス",
-            "zh": "主天使高达",
-            "ko": "건담큐리오스",
-            "en": "Gundam Kyrios"
-          },
-          "release_date": "2027-06",
-          "price_jpy": 38500,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16258/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16259",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "METAL_BUILD",
-          "subline": "METAL BUILD",
-          "series_key": "double_o",
-          "series_labels": {
-            "zh": "00",
-            "en": "00",
-            "ja": "00",
-            "ko": "00"
-          },
-          "names": {
-            "ja": "ガンダムデュナメス",
-            "zh": "力天使高达",
-            "ko": "건담듀나메스",
-            "en": "Gundam Dynames"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 33000,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [
-            "00"
-          ],
-          "interest_tags": [
-            "gundam",
-            "00"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16259/",
-            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        }
-      ],
-      "merged": [
-        {
-          "kit_id": "academy-1469",
-          "change_type": "removed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_MONCOLLE",
-          "subline": "몬콜레",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "EMC 시리즈 메가한카리아스",
-            "zh": "EMC 시리즈 메가한카리아스",
-            "ko": "EMC 시리즈 메가한카리아스",
-            "en": "EMC 시리즈 메가한카리아스"
-          },
-          "release_date": "2022-09",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "removed"
-          ],
-          "source_ids": [
-            "academy_kr"
-          ],
-          "source_urls": [
-            "https://academy.co.kr/product/detail.html?product_no=1469"
-          ],
-          "merged_into": "pokemon-center-4904810911715"
-        },
-        {
-          "kit_id": "academy-977",
-          "change_type": "removed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_MONCOLLE",
-          "subline": "몬콜레",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "EMC시리즈 님피아",
-            "zh": "EMC시리즈 님피아",
-            "ko": "EMC시리즈 님피아",
-            "en": "EMC시리즈 님피아"
-          },
-          "release_date": null,
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "removed"
-          ],
-          "source_ids": [
-            "academy_kr"
-          ],
-          "source_urls": [
-            "https://academy.co.kr/product/detail.html?product_no=977"
-          ],
-          "merged_into": "pokemon-center-4904810951469"
-        }
-      ],
-      "backfilled": [
-        {
-          "kit_id": "pokemon-kr-131521673",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 A4 클리어파일 세트 POKEMON TRAINERS -STARDUST BESTIES-",
-            "zh": "宝可梦中心 A4 文件夹套装 宝可梦训练家系列 -STARDUST BESTIES-",
-            "ko": "포켓몬센터 A4 클리어파일 세트 POKEMON TRAINERS -STARDUST BESTIES-",
-            "en": "포켓몬센터 A4 클리어파일 세트 POKEMON TRAINERS -STARDUST BESTIES-"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521673"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131521675",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 긴팔 티셔츠 POKEMON TRAINERS -STARDUST BESTIES- Free",
-            "zh": "宝可梦中心 长袖T恤 宝可梦训练家系列 -STARDUST BESTIES- Free",
-            "ko": "포켓몬센터 긴팔 티셔츠 POKEMON TRAINERS -STARDUST BESTIES- Free",
-            "en": "포켓몬센터 긴팔 티셔츠 POKEMON TRAINERS -STARDUST BESTIES- Free"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521675"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131521679",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 러버 키링 컬렉션 POKEMON TRAINERS -STARDUST BESTIES-",
-            "zh": "宝可梦中心 橡胶钥匙圈收藏 宝可梦训练家系列 -STARDUST BESTIES-",
-            "ko": "포켓몬센터 러버 키링 컬렉션 POKEMON TRAINERS -STARDUST BESTIES-",
-            "en": "포켓몬센터 러버 키링 컬렉션 POKEMON TRAINERS -STARDUST BESTIES-"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521679"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131521676",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 맨투맨 POKEMON TRAINERS -STARDUST BESTIES-",
-            "zh": "宝可梦中心 圆领卫衣 宝可梦训练家系列 -STARDUST BESTIES-",
-            "ko": "포켓몬센터 맨투맨 POKEMON TRAINERS -STARDUST BESTIES-",
-            "en": "포켓몬센터 맨투맨 POKEMON TRAINERS -STARDUST BESTIES-"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521676"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131515103",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "리빙",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 배스타월 포켓몬 찜질방",
-            "zh": "宝可梦中心 浴巾 宝可梦 汗蒸房",
-            "ko": "포켓몬센터 배스타월 포켓몬 찜질방",
-            "en": "포켓몬센터 배스타월 포켓몬 찜질방"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131515103"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131521674",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 수고하셨스탬프 POKEMON TRAINERS -STARDUST BESTIES-",
-            "zh": "宝可梦中心 辛苦了印章 宝可梦训练家系列 -STARDUST BESTIES-",
-            "ko": "포켓몬센터 수고하셨스탬프 POKEMON TRAINERS -STARDUST BESTIES-",
-            "en": "포켓몬센터 수고하셨스탬프 POKEMON TRAINERS -STARDUST BESTIES-"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521674"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131521671",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 스티커 세트 POKEMON TRAINERS -STARDUST BESTIES- (메인 아트)",
-            "zh": "宝可梦中心 贴纸套装 宝可梦训练家系列 -STARDUST BESTIES- (主视觉)",
-            "ko": "포켓몬센터 스티커 세트 POKEMON TRAINERS -STARDUST BESTIES- (메인 아트)",
-            "en": "포켓몬센터 스티커 세트 POKEMON TRAINERS -STARDUST BESTIES- (메인 아트)"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521671"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131521672",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 스티커 세트 POKEMON TRAINERS -STARDUST BESTIES- (일러스트)",
-            "zh": "宝可梦中心 贴纸套装 宝可梦训练家系列 -STARDUST BESTIES- (插画)",
-            "ko": "포켓몬센터 스티커 세트 POKEMON TRAINERS -STARDUST BESTIES- (일러스트)",
-            "en": "포켓몬센터 스티커 세트 POKEMON TRAINERS -STARDUST BESTIES- (일러스트)"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521672"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131515106",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "문구",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 스티커 세트 포켓몬 찜질방",
-            "zh": "宝可梦中心 贴纸套装 宝可梦 汗蒸房",
-            "ko": "포켓몬센터 스티커 세트 포켓몬 찜질방",
-            "en": "포켓몬센터 스티커 세트 포켓몬 찜질방"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131515106"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131521668",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 양말 POKEMON TRAINERS -STARDUST BESTIES- (스타모빌)",
-            "zh": "宝可梦中心 袜子 宝可梦训练家系列 -STARDUST BESTIES- (天星队车)",
-            "ko": "포켓몬센터 양말 POKEMON TRAINERS -STARDUST BESTIES- (스타모빌)",
-            "en": "포켓몬센터 양말 POKEMON TRAINERS -STARDUST BESTIES- (스타모빌)"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131521668"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-130963696",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 양말 너랑 나랑 식스테일 (23-25cm)",
-            "zh": "宝可梦中心 袜子 你和我 六尾 (23-25cm)",
-            "ko": "포켓몬센터 양말 너랑 나랑 식스테일 (23-25cm)",
-            "en": "포켓몬센터 양말 너랑 나랑 식스테일 (23-25cm)"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=130963696"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-130963695",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 양말 너랑 나랑 지그제구리 (23-25cm)",
-            "zh": "宝可梦中心 袜子 你和我 蛇纹熊 (23-25cm)",
-            "ko": "포켓몬센터 양말 너랑 나랑 지그제구리 (23-25cm)",
-            "en": "포켓몬센터 양말 너랑 나랑 지그제구리 (23-25cm)"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=130963695"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131038467",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 프리미엄 레더 3단 지갑 메타몽",
-            "zh": "宝可梦中心 高级皮革 三折钱包 百变怪",
-            "ko": "포켓몬센터 프리미엄 레더 3단 지갑 메타몽",
-            "en": "포켓몬센터 프리미엄 레더 3단 지갑 메타몽"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131038467"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131038476",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 프리미엄 레더 라운드 파우치 메타몽",
-            "zh": "宝可梦中心 高级皮革 圆形收纳包 百变怪",
-            "ko": "포켓몬센터 프리미엄 레더 라운드 파우치 메타몽",
-            "en": "포켓몬센터 프리미엄 레더 라운드 파우치 메타몽"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131038476"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131038477",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 프리미엄 레더 라운드 파우치 피카츄",
-            "zh": "宝可梦中心 高级皮革 圆形收纳包 皮卡丘",
-            "ko": "포켓몬센터 프리미엄 레더 라운드 파우치 피카츄",
-            "en": "포켓몬센터 프리미엄 레더 라운드 파우치 피카츄"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131038477"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131038470",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 프리미엄 레더 릴홀더 카드케이스 메타몽",
-            "zh": "宝可梦中心 高级皮革 伸缩卡套 百变怪",
-            "ko": "포켓몬센터 프리미엄 레더 릴홀더 카드케이스 메타몽",
-            "en": "포켓몬센터 프리미엄 레더 릴홀더 카드케이스 메타몽"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131038470"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131038471",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 프리미엄 레더 릴홀더 카드케이스 피카츄",
-            "zh": "宝可梦中心 高级皮革 伸缩卡套 皮卡丘",
-            "ko": "포켓몬센터 프리미엄 레더 릴홀더 카드케이스 피카츄",
-            "en": "포켓몬센터 프리미엄 레더 릴홀더 카드케이스 피카츄"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131038471"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131038466",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 프리미엄 레더 반지갑 블래키",
-            "zh": "宝可梦中心 高级皮革 短款钱包 月亮伊布",
-            "ko": "포켓몬센터 프리미엄 레더 반지갑 블래키",
-            "en": "포켓몬센터 프리미엄 레더 반지갑 블래키"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131038466"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131038475",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "패션",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 프리미엄 레더 스퀘어 파우치 블래키",
-            "zh": "宝可梦中心 高级皮革 方形收纳包 月亮伊布",
-            "ko": "포켓몬센터 프리미엄 레더 스퀘어 파우치 블래키",
-            "en": "포켓몬센터 프리미엄 레더 스퀘어 파우치 블래키"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131038475"
-          ]
-        },
-        {
-          "kit_id": "pokemon-kr-131515101",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_GOODS",
-          "subline": "리빙",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "포켓몬센터 핸드타월 포켓몬 찜질방 슈륙챙이&곤율랭",
-            "zh": "宝可梦中心 方巾 宝可梦 汗蒸房 蚊香君&滑滑小子",
-            "ko": "포켓몬센터 핸드타월 포켓몬 찜질방 슈륙챙이&곤율랭",
-            "en": "포켓몬센터 핸드타월 포켓몬 찜질방 슈륙챙이&곤율랭"
-          },
-          "release_date": "2025-09-17",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_store_kr"
-          ],
-          "source_urls": [
-            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=131515101"
-          ]
-        }
-      ],
       "renamed": []
     }
   ]
