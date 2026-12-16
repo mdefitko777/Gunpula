@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "scope": "Individual model kit and official collectible catalog imported from Japanese official BANDAI SPIRITS, Bandai Candy, Bandai Gashapon, Bandai Hobby, Tamashii Web, Kotobukiya, and Takara Tomy sources. Covers Gundam, Armored Core, Pokemon, and BEYBLADE X records. Records are needs_review until field-level human checks are complete.",
   "kits": [
     {
@@ -228829,12 +228829,6 @@
         "bandai spirits import"
       ],
       "notes": "Imported from BANDAI SPIRITS product search. Release text: 2026年12月19日.",
-      "names": {
-        "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
-        "en": "HG 1 / 144 ムラサメ改(初期生産型)",
-        "zh": "HG 1 / 144 村雨改(初期生产型)",
-        "ko": "HG 1/144 무라사메 改(初期生産型)"
-      },
       "series": {
         "key": "seed",
         "sort": 30,
@@ -228847,7 +228841,13 @@
       },
       "search_zh": [
         "初期型"
-      ]
+      ],
+      "names": {
+        "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
+        "en": "HG 1 / 144 ムラサメ改(初期生産型)",
+        "zh": "HG 1 / 144 村雨改(初期生产型)",
+        "ko": "HG 1/144 무라사메 改(初期生産型)"
+      }
     },
     {
       "kit_id": "mg-mg-1-100-4580886844623000",
@@ -228933,13 +228933,13 @@
         "红机",
         "Frame"
       ],
+      "manual_id": 5875,
       "names": {
         "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
         "en": "MG 1 / 100 GundamリバティAstray レッドフレーム",
         "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
         "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム"
-      },
-      "manual_id": 5875
+      }
     },
     {
       "kit_id": "gundam-merch-4582770129472000",
@@ -256515,7 +256515,8 @@
       "is_limited": false,
       "data_status": "needs_review",
       "source_urls": [
-        "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102688743000&grp_id=5325"
+        "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102688743000&grp_id=5325",
+        "https://p-bandai.jp/item/item-1000261904/"
       ],
       "source_refs": [
         {
@@ -256534,13 +256535,25 @@
             "universe"
           ],
           "confidence": "high"
+        },
+        {
+          "source_id": "p_bandai_jp",
+          "url": "https://p-bandai.jp/item/item-1000261904/",
+          "fields": [
+            "source_urls",
+            "sales_channel"
+          ],
+          "confidence": "high"
         }
       ],
       "tags": [
         "gunpla",
-        "bandai spirits import"
+        "bandai spirits import",
+        "premium bandai jp",
+        "p-bandai jp",
+        "official store"
       ],
-      "notes": "Imported from BANDAI SPIRITS product search. Release text: 2025年09月27日.",
+      "notes": "Imported from BANDAI SPIRITS product search. Release text: 2025年09月27日. Premium Bandai Japan official store link recovered from the Japanese BANDAI SPIRITS product page.",
       "series": {
         "key": "w",
         "sort": 50,
@@ -749059,12 +749072,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Spring Elf",
-        "en": "Spring Elf",
-        "zh": "Spring Elf",
-        "ko": "Spring Elf"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749074,6 +749081,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Spring Elf",
+        "en": "Spring Elf",
+        "zh": "Spring Elf",
+        "ko": "Spring Elf"
       }
     },
     {
@@ -749111,12 +749124,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Teddy Bear Fan",
-        "en": "Teddy Bear Fan",
-        "zh": "Teddy Bear Fan",
-        "ko": "Teddy Bear Fan"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749126,6 +749133,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Teddy Bear Fan",
+        "en": "Teddy Bear Fan",
+        "zh": "Teddy Bear Fan",
+        "ko": "Teddy Bear Fan"
       }
     },
     {
@@ -749163,12 +749176,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Dog Agility Trainer",
-        "en": "Dog Agility Trainer",
-        "zh": "Dog Agility Trainer",
-        "ko": "Dog Agility Trainer"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749178,6 +749185,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Dog Agility Trainer",
+        "en": "Dog Agility Trainer",
+        "zh": "Dog Agility Trainer",
+        "ko": "Dog Agility Trainer"
       }
     },
     {
@@ -749215,12 +749228,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Gameshow Host",
-        "en": "Gameshow Host",
-        "zh": "Gameshow Host",
-        "ko": "Gameshow Host"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749230,6 +749237,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Gameshow Host",
+        "en": "Gameshow Host",
+        "zh": "Gameshow Host",
+        "ko": "Gameshow Host"
       }
     },
     {
@@ -749267,12 +749280,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Series 30 - Complete - All Sets",
-        "en": "Series 30 - Complete - All Sets",
-        "zh": "Series 30 - Complete - All Sets",
-        "ko": "Series 30 - Complete - All Sets"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749282,6 +749289,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Series 30 - Complete - All Sets",
+        "en": "Series 30 - Complete - All Sets",
+        "zh": "Series 30 - Complete - All Sets",
+        "ko": "Series 30 - Complete - All Sets"
       }
     },
     {
@@ -749371,12 +749384,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Florist",
-        "en": "Florist",
-        "zh": "Florist",
-        "ko": "Florist"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749386,6 +749393,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Florist",
+        "en": "Florist",
+        "zh": "Florist",
+        "ko": "Florist"
       }
     },
     {
@@ -749423,12 +749436,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Champion Knight",
-        "en": "Champion Knight",
-        "zh": "Champion Knight",
-        "ko": "Champion Knight"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749438,6 +749445,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Champion Knight",
+        "en": "Champion Knight",
+        "zh": "Champion Knight",
+        "ko": "Champion Knight"
       }
     },
     {
@@ -749475,12 +749488,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Spa Customer",
-        "en": "Spa Customer",
-        "zh": "Spa Customer",
-        "ko": "Spa Customer"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749490,6 +749497,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Spa Customer",
+        "en": "Spa Customer",
+        "zh": "Spa Customer",
+        "ko": "Spa Customer"
       }
     },
     {
@@ -749527,12 +749540,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Cyber Samurai",
-        "en": "Cyber Samurai",
-        "zh": "Cyber Samurai",
-        "ko": "Cyber Samurai"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749542,6 +749549,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Cyber Samurai",
+        "en": "Cyber Samurai",
+        "zh": "Cyber Samurai",
+        "ko": "Cyber Samurai"
       }
     },
     {
@@ -749579,12 +749592,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Neo Drifter",
-        "en": "Neo Drifter",
-        "zh": "Neo Drifter",
-        "ko": "Neo Drifter"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749594,6 +749601,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Neo Drifter",
+        "en": "Neo Drifter",
+        "zh": "Neo Drifter",
+        "ko": "Neo Drifter"
       }
     },
     {
@@ -749631,12 +749644,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Kaiju Crab Monster",
-        "en": "Kaiju Crab Monster",
-        "zh": "Kaiju Crab Monster",
-        "ko": "Kaiju Crab Monster"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749646,6 +749653,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Kaiju Crab Monster",
+        "en": "Kaiju Crab Monster",
+        "zh": "Kaiju Crab Monster",
+        "ko": "Kaiju Crab Monster"
       }
     },
     {
@@ -749683,12 +749696,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Gondola Fan",
-        "en": "Gondola Fan",
-        "zh": "Gondola Fan",
-        "ko": "Gondola Fan"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749698,6 +749705,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Gondola Fan",
+        "en": "Gondola Fan",
+        "zh": "Gondola Fan",
+        "ko": "Gondola Fan"
       }
     },
     {
@@ -749735,12 +749748,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Treehouse Defender",
-        "en": "Treehouse Defender",
-        "zh": "Treehouse Defender",
-        "ko": "Treehouse Defender"
-      },
       "series": {
         "key": "lego_collectible_minifigures",
         "sort": 600,
@@ -749750,6 +749757,12 @@
           "ja": "Collectible Minifigures",
           "ko": "미니피규어 시리즈"
         }
+      },
+      "names": {
+        "ja": "Treehouse Defender",
+        "en": "Treehouse Defender",
+        "zh": "Treehouse Defender",
+        "ko": "Treehouse Defender"
       }
     },
     {
@@ -754885,12 +754898,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "2027 Pick-a-Brick and Bricks & Pieces Parts",
-        "en": "2027 Pick-a-Brick and Bricks & Pieces Parts",
-        "zh": "2027 Pick-a-Brick and Bricks & Pieces Parts",
-        "ko": "2027 Pick-a-Brick and Bricks & Pieces Parts"
-      },
       "series": {
         "key": "lego_other",
         "sort": 600,
@@ -754900,6 +754907,12 @@
           "ja": "Other",
           "ko": "기타"
         }
+      },
+      "names": {
+        "ja": "2027 Pick-a-Brick and Bricks & Pieces Parts",
+        "en": "2027 Pick-a-Brick and Bricks & Pieces Parts",
+        "zh": "2027 Pick-a-Brick and Bricks & Pieces Parts",
+        "ko": "2027 Pick-a-Brick and Bricks & Pieces Parts"
       }
     },
     {
@@ -982720,7 +982733,7 @@
       ],
       "tags": [
         "lego",
-        "pieces:38"
+        "pieces:39"
       ],
       "series": {
         "key": "lego_other",
@@ -1351682,12 +1351695,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Zombie Key Light",
-        "en": "Zombie Key Light",
-        "zh": "Zombie Key Light",
-        "ko": "Zombie Key Light"
-      },
       "series": {
         "key": "lego_gear",
         "sort": 600,
@@ -1351697,6 +1351704,12 @@
           "ja": "Gear",
           "ko": "굿즈"
         }
+      },
+      "names": {
+        "ja": "Zombie Key Light",
+        "en": "Zombie Key Light",
+        "zh": "Zombie Key Light",
+        "ko": "Zombie Key Light"
       }
     },
     {
@@ -1838700,12 +1838713,6 @@
         "lego",
         "pieces:52"
       ],
-      "names": {
-        "ja": "Photo Frame Fire Fighter",
-        "en": "Photo Frame Fire Fighter",
-        "zh": "Photo Frame Fire Fighter",
-        "ko": "Photo Frame Fire Fighter"
-      },
       "series": {
         "key": "lego_gear",
         "sort": 600,
@@ -1838715,6 +1838722,12 @@
           "ja": "Gear",
           "ko": "굿즈"
         }
+      },
+      "names": {
+        "ja": "Photo Frame Fire Fighter",
+        "en": "Photo Frame Fire Fighter",
+        "zh": "Photo Frame Fire Fighter",
+        "ko": "Photo Frame Fire Fighter"
       }
     },
     {
@@ -2324235,12 +2324248,6 @@
       "subline": "봉제인형",
       "number": null,
       "scale": "non-scale",
-      "names": {
-        "ja": "포켓몬 스토어 「ポケモン The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
-        "en": "포켓몬 스토어 「Pokémon The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
-        "zh": "포켓몬 스토어 「宝可梦 The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
-        "ko": "포켓몬 스토어 「포켓몬 The Orchestra」 봉제인형(지휘봉을 든 피카츄)"
-      },
       "source_name": "포켓몬 스토어 「Pokémon The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
       "images": {
         "box_art_url": "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20261130/084827.500973207/8800372351692.png",
@@ -2324306,7 +2324313,13 @@
         "宠物小精灵",
         "寶可夢",
         "Pokemon"
-      ]
+      ],
+      "names": {
+        "ja": "포켓몬 스토어 「ポケモン The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
+        "en": "포켓몬 스토어 「Pokémon The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
+        "zh": "포켓몬 스토어 「宝可梦 The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
+        "ko": "포켓몬 스토어 「포켓몬 The Orchestra」 봉제인형(지휘봉을 든 피카츄)"
+      }
     },
     {
       "kit_id": "pokemon-kr-138285474",
@@ -2324315,12 +2324328,6 @@
       "subline": "봉제인형",
       "number": null,
       "scale": "non-scale",
-      "names": {
-        "ja": "포켓몬 스토어 「ポケモン The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
-        "en": "포켓몬 스토어 「Pokémon The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
-        "zh": "포켓몬 스토어 「宝可梦 The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
-        "ko": "포켓몬 스토어 「포켓몬 The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)"
-      },
       "source_name": "포켓몬 스토어 「Pokémon The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
       "images": {
         "box_art_url": "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20261130/085413.799604963/8800372351715.png",
@@ -2324385,7 +2324392,13 @@
         "宠物小精灵",
         "寶可夢",
         "Pokemon"
-      ]
+      ],
+      "names": {
+        "ja": "포켓몬 스토어 「ポケモン The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
+        "en": "포켓몬 스토어 「Pokémon The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
+        "zh": "포켓몬 스토어 「宝可梦 The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
+        "ko": "포켓몬 스토어 「포켓몬 The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)"
+      }
     },
     {
       "kit_id": "ichibankuji-pk30th-1-2",
@@ -2324468,12 +2324481,6 @@
       "subline": "봉제인형",
       "number": null,
       "scale": "non-scale",
-      "names": {
-        "ja": "[봉제인형 Box] ポケモン Lucky Box",
-        "en": "[봉제인형 Box] Pokémon Lucky Box",
-        "zh": "[봉제인형 Box] 宝可梦 Lucky Box",
-        "ko": "[봉제인형 Box] 포켓몬 Lucky Box"
-      },
       "source_name": "[봉제인형 Box] Pokémon Lucky Box",
       "images": {
         "box_art_url": "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20261214/173325.658186400/2026 럭키박스_아트보드 1.jpg",
@@ -2324538,7 +2324545,13 @@
         "宠物小精灵",
         "寶可夢",
         "Pokemon"
-      ]
+      ],
+      "names": {
+        "ja": "[봉제인형 Box] ポケモン Lucky Box",
+        "en": "[봉제인형 Box] Pokémon Lucky Box",
+        "zh": "[봉제인형 Box] 宝可梦 Lucky Box",
+        "ko": "[봉제인형 Box] 포켓몬 Lucky Box"
+      }
     },
     {
       "kit_id": "pokemon-kr-138762688",
@@ -2324547,12 +2324560,6 @@
       "subline": "피규어",
       "number": null,
       "scale": "non-scale",
-      "names": {
-        "ja": "[피규어 Box] ポケモン Lucky Box",
-        "en": "[피규어 Box] Pokémon Lucky Box",
-        "zh": "[피규어 Box] 宝可梦 Lucky Box",
-        "ko": "[피규어 Box] 포켓몬 Lucky Box"
-      },
       "source_name": "[피규어 Box] Pokémon Lucky Box",
       "images": {
         "box_art_url": "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20261214/173516.633494717/2026 럭키박스_아트보드 2.jpg",
@@ -2324617,7 +2324624,13 @@
         "宠物小精灵",
         "寶可夢",
         "Pokemon"
-      ]
+      ],
+      "names": {
+        "ja": "[피규어 Box] ポケモン Lucky Box",
+        "en": "[피규어 Box] Pokémon Lucky Box",
+        "zh": "[피규어 Box] 宝可梦 Lucky Box",
+        "ko": "[피규어 Box] 포켓몬 Lucky Box"
+      }
     },
     {
       "kit_id": "pokemon-kr-138762689",
@@ -2324628,12 +2324641,6 @@
       "scale": "non-scale",
       "category": "goods",
       "goods_kind": "accessory",
-      "names": {
-        "ja": "[키링 Box] ポケモン Lucky Box",
-        "en": "[키링 Box] Pokémon Lucky Box",
-        "zh": "[키링 Box] 宝可梦 Lucky Box",
-        "ko": "[키링 Box] 포켓몬 Lucky Box"
-      },
       "source_name": "[키링 Box] Pokémon Lucky Box",
       "images": {
         "box_art_url": "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20261214/173548.189482495/2026 럭키박스_아트보드 3.jpg",
@@ -2324698,7 +2324705,13 @@
         "宠物小精灵",
         "寶可夢",
         "Pokemon"
-      ]
+      ],
+      "names": {
+        "ja": "[키링 Box] ポケモン Lucky Box",
+        "en": "[키링 Box] Pokémon Lucky Box",
+        "zh": "[키링 Box] 宝可梦 Lucky Box",
+        "ko": "[키링 Box] 포켓몬 Lucky Box"
+      }
     },
     {
       "kit_id": "pokemon-kr-138762691",
@@ -2324709,12 +2324722,6 @@
       "scale": "non-scale",
       "category": "goods",
       "goods_kind": "accessory",
-      "names": {
-        "ja": "[뱃지 Box] ポケモン Lucky Box",
-        "en": "[뱃지 Box] Pokémon Lucky Box",
-        "zh": "[뱃지 Box] 宝可梦 Lucky Box",
-        "ko": "[뱃지 Box] 포켓몬 Lucky Box"
-      },
       "source_name": "[뱃지 Box] Pokémon Lucky Box",
       "images": {
         "box_art_url": "https://shopby-images.cdn-nhncommerce.com/Mall-No-h6Ss/20261214/163226.766533042/2026 럭키박스_아트보드 4.png",
@@ -2324779,7 +2324786,13 @@
         "宠物小精灵",
         "寶可夢",
         "Pokemon"
-      ]
+      ],
+      "names": {
+        "ja": "[뱃지 Box] ポケモン Lucky Box",
+        "en": "[뱃지 Box] Pokémon Lucky Box",
+        "zh": "[뱃지 Box] 宝可梦 Lucky Box",
+        "ko": "[뱃지 Box] 포켓몬 Lucky Box"
+      }
     },
     {
       "kit_id": "pokepla-jp-4580886844586",
@@ -2324859,6 +2324872,7 @@
           "ko": "포켓몬"
         }
       },
+      "manual_id": 5876,
       "search_zh": [
         "Pokepla",
         "ポケプラ",
@@ -2324867,8 +2324881,7 @@
         "포켓프라",
         "select",
         "帝牙盧卡"
-      ],
-      "manual_id": 5876
+      ]
     },
     {
       "kit_id": "pokemon-kr-138599577",
@@ -2622748,7 +2622761,8 @@
       "is_limited": false,
       "data_status": "verified",
       "source_urls": [
-        "https://www.pokemoncenter-online.com/4904810951469.html"
+        "https://www.pokemoncenter-online.com/4904810951469.html",
+        "https://academy.co.kr/product/detail.html?product_no=977"
       ],
       "source_refs": [
         {
@@ -2622759,6 +2622773,14 @@
             "price_jpy",
             "images",
             "grade_code"
+          ],
+          "confidence": "high"
+        },
+        {
+          "source_id": "academy_kr",
+          "url": "https://academy.co.kr/product/detail.html?product_no=977",
+          "fields": [
+            "price_krw"
           ],
           "confidence": "high"
         }
