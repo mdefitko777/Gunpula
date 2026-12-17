@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:51:46.091Z",
-  "updated_at": "2026-12-17",
+  "generated_at": "2026-12-17T22:47:42.308Z",
+  "updated_at": "2026-12-18",
   "catalog": {
     "byFranchise": {
       "armored_core": 64,
@@ -257,31 +257,26 @@
     {
       "source_id": "p_bandai_jp",
       "url": "https://p-bandai.jp/hobby/a0001/list-da20-n3/",
-      "status": "warning",
-      "http_status": 403,
+      "status": "ok",
+      "http_status": 200,
       "final_url": "https://p-bandai.jp/hobby/a0001/list-da20-n3/",
-      "duration_ms": 101,
-      "item_count": 0,
+      "duration_ms": 463,
+      "item_count": 40,
       "direct_status": "ok",
       "access_method": "direct",
-      "message": "Japanese Premium Bandai returned 0 item links"
+      "message": "Japanese Premium Bandai returned 40 item links"
     },
     {
       "source_id": "takara_tomy_beyblade_x_jp",
       "url": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "warning",
+      "http_status": 503,
       "final_url": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/",
-      "duration_ms": 1104,
-      "item_count": 162,
+      "duration_ms": 752,
+      "item_count": 0,
       "catalog_count": 162,
-      "buckets": {
-        "bx": 60,
-        "limited": 58,
-        "ux": 22,
-        "cx": 22
-      },
-      "message": "Official lineup parsed 162 BBX products; catalog currently has 162"
+      "buckets": {},
+      "message": "Official lineup parsed 0 BBX products; catalog currently has 162"
     },
     {
       "source_id": "kotobukiya_armored_core_jp",
@@ -289,7 +284,7 @@
       "status": "warning",
       "http_status": 202,
       "final_url": "https://shop.kotobukiya.co.jp/shop/goods/search.aspx?keyword=ARMORED%20CORE&search.x=on&ps=90",
-      "duration_ms": 286,
+      "duration_ms": 2217,
       "item_count": 0,
       "catalog_count": 42,
       "access_method": "kotobukiya_official_shop_jp",
@@ -301,7 +296,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://bandai-hobby.net/site/gunpla.html",
-      "duration_ms": 394,
+      "duration_ms": 481,
       "message": "reachable"
     },
     {
@@ -310,7 +305,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.bandai.co.jp/candy/gundam/",
-      "duration_ms": 958,
+      "duration_ms": 1256,
       "message": "reachable"
     },
     {
@@ -319,7 +314,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://gashapon.jp/products/result.php?free=%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0",
-      "duration_ms": 1394,
+      "duration_ms": 1531,
       "message": "reachable"
     },
     {
@@ -328,7 +323,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://tamashiiweb.com/item_character/gundam_series/",
-      "duration_ms": 1064,
+      "duration_ms": 1234,
       "message": "reachable"
     },
     {
@@ -337,7 +332,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.bandaispirits.co.jp/products/search/result.php?freeword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3&category=2",
-      "duration_ms": 338,
+      "duration_ms": 636,
       "message": "reachable"
     },
     {
@@ -346,7 +341,7 @@
       "status": "warning",
       "http_status": 403,
       "final_url": "https://wr.pokemoncenter-online.com/?c=pol&e=wr20261216ec&ver=v3-javascript-3.7.10&cver=276&man=pol-prd-rule-sfcc&t=https%3A%2F%2Fwww.pokemoncenter-online.com%2Fon%2Fdemandware.store%2FSites-POL-Site%2Fja_JP%2FSearch-Show%3Fcgid%3Dplush-toys&kupver=salesforce-2.1.0",
-      "duration_ms": 581,
+      "duration_ms": 1084,
       "message": "reachable"
     },
     {
@@ -355,7 +350,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/",
-      "duration_ms": 485,
+      "duration_ms": 976,
       "message": "reachable"
     },
     {
@@ -364,7 +359,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://1kuji.com/products/search?index_master_search=47",
-      "duration_ms": 584,
+      "duration_ms": 1019,
       "message": "reachable"
     },
     {
@@ -373,7 +368,7 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://bsp-prize.jp/title/IP00002054/",
-      "duration_ms": 1073,
+      "duration_ms": 1706,
       "message": "reachable"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-17",
-  "generated_at": "2026-12-17T00:52:03.973Z",
+  "generated_at": "2026-12-17T22:48:01.389Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,18 +20,18 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-17T00:51:46.091Z",
+    "generated_at": "2026-12-17T22:47:42.308Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
     {
       "date": "2026-12-17",
-      "generated_at": "2026-12-17T00:52:03.973Z",
+      "generated_at": "2026-12-17T22:48:01.389Z",
       "total_before": 42447,
       "total_after": 42448,
       "added_count": 0,
-      "changed_count": 1,
+      "changed_count": 209,
       "removed_count": 0,
       "watched_count": 0,
       "merged_count": 0,
@@ -40,52 +40,794 @@
       "premium_bandai_count": 0,
       "bbx_count": 0,
       "franchise_counts": {
+        "madoka": 22,
+        "fate": 98,
         "lego": 1
       },
       "reason_counts": {
-        "source": 1
+        "image": 120,
+        "source": 121
       },
       "interest_tags": [
+        "madoka",
+        "fate",
         "lego"
       ],
       "watch_tags": [],
       "added": [],
       "changed": [
         {
-          "kit_id": "lego-treeornament-1",
+          "kit_id": "aniplex-madoka-itemmdrepkqw06",
           "change_type": "changed",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Christmas",
-          "series_key": "lego_seasonal",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
           "series_labels": {
-            "zh": "节日",
-            "en": "Seasonal",
-            "ja": "Seasonal",
-            "ko": "시즌"
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
           },
           "names": {
-            "ja": "Tree",
-            "zh": "Tree",
-            "ko": "Tree",
-            "en": "Tree"
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "zh": "劇場版 魔法少女小圆〈瓦尔普吉斯的回天〉 ワス ノンスケールフィギュア",
+            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア"
           },
-          "release_date": "2014",
-          "price_jpy": null,
+          "release_date": "2027-11",
+          "price_jpy": 8800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemMDrePKqw06.html"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemmdrepkqw05",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 佐倉杏子 ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 佐仓杏子 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 사쿠라 쿄코 논스케일 피규어",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 佐倉杏子 ノンスケールフィギュア"
+          },
+          "release_date": "2027-10",
+          "price_jpy": 8800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemMDrePKqw05.html",
+            "https://www.claynel.jp/products/?item_id=12607"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemmdrepkqw04",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 美樹さやか ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 美树沙耶香 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 미키 사야카 논스케일 피규어",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 美樹さやか ノンスケールフィギュア"
+          },
+          "release_date": "2027-10",
+          "price_jpy": 8800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemMDrePKqw04.html",
+            "https://www.claynel.jp/products/?item_id=12606"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemmdrepkqw02",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 晓美焰 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 아케미 호무라 논스케일 피규어",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 暁美ほむら ノンスケールフィギュア"
+          },
+          "release_date": "2027-09",
+          "price_jpy": 8800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemMDrePKqw02.html",
+            "https://www.claynel.jp/products/?item_id=12521"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemmdrepkqw03",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 巴麻美 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 토모에 마미 논스케일 피규어",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 巴マミ ノンスケールフィギュア"
+          },
+          "release_date": "2027-09",
+          "price_jpy": 8800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemMDrePKqw03.html",
+            "https://www.claynel.jp/products/?item_id=12520"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemmdrepkqw",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 鹿目圆 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉 카나메 마도카 논스케일 피규어",
+            "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 鹿目まどか ノンスケールフィギュア"
+          },
+          "release_date": "2027-08",
+          "price_jpy": 8800,
           "is_limited": false,
           "is_premium_bandai": false,
           "watch_tags": [],
           "interest_tags": [
-            "lego"
+            "madoka"
           ],
           "change_reasons": [
+            "image",
             "source"
           ],
           "source_ids": [
-            "rebrickable_lego"
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp"
           ],
           "source_urls": [
-            "https://rebrickable.com/sets/TREEORNAMENT-1/"
+            "https://online.aniplex.co.jp/itemMDrePKqw.html",
+            "https://www.claynel.jp/products/?item_id=12405"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemrfedmpec",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_ACTION",
+          "subline": "BUZZmod.",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら",
+            "zh": "BUZZmod. 『剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉』 晓美焰",
+            "ko": "BUZZmod. 『극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉』 아케미 호무라",
+            "en": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 暁美ほむら"
+          },
+          "release_date": "2027-07",
+          "price_jpy": 12000,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemRfedMPeC.html",
+            "https://www.claynel.jp/products/?item_id=12526"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemkbrpgnuo",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_ACTION",
+          "subline": "BUZZmod.",
+          "series_key": "madoka_walpurgis",
+          "series_labels": {
+            "zh": "瓦尔普吉斯的回天",
+            "en": "Walpurgisnacht: Rising",
+            "ja": "ワルプルギスの廻天",
+            "ko": "발푸르기스의 회천"
+          },
+          "names": {
+            "ja": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか",
+            "zh": "BUZZmod. 『剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉』 鹿目圆",
+            "ko": "BUZZmod. 『극장판 마법소녀 마도카☆마기카 〈발푸르기스의 회천〉』 카나메 마도카",
+            "en": "BUZZmod. 『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』 鹿目まどか"
+          },
+          "release_date": "2027-03",
+          "price_jpy": 12000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp",
+            "claynel_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemKBrPGNuO.html",
+            "https://www.claynel.jp/products/?item_id=12406"
+          ]
+        },
+        {
+          "kit_id": "aniplex-madoka-itemxhwuynnx",
+          "change_type": "changed",
+          "franchise": "madoka",
+          "grade_code": "MADOKA_SCALE",
+          "subline": "Aniplex+",
+          "series_key": "madoka_rebellion",
+          "series_labels": {
+            "zh": "叛逆的物语",
+            "en": "Rebellion",
+            "ja": "叛逆の物語",
+            "ko": "반역의 이야기"
+          },
+          "names": {
+            "ja": "悪魔ほむら～叛逆の物語～ 1 / 8スケールフィギュア",
+            "zh": "恶魔焰~叛逆的物语~ 1 / 8比例手办",
+            "ko": "악마 호무라 ~반역의 이야기~ 1/8 스케일 피규어",
+            "en": "悪魔ほむら - 叛逆の物語 - 1 / 8スケールフィギュア"
+          },
+          "release_date": "2024-11",
+          "price_jpy": 29700,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "madoka"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "aniplex_plus_madoka_jp"
+          ],
+          "source_urls": [
+            "https://online.aniplex.co.jp/itemxHwUynnX.html"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-8394",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "1/4th Scale",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Scáthach: Sashi Ugatsu Bunny Ver.",
+            "zh": "斯卡哈: 刺穿兔女郎 Ver.",
+            "ko": "스카사하: 꿰뚫는 바니 Ver.",
+            "en": "Scáthach: Sashi Ugatsu Bunny Ver."
+          },
+          "release_date": "2024-06",
+          "price_jpy": 29700,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/8394/Scathach+Sashi+Ugatsu+Bunny+Ver.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-14347",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "1/7th Scale",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Lancer / Mysterious Alter Ego Λ [AQ]",
+            "zh": "Lancer / 谜之Alterego·Λ [AQ]",
+            "ko": "랜서 / 수수께끼의 얼터 에고·Λ [AQ]",
+            "en": "Lancer / Mysterious Alter Ego Λ [AQ]"
+          },
+          "release_date": "2024-03",
+          "price_jpy": 24900,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/14347/Lancer+Mysterious+Alter+Ego+AQ.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-14348",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "1/4th Scale",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Assassin / Koyanskaya of Light (Final Ascension)",
+            "zh": "Assassin / 光之高扬斯卡娅 (最终再临)",
+            "ko": "어새신 / 빛의 코얀스카야 (최종 재림)",
+            "en": "Assassin / Koyanskaya of Light (Final Ascension)"
+          },
+          "release_date": "2024-02",
+          "price_jpy": 54780,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/14348/Assassin+Koyanskaya+of+Light+Final+Ascension.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-14661",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "1/4th Scale",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Ruler / Altria Pendragon",
+            "zh": "Ruler / 阿尔托莉雅·潘德拉贡",
+            "ko": "룰러 / 알트리아 펜드래곤 (2024년)",
+            "en": "Ruler / Altria Pendragon"
+          },
+          "release_date": "2024-02",
+          "price_jpy": 49500,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/14661/Ruler+Altria+Pendragon.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-14776",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "POP UP PARADE",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "POP UP PARADE Avenger / Jeanne d'Arc (Alter)",
+            "zh": "POP UP PARADE Avenger / 贞德 (Alter)",
+            "ko": "POP UP PARADE 어벤저 / 잔 다르크(얼터)",
+            "en": "POP UP PARADE Avenger / Jeanne d'Arc (Alter)"
+          },
+          "release_date": "2024-01",
+          "price_jpy": 4800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/14776/POP+UP+PARADE+Avenger+Jeanne+d+Arc+Alter.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-14512",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "NENDOROID",
+          "subline": "Nendoroid",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Nendoroid Lancer / Mélusine",
+            "zh": "粘土人 Lancer / 梅柳齐娜",
+            "ko": "넨도로이드 랜서 / 멜뤼진",
+            "en": "Nendoroid Lancer / Mélusine"
+          },
+          "release_date": "2023-12",
+          "price_jpy": 7200,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/14512/Nendoroid+Lancer+Melusine.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-13929",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "1/7th Scale",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Berserker / Minamoto-no-Raikou: Travel Portrait Ver.",
+            "zh": "Berserker / 源赖光: 英灵旅装 Ver.",
+            "ko": "버서커 / 미나모토노 라이코: 영령여장 Ver.",
+            "en": "Berserker / Minamoto-no-Raikou: Travel Portrait Ver."
+          },
+          "release_date": "2023-11",
+          "price_jpy": 28800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/13929/Berserker+Minamoto+no+Raikou+Travel+Portrait+Ver.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-11979",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "1/7th Scale",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Caster / Scáthach-Skadi",
+            "zh": "Caster / 斯卡哈·斯卡蒂",
+            "ko": "캐스터 / 스카사하=스카디 (2023년)",
+            "en": "Caster / Scáthach-Skadi"
+          },
+          "release_date": "2023-10",
+          "price_jpy": 22800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/11979/Caster+Scathach+Skadi.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-14352",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "NENDOROID",
+          "subline": "Nendoroid",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Nendoroid Berserker / Morgan",
+            "zh": "粘土人 Berserker / 摩根",
+            "ko": "넨도로이드 버서커 / 모르간",
+            "en": "Nendoroid Berserker / Morgan"
+          },
+          "release_date": "2023-10",
+          "price_jpy": 7900,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/14352/Nendoroid+Berserker+Morgan.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-14455",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "POP UP PARADE",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "POP UP PARADE Ruler / Jeanne d'Arc",
+            "zh": "POP UP PARADE Ruler / 贞德",
+            "ko": "POP UP PARADE 룰러 / 잔 다르크",
+            "en": "POP UP PARADE Ruler / Jeanne d'Arc"
+          },
+          "release_date": "2023-10",
+          "price_jpy": 4800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/14455/POP+UP+PARADE+Ruler+Jeanne+d+Arc.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
+          ]
+        },
+        {
+          "kit_id": "goodsmile-fate-11432",
+          "change_type": "changed",
+          "franchise": "fate",
+          "grade_code": "FATE_SCALE",
+          "subline": "1/7th Scale",
+          "series_key": "fate_fgo",
+          "series_labels": {
+            "zh": "FGO",
+            "en": "FGO",
+            "ja": "FGO",
+            "ko": "FGO"
+          },
+          "names": {
+            "ja": "Foreigner / Katsushika Hokusai: Travel Portrait Ver.",
+            "zh": "Foreigner / 葛饰北斋: 英灵旅装 Ver.",
+            "ko": "포리너 / 카츠시카 호쿠사이: 영령여장 Ver.",
+            "en": "Foreigner / Katsushika Hokusai: Travel Portrait Ver."
+          },
+          "release_date": "2023-09",
+          "price_jpy": 19800,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "fate"
+          ],
+          "change_reasons": [
+            "image",
+            "source"
+          ],
+          "source_ids": [
+            "good_smile_fate_en"
+          ],
+          "source_urls": [
+            "https://www.goodsmile.info/en/product/11432/Foreigner+Katsushika+Hokusai+Travel+Portrait+Ver.html?utm_source=internal&utm_medium=matome&utm_campaign=fgo"
           ]
         }
       ],
