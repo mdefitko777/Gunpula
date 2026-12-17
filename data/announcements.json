@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:14:07.975Z",
+  "updated_at": "2026-12-17T15:03:45.443Z",
   "sources": [
     {
       "source_id": "tamashii_news",
@@ -142,7 +142,20 @@
       "url": "https://www.youtube.com/"
     }
   ],
-  "fetch_errors": [],
+  "fetch_errors": [
+    {
+      "source_id": "beyblade_x_news",
+      "message": "https://beyblade.takaratomy.co.jp/beyblade-x/news/ is disallowed by robots.txt"
+    },
+    {
+      "source_id": "takaratomy_pokemon",
+      "message": "https://www.takaratomy.co.jp/products/pokemon/ is disallowed by robots.txt"
+    },
+    {
+      "source_id": "pokemon_frienda",
+      "message": "https://pokemonfrienda.com/ is disallowed by robots.txt"
+    }
+  ],
   "replaced": {
     "corocoro-d1ac4f87bf": "beyblade-lineup-dXgyMi5odG1s",
     "hamusuke-bx-55": "beyblade-lineup-Yng1NS5odG1s",
