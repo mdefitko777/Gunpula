@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T22:43:46.085Z",
+  "updated_at": "2026-12-19T22:00:34.051Z",
   "direct_p_bandai_status": "blocked",
   "access_method": "wayback_machine",
   "entries": {
@@ -12592,9 +12592,10 @@
       "status": "off_catalog"
     },
     "https://p-bandai.jp/item/item-1000257107/": {
-      "checked_at": "2026-09-13T21:22:22.701Z",
+      "checked_at": "2026-12-19T22:00:14.614Z",
       "status": "error",
-      "message": "HTTP 404"
+      "attempts": 2,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000257099/": {
       "checked_at": "2026-09-13T21:22:23.027Z",
@@ -12602,10 +12603,10 @@
       "kit_id": "pbandai-wb-1000257099"
     },
     "https://p-bandai.jp/item/item-1000257258/": {
-      "checked_at": "2026-11-10T09:13:11.710Z",
+      "checked_at": "2026-12-19T22:00:16.657Z",
       "status": "error",
-      "attempts": 2,
-      "message": "HTTP 404"
+      "attempts": 3,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000257314/": {
       "checked_at": "2026-09-13T21:22:23.934Z",
@@ -13428,10 +13429,10 @@
       "status": "off_catalog"
     },
     "https://p-bandai.jp/item/item-1000257468/": {
-      "checked_at": "2026-11-10T09:13:16.826Z",
+      "checked_at": "2026-12-19T22:00:23.825Z",
       "status": "error",
-      "attempts": 2,
-      "message": "HTTP 404"
+      "attempts": 3,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000257323/": {
       "checked_at": "2026-10-10T22:17:46.641Z",
@@ -27332,10 +27333,10 @@
       "status": "off_catalog"
     },
     "https://p-bandai.jp/item/item-1000257095/": {
-      "checked_at": "2026-12-05T01:39:20.567Z",
+      "checked_at": "2026-12-19T22:00:13.591Z",
       "status": "error",
-      "attempts": 2,
-      "message": "HTTP 404"
+      "attempts": 3,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000257143/": {
       "checked_at": "2026-11-10T09:13:07.058Z",
@@ -27352,10 +27353,10 @@
       "status": "off_catalog"
     },
     "https://p-bandai.jp/item/item-1000257268/": {
-      "checked_at": "2026-11-10T09:13:13.949Z",
+      "checked_at": "2026-12-19T22:00:18.709Z",
       "status": "error",
-      "attempts": 1,
-      "message": "snapshot too small (10829B)"
+      "attempts": 2,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000257934/": {
       "checked_at": "2026-11-10T09:13:32.368Z",
@@ -28329,10 +28330,10 @@
       "kit_id": "pbandai-wb-1000131530"
     },
     "https://p-bandai.jp/item/item-1000/": {
-      "checked_at": "2026-12-05T01:37:49.441Z",
+      "checked_at": "2026-12-19T21:59:42.556Z",
       "status": "error",
-      "attempts": 2,
-      "message": "HTTP 404"
+      "attempts": 3,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000106078/": {
       "checked_at": "2026-11-13T20:10:12.115Z",
@@ -29303,10 +29304,10 @@
       "kit_id": "pbandai-wb-1000255071"
     },
     "https://p-bandai.jp/item/item-1000255349/": {
-      "checked_at": "2026-12-05T01:38:59.580Z",
+      "checked_at": "2026-12-19T22:00:09.202Z",
       "status": "error",
-      "attempts": 1,
-      "message": "snapshot too small (10830B)"
+      "attempts": 2,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000255376/": {
       "checked_at": "2026-12-05T01:39:03.503Z",
@@ -29328,16 +29329,16 @@
       "status": "off_catalog"
     },
     "https://p-bandai.jp/item/item-1000256966/": {
-      "checked_at": "2026-12-05T01:39:12.816Z",
+      "checked_at": "2026-12-19T22:00:11.547Z",
       "status": "error",
-      "attempts": 1,
-      "message": "snapshot too small (10829B)"
+      "attempts": 2,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000256968/": {
-      "checked_at": "2026-12-05T01:39:15.273Z",
+      "checked_at": "2026-12-19T22:00:12.569Z",
       "status": "error",
-      "attempts": 1,
-      "message": "snapshot too small (10829B)"
+      "attempts": 2,
+      "message": "HTTP 429"
     },
     "https://p-bandai.jp/item/item-1000257047/": {
       "checked_at": "2026-12-05T01:39:17.023Z",
@@ -29601,6 +29602,252 @@
       "status": "error",
       "attempts": 1,
       "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000142371/": {
+      "checked_at": "2026-12-19T21:59:43.584Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000142970/": {
+      "checked_at": "2026-12-19T21:59:44.606Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000147777/": {
+      "checked_at": "2026-12-19T21:59:45.628Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000153062/": {
+      "checked_at": "2026-12-19T21:59:46.649Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000160315/": {
+      "checked_at": "2026-12-19T21:59:47.671Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000162854/": {
+      "checked_at": "2026-12-19T21:59:48.693Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000166723/": {
+      "checked_at": "2026-12-19T21:59:49.715Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000177016/": {
+      "checked_at": "2026-12-19T21:59:50.748Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000185647/": {
+      "checked_at": "2026-12-19T21:59:51.775Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000194653/": {
+      "checked_at": "2026-12-19T21:59:52.798Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000199985/": {
+      "checked_at": "2026-12-19T21:59:53.820Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000204494/": {
+      "checked_at": "2026-12-19T21:59:54.876Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000209589/": {
+      "checked_at": "2026-12-19T21:59:55.899Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000209590/": {
+      "checked_at": "2026-12-19T21:59:56.922Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000227520/": {
+      "checked_at": "2026-12-19T21:59:57.944Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000227521/": {
+      "checked_at": "2026-12-19T21:59:58.966Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000228169/": {
+      "checked_at": "2026-12-19T21:59:59.988Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000229414/": {
+      "checked_at": "2026-12-19T22:00:01.012Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000230303/": {
+      "checked_at": "2026-12-19T22:00:02.036Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000232919/": {
+      "checked_at": "2026-12-19T22:00:03.058Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000233062/": {
+      "checked_at": "2026-12-19T22:00:04.080Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000233682/": {
+      "checked_at": "2026-12-19T22:00:05.102Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000245456/": {
+      "checked_at": "2026-12-19T22:00:06.131Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000248682/": {
+      "checked_at": "2026-12-19T22:00:07.155Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000249143/": {
+      "checked_at": "2026-12-19T22:00:08.178Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000256961/": {
+      "checked_at": "2026-12-19T22:00:10.238Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257251/": {
+      "checked_at": "2026-12-19T22:00:15.636Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257267/": {
+      "checked_at": "2026-12-19T22:00:17.684Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257326/": {
+      "checked_at": "2026-12-19T22:00:19.736Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257327/": {
+      "checked_at": "2026-12-19T22:00:20.760Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257331/": {
+      "checked_at": "2026-12-19T22:00:21.781Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257438/": {
+      "checked_at": "2026-12-19T22:00:22.803Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257774/": {
+      "checked_at": "2026-12-19T22:00:24.862Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000257913/": {
+      "checked_at": "2026-12-19T22:00:25.886Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000258001/": {
+      "checked_at": "2026-12-19T22:00:26.909Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000258091/": {
+      "checked_at": "2026-12-19T22:00:27.931Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000258093/": {
+      "checked_at": "2026-12-19T22:00:28.953Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000258238/": {
+      "checked_at": "2026-12-19T22:00:29.978Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000258239/": {
+      "checked_at": "2026-12-19T22:00:31.000Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000258241/": {
+      "checked_at": "2026-12-19T22:00:32.027Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
+    },
+    "https://p-bandai.jp/item/item-1000258242/": {
+      "checked_at": "2026-12-19T22:00:33.050Z",
+      "status": "error",
+      "attempts": 1,
+      "message": "HTTP 429"
     }
   },
   "listing_pages": {
@@ -29636,12 +29883,12 @@
     },
     "list-da20-n6": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:40.004Z",
+      "checked_at": "2026-12-19T21:59:04.379Z",
       "error": "HTTP 429"
     },
     "list-da20-n7": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:35.951Z",
+      "checked_at": "2026-12-19T21:59:00.317Z",
       "error": "HTTP 429"
     },
     "list-da20-n8": {
@@ -29686,7 +29933,7 @@
     },
     "list-da20-n19": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:44.054Z",
+      "checked_at": "2026-12-19T21:59:08.422Z",
       "error": "HTTP 429"
     },
     "list-da20-n20": {
@@ -29696,7 +29943,7 @@
     },
     "list-da20-n21": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:25.813Z",
+      "checked_at": "2026-12-19T21:58:50.205Z",
       "error": "HTTP 429"
     },
     "list-da20-n22": {
@@ -29705,9 +29952,9 @@
       "cards": 20
     },
     "list-da20-n24": {
-      "timestamp": "20260310100623",
-      "checked_at": "2026-11-01T18:32:41.214Z",
-      "cards": 20
+      "timestamp": null,
+      "checked_at": "2026-12-19T21:58:46.156Z",
+      "error": "HTTP 429"
     },
     "list-da20-n25": {
       "timestamp": "20260509135142",
@@ -29786,7 +30033,7 @@
     },
     "list-da20-n40": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:42.029Z",
+      "checked_at": "2026-12-19T21:59:06.401Z",
       "error": "HTTP 429"
     },
     "list-da20-n41": {
@@ -30131,12 +30378,12 @@
     },
     "list-da20-n111": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:33.922Z",
+      "checked_at": "2026-12-19T21:58:58.294Z",
       "error": "HTTP 429"
     },
     "list-da20-n112": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:27.840Z",
+      "checked_at": "2026-12-19T21:58:52.228Z",
       "error": "HTTP 429"
     },
     "list-da20-n113": {
@@ -30341,7 +30588,7 @@
     },
     "list-da20-n153": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:29.868Z",
+      "checked_at": "2026-12-19T21:58:54.250Z",
       "error": "HTTP 429"
     },
     "list-da20-n154": {
@@ -30386,7 +30633,7 @@
     },
     "list-da20-n162": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:31.896Z",
+      "checked_at": "2026-12-19T21:58:56.272Z",
       "error": "HTTP 429"
     },
     "list-da20-n163": {
@@ -30416,7 +30663,7 @@
     },
     "list-da20-n168": {
       "timestamp": null,
-      "checked_at": "2026-12-18T22:42:37.977Z",
+      "checked_at": "2026-12-19T21:59:02.338Z",
       "error": "HTTP 429"
     },
     "list-da20-n169": {
@@ -30435,9 +30682,9 @@
       "cards": 20
     },
     "list-da20-n172": {
-      "timestamp": "20260216173032",
-      "checked_at": "2026-11-01T18:37:36.137Z",
-      "cards": 20
+      "timestamp": null,
+      "checked_at": "2026-12-19T21:58:48.181Z",
+      "error": "HTTP 429"
     },
     "list-da20-n173": {
       "timestamp": "20260512211437",
