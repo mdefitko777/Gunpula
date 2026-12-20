@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
-  "generated_at": "2026-12-19T22:02:20.155Z",
+  "updated_at": "2026-12-20",
+  "generated_at": "2026-12-20T22:20:56.628Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,314 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-19T22:02:07.506Z",
+    "generated_at": "2026-12-20T22:20:38.152Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-20",
+      "generated_at": "2026-12-20T22:20:56.628Z",
+      "total_before": 42507,
+      "total_after": 42510,
+      "added_count": 3,
+      "changed_count": 2,
+      "removed_count": 1,
+      "watched_count": 0,
+      "merged_count": 0,
+      "backfilled_count": 1,
+      "renamed_count": 0,
+      "premium_bandai_count": 0,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "lego": 2,
+        "pokemon": 2,
+        "gundam": 1
+      },
+      "reason_counts": {
+        "new": 3,
+        "series": 1,
+        "image": 1,
+        "removed": 1
+      },
+      "interest_tags": [
+        "lego",
+        "pokemon",
+        "gundam"
+      ],
+      "watch_tags": [],
+      "added": [
+        {
+          "kit_id": "lego-71054-15",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_MINIFIG",
+          "subline": "Series 30 Minifigures",
+          "series_key": "lego_collectible_minifigures",
+          "series_labels": {
+            "zh": "人仔抽抽乐",
+            "en": "Collectible Minifigures",
+            "ja": "Collectible Minifigures",
+            "ko": "미니피규어 시리즈"
+          },
+          "names": {
+            "ja": "Series 30 - Tower Box",
+            "zh": "Series 30 - Tower Box",
+            "ko": "Series 30 - Tower Box",
+            "en": "Series 30 - Tower Box"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/71054-15/"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329349374",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "541 ぬいぐるみ ポケモン fit クルマユ",
+            "zh": "541 毛绒玩偶 宝可梦 fit 宝包茧",
+            "ko": "541 ぬいぐるみ 포켓몬 fit クルマユ",
+            "en": "541 ぬいぐるみ Pokémon fit クルマユ"
+          },
+          "release_date": null,
+          "price_jpy": 1540,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329349374.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4905330034212",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ぬいぐるみ（S） サンダース",
+            "zh": "毛绒玩偶(S) 雷伊布",
+            "ko": "ぬいぐるみ（S） サンダース",
+            "en": "ぬいぐるみ (S) サンダース"
+          },
+          "release_date": null,
+          "price_jpy": 2640,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4905330034212.html"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "lego-9781837252770-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Activity Books with LEGO Parts",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Minecraft: Mob House Mission: Search & Find Sticker Activity",
+            "zh": "Minecraft: Mob House Mission: Search & Find Sticker Activity",
+            "ko": "Minecraft: Mob House Mission: Search & Find Sticker Activity",
+            "en": "Minecraft: Mob House Mission: Search & Find Sticker Activity"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9781837252770-1/"
+          ]
+        },
+        {
+          "kit_id": "tamashii-15098",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂 ver. A.N.I.M.E.",
+          "series_key": "uc_first",
+          "series_labels": {
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
+          },
+          "names": {
+            "ja": "RGM-79SC ジム・スナイパーカスタム （ジャブロー防衛隊仕様） ver. A.N.I.M.E.",
+            "zh": "RGM-79SC 吉姆狙击特装型 (贾布罗防卫队样式) ver. A.N.I.M.E.",
+            "ko": "RGM-79SC 짐 스나이퍼 커스텀 (자브로 방위대 사양) ver. A.N.I.M.E.",
+            "en": "RGM-79SC GM スナイパーカスタム (ジャブロー防衛隊Type) ver. A.N.I.M.E."
+          },
+          "release_date": "2025-01",
+          "price_jpy": 8800,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15098/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        }
+      ],
+      "removed": [
+        {
+          "kit_id": "lego-53599-1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Stationery and Office Supplies",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Botanicals Stationery Box Set",
+            "zh": "Botanicals Stationery Box 套装",
+            "ko": "Botanicals Stationery Box 세트",
+            "en": "Botanicals Stationery Box Set"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/53599-1/"
+          ]
+        }
+      ],
+      "watched": [],
+      "merged": [],
+      "backfilled": [
+        {
+          "kit_id": "lego-5009559-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Stationery and Office Supplies",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Botanicals Stationery Box Set",
+            "zh": "Botanicals Stationery Box 套装",
+            "ko": "Botanicals Stationery Box 세트",
+            "en": "Botanicals Stationery Box Set"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5009559-1/"
+          ]
+        }
+      ],
+      "renamed": []
+    },
     {
       "date": "2026-12-19",
       "generated_at": "2026-12-19T22:02:20.155Z",
@@ -326,12 +629,12 @@
           "franchise": "gundam",
           "grade_code": "ROBOT_SPIRITS",
           "subline": "ROBOT魂 ver. A.N.I.M.E.",
-          "series_key": "zeta",
+          "series_key": "uc_first",
           "series_labels": {
-            "zh": "Z",
-            "en": "Z",
-            "ja": "Z",
-            "ko": "Z"
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
           },
           "names": {
             "ja": "RGM-79SC ジム・スナイパーカスタム （ジャブロー防衛隊仕様） ver. A.N.I.M.E.",
@@ -54359,12 +54662,12 @@
           "franchise": "gundam",
           "grade_code": "ROBOT_SPIRITS",
           "subline": "ROBOT魂 ver. A.N.I.M.E.",
-          "series_key": "zeta",
+          "series_key": "uc_first",
           "series_labels": {
-            "zh": "Z",
-            "en": "Z",
-            "ja": "Z",
-            "ko": "Z"
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
           },
           "names": {
             "ja": "RGM-79SC ジム・スナイパーカスタム （ジャブロー防衛隊仕様） ver. A.N.I.M.E.",
@@ -55674,12 +55977,12 @@
           "franchise": "gundam",
           "grade_code": "ROBOT_SPIRITS",
           "subline": "ROBOT魂 ver. A.N.I.M.E.",
-          "series_key": "zeta",
+          "series_key": "uc_first",
           "series_labels": {
-            "zh": "Z",
-            "en": "Z",
-            "ja": "Z",
-            "ko": "Z"
+            "zh": "初代",
+            "en": "0079",
+            "ja": "初代",
+            "ko": "초대"
           },
           "names": {
             "ja": "RGM-79SC ジム・スナイパーカスタム （ジャブロー防衛隊仕様） ver. A.N.I.M.E.",
@@ -271583,1252 +271886,6 @@
         }
       ],
       "renamed_count": 1
-    },
-    {
-      "date": "2026-09-11",
-      "generated_at": "2026-09-10T21:24:56.739Z",
-      "total_before": 8336,
-      "total_after": 8364,
-      "added_count": 26,
-      "changed_count": 3,
-      "removed_count": 0,
-      "watched_count": 1,
-      "premium_bandai_count": 8,
-      "bbx_count": 0,
-      "franchise_counts": {
-        "pokemon": 16,
-        "fate": 1,
-        "gundam": 12
-      },
-      "reason_counts": {
-        "new": 26,
-        "release": 1,
-        "image": 2
-      },
-      "interest_tags": [
-        "pokemon",
-        "fate",
-        "gundam",
-        "premium_bandai",
-        "seed"
-      ],
-      "watch_tags": [
-        "seed"
-      ],
-      "added": [
-        {
-          "kit_id": "pbandai-wb-1000134667",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "【開催記念商品】METAL BUILD ストライクガンダム ※会場受け取り",
-            "zh": "【開催記念商品】METAL BUILD 强袭高达 ※会場受け取り",
-            "ko": "【開催記念商品】METAL BUILD 스트라이크건담 ※会場受け取り",
-            "en": "[開催記念商品]METAL BUILD Strike Gundam ※会場受け取り"
-          },
-          "release_date": null,
-          "price_jpy": 16000,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000134667/"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16129",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂（Ka signature）",
-          "series_key": "zz",
-          "series_labels": {
-            "zh": "ZZ",
-            "en": "ZZ",
-            "ja": "ZZ",
-            "ko": "ZZ"
-          },
-          "names": {
-            "ja": "強化型ZZガンダム",
-            "zh": "强化型ZZ高达",
-            "ko": "강화형 ZZ건담",
-            "en": "強化型ZZ Gundam"
-          },
-          "release_date": "2027-04",
-          "price_jpy": 26400,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16129/",
-            "https://tamashiiweb.com/item_brand/mrs_ka_signature/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16130",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "METAL_ROBOT",
-          "subline": "METAL ROBOT魂",
-          "series_key": "x",
-          "series_labels": {
-            "zh": "X",
-            "en": "X",
-            "ja": "X",
-            "ko": "X"
-          },
-          "names": {
-            "ja": "【抽選販売】ガンダムダブルエックス【2次：2027年3月発送分】",
-            "zh": "【抽选贩售】高达ダブルエックス【第二批：2027年3月发货批次】",
-            "ko": "【추첨 판매】건담ダブルエックス【2차：2027年3月배송분】",
-            "en": "[Lottery Sale] Gundamダブルエックス[Second：2027年3月Shipping Batch]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 24200,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16130/",
-            "https://tamashiiweb.com/item_brand/metal_robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "tamashii-16068",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "ROBOT_SPIRITS",
-          "subline": "ROBOT魂（Ka signature）",
-          "series_key": "zz",
-          "series_labels": {
-            "zh": "ZZ",
-            "en": "ZZ",
-            "ja": "ZZ",
-            "ko": "ZZ"
-          },
-          "names": {
-            "ja": "ゲーマルク [Re:Coordinate]",
-            "zh": "盖马克 [Re:Coordinate]",
-            "ko": "게마르크 [Re:Coordinate]",
-            "en": "ゲーマルク [Re:Coordinate]"
-          },
-          "release_date": "2027-02",
-          "price_jpy": 17600,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16068/",
-            "https://tamashiiweb.com/item_brand/ka_signature/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000253035",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "uc_first",
-          "series_labels": {
-            "zh": "初代",
-            "en": "0079",
-            "ja": "初代",
-            "ko": "초대"
-          },
-          "names": {
-            "ja": "G.M.G. COLLECTION 17 機動戦士ガンダム 地球連邦軍 セイラ・マス 制服Ver.",
-            "zh": "G.M.G. COLLECTION 17 机动战士高达 地球联邦军 塞拉·马斯 制服Ver.",
-            "ko": "G.M.G. COLLECTION 17 기동전사 건담 지구연방군 세이라 마스 제복 Ver.",
-            "en": "G.M.G. COLLECTION 17 Mobile Suit Gundam 地球連邦軍 セイラ マス 制服Ver."
-          },
-          "release_date": "2026-12",
-          "price_jpy": 3850,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000253035/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-2846955",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター めちゃもふぐっと カラーセレクションぬいぐるみ brown～ディグダ～",
-            "zh": "宝可梦 超蓬松 色彩精选毛绒玩偶 brown~地鼠~",
-            "ko": "포켓몬스터 메챠모후굿토 컬러 셀렉션 봉제인형 brown~디그다~",
-            "en": "ポケットモンスター めちゃもふぐっと カラーセレクションぬいぐるみ brown - ディグダ -"
-          },
-          "release_date": "2026-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2846955/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-2837884",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター めちゃもふぐっとぬいぐるみ～メタモン～びっくりver.",
-            "zh": "宝可梦 超蓬松毛绒玩偶~百变怪~吃惊ver.",
-            "ko": "포켓몬스터 메챠모후굿토 봉제인형~메타몽~깜짝 놀란 ver.",
-            "en": "ポケットモンスター めちゃもふぐっとぬいぐるみ - メタモン - びっくりver."
-          },
-          "release_date": "2026-10",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2837884/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000254575",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "crossbone",
-          "series_labels": {
-            "zh": "海盗",
-            "en": "Crossbone",
-            "ja": "クロスボーン",
-            "ko": "크로스본"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムF91 クロスボーン・バンガード Tシャツ",
-            "zh": "机动战士高达F91 海盗先锋 T恤",
-            "ko": "기동전사 건담 F91 크로스본 뱅가드 티셔츠",
-            "en": "Mobile Suit Gundam F91 Crossbone バンガード Tシャツ"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 4400,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000254575/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000254577",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "crossbone",
-          "series_labels": {
-            "zh": "海盗",
-            "en": "Crossbone",
-            "ja": "クロスボーン",
-            "ko": "크로스본"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムF91 クロスボーン・バンガード バスタオル",
-            "zh": "机动战士高达F91 海盗先锋 浴巾",
-            "ko": "기동전사 건담 F91 크로스본 뱅가드 목욕 타월",
-            "en": "Mobile Suit Gundam F91 Crossbone バンガード バスタオル"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 4620,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000254577/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000254578",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "crossbone",
-          "series_labels": {
-            "zh": "海盗",
-            "en": "Crossbone",
-            "ja": "クロスボーン",
-            "ko": "크로스본"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムF91 クロスボーン・バンガード マグカップ",
-            "zh": "机动战士高达F91 海盗先锋 马克杯",
-            "ko": "기동전사 건담 F91 크로스본 뱅가드 머그컵",
-            "en": "Mobile Suit Gundam F91 Crossbone バンガード マグカップ"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 2530,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000254578/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000254576",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "crossbone",
-          "series_labels": {
-            "zh": "海盗",
-            "en": "Crossbone",
-            "ja": "クロスボーン",
-            "ko": "크로스본"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムF91 クロスボーン・バンガード リバーシブルトートバッグ",
-            "zh": "机动战士高达F91 海盗先锋 双面托特包",
-            "ko": "기동전사 건담 F91 크로스본 뱅가드 리버시블 토트백",
-            "en": "Mobile Suit Gundam F91 Crossbone バンガード リバーシブルトートバッグ"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 4400,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000254576/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000136617",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "option",
-          "series_labels": {
-            "zh": "配件",
-            "en": "Option",
-            "ja": "オプション",
-            "ko": "옵션"
-          },
-          "names": {
-            "ja": "METAL BUILD カレトヴルッフ オプションセット【2次：2020年4月発送】",
-            "zh": "METAL BUILD カレトヴルッフ 选配套装【第二批：2020年4月発送】",
-            "ko": "METAL BUILD カレトヴルッフ 옵션 세트【2차：2020年4月発送】",
-            "en": "METAL BUILD カレトヴルッフ Option Set [Second：2020年4月発送]"
-          },
-          "release_date": "2020-04",
-          "price_jpy": 4950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000136617/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000083472",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "zz",
-          "series_labels": {
-            "zh": "ZZ",
-            "en": "ZZ",
-            "ja": "ZZ",
-            "ko": "ZZ"
-          },
-          "names": {
-            "ja": "HGUC 1 / 144 リバウ",
-            "zh": "HGUC 1 / 144 リバウ",
-            "ko": "HGUC 1 / 144 リバウ",
-            "en": "HGUC 1 / 144 リバウ"
-          },
-          "release_date": "2013-12",
-          "price_jpy": 2520,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000083472/"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329340616",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "172 ぬいぐるみ Pok&eacute;mon fit ピチュー",
-            "zh": "172 毛绒玩偶 宝可梦 fit 皮丘",
-            "ko": "172 봉제인형 Pokémon fit 피츄",
-            "en": "172 ぬいぐるみ Pok&eacute;mon fit ピチュー"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329340616.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329341255",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "479 ぬいぐるみ Pok&eacute;mon fit ロトム (スピンロトム)",
-            "zh": "479 毛绒玩偶 宝可梦 fit 洛托姆 (旋转洛托姆)",
-            "ko": "479 봉제인형 Pokémon fit 로토무 (스핀로토무)",
-            "en": "479 ぬいぐるみ Pok&eacute;mon fit ロトム (スピンロトム)"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329341255.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329349138",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "496 ぬいぐるみ Pok&eacute;mon fit ジャノビー",
-            "zh": "496 毛绒玩偶 宝可梦 fit 青藤蛇",
-            "ko": "496 봉제인형 Pokémon fit 샤비",
-            "en": "496 ぬいぐるみ Pok&eacute;mon fit ジャノビー"
-          },
-          "release_date": null,
-          "price_jpy": 1540,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329349138.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329350240",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "618 ぬいぐるみ Pok&eacute;mon fit マッギョ",
-            "zh": "618 毛绒玩偶 宝可梦 fit 泥巴鱼",
-            "ko": "618 봉제인형 Pokémon fit 메더",
-            "en": "618 ぬいぐるみ Pok&eacute;mon fit マッギョ"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329350240.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329413433",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "724 ぬいぐるみ Pok&eacute;mon fit ジュナイパー",
-            "zh": "724 毛绒玩偶 宝可梦 fit 狙射树枭",
-            "ko": "724 봉제인형 Pokémon fit 모크나이퍼",
-            "en": "724 ぬいぐるみ Pok&eacute;mon fit ジュナイパー"
-          },
-          "release_date": null,
-          "price_jpy": 1980,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329413433.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329420943",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "778 ぬいぐるみ Pok&eacute;mon fit ミミッキュ(ばけたすがた)",
-            "zh": "778 毛绒玩偶 宝可梦 fit 谜拟丘(化形的样子)",
-            "ko": "778 봉제인형 Pokémon fit 따라큐(둔갑한 모습)",
-            "en": "778 ぬいぐるみ Pok&eacute;mon fit ミミッキュ(ばけたすがた)"
-          },
-          "release_date": null,
-          "price_jpy": 1430,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329420943.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329420950",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "778 ぬいぐるみ Pok&eacute;mon fit ミミッキュ(ばれたすがた)",
-            "zh": "778 毛绒玩偶 宝可梦 fit 谜拟丘(现形的样子)",
-            "ko": "778 봉제인형 Pokémon fit 따라큐(들킨 모습)",
-            "en": "778 ぬいぐるみ Pok&eacute;mon fit ミミッキュ(ばれたすがた)"
-          },
-          "release_date": null,
-          "price_jpy": 1430,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329420950.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329427973",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "795 ぬいぐるみ ポケモン fit フェローチェ",
-            "zh": "795 毛绒玩偶 宝可梦 fit 费洛美螂",
-            "ko": "795 봉제인형 Pokémon fit 페로코체",
-            "en": "795 ぬいぐるみ Pokémon fit フェローチェ"
-          },
-          "release_date": null,
-          "price_jpy": 2420,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329427973.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329439136",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ぬいぐるみ Pok&eacute;mon Magic Hour Illusion! ゾロアーク",
-            "zh": "毛绒玩偶 Pokémon Magic Hour Illusion! 索罗亚克",
-            "ko": "봉제인형 Pokémon Magic Hour Illusion! 조로아크",
-            "en": "ぬいぐるみ Pok&eacute;mon Magic Hour Illusion! ゾロアーク"
-          },
-          "release_date": null,
-          "price_jpy": 5500,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329439136.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329439129",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ぬいぐるみ Pok&eacute;mon Magic Hour Illusion! ピカチュウ",
-            "zh": "毛绒玩偶 Pokémon Magic Hour Illusion! 皮卡丘",
-            "ko": "봉제인형 Pokémon Magic Hour Illusion! 피카츄",
-            "en": "ぬいぐるみ Pok&eacute;mon Magic Hour Illusion! ピカチュウ"
-          },
-          "release_date": null,
-          "price_jpy": 3960,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329439129.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329388618",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ぬいぐるみ ヒラヒナ",
-            "zh": "毛绒玩偶 飘飘雏",
-            "ko": "봉제인형 하느라기",
-            "en": "ぬいぐるみ ヒラヒナ"
-          },
-          "release_date": null,
-          "price_jpy": 2200,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329388618.html"
-          ]
-        },
-        {
-          "kit_id": "hobbysearch-fate-11336829",
-          "change_type": "added",
-          "franchise": "fate",
-          "grade_code": "NENDOROID",
-          "subline": "ホビーサーチ",
-          "series_key": "fate_fgo",
-          "series_labels": {
-            "zh": "FGO",
-            "en": "FGO",
-            "ja": "FGO",
-            "ko": "FGO"
-          },
-          "names": {
-            "ja": "ねんどろいどどーる アヴェンジャー / ジャンヌ・ダルク〔オルタ〕新宿Ver.",
-            "zh": "粘土人Doll Avenger / 贞德〔Alter〕新宿Ver. (手办)",
-            "ko": "넨도로이드 돌 어벤저 / 잔 다르크(얼터) 신주쿠 Ver.",
-            "en": "ねんどろいどどーる アヴェンジャー / ジャンヌ ダルク〔オルタ〕新宿Ver."
-          },
-          "release_date": null,
-          "price_jpy": 8721,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "fate"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "hobby_search_fate_jp"
-          ],
-          "source_urls": [
-            "https://www.1999.co.jp/11336829"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329418667",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "肩のせぬいぐるみ ピカチュウ",
-            "zh": "肩上毛绒玩偶 皮卡丘",
-            "ko": "어깨에 올리는 봉제인형 피카츄",
-            "en": "肩のせぬいぐるみ ピカチュウ"
-          },
-          "release_date": null,
-          "price_jpy": 2200,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329418667.html"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "tamashii-16127",
-          "change_type": "changed",
-          "franchise": "gundam",
-          "grade_code": "ROBOT_SPIRITS",
-          "subline": "ROBOT魂 ver. A.N.I.M.E.",
-          "series_key": "uc_first",
-          "series_labels": {
-            "zh": "初代",
-            "en": "0079",
-            "ja": "初代",
-            "ko": "초대"
-          },
-          "names": {
-            "ja": "MSM-10 ゾック ver. A.N.I.M.E.",
-            "zh": "MSM-10 佐克 ver. A.N.I.M.E.",
-            "ko": "MSM-10 족크 ver. A.N.I.M.E.",
-            "en": "MSM-10 ゾック ver. A.N.I.M.E."
-          },
-          "release_date": "2027-03",
-          "price_jpy": 15400,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "tamashii_web_jp"
-          ],
-          "source_urls": [
-            "https://tamashiiweb.com/item/16127/",
-            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
-          ]
-        },
-        {
-          "kit_id": "banpresto-2839440",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター SOFVIMATES～ミュウツー～",
-            "zh": "宝可梦 SOFVIMATES~超梦~",
-            "ko": "포켓몬스터 SOFVIMATES~뮤츠~",
-            "en": "ポケットモンスター SOFVIMATES - ミュウツー -"
-          },
-          "release_date": "2026-09-29",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "release"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2839440/"
-          ]
-        },
-        {
-          "kit_id": "pokepla-01-5497",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon PLAMO COLLECTION SELECT SERIES",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション 57 セレクトシリーズ ソウブレイズ",
-            "zh": "宝可梦拼装模型收藏 57 精选系列 苍炎刃鬼",
-            "ko": "포켓몬 프라모 컬렉션 57 셀렉트 시리즈 파라블레이즈",
-            "en": "Pokémon PLAMO COLLECTION 57 SELECT SERIES Ceruledge"
-          },
-          "release_date": null,
-          "price_jpy": 1700,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5497/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [
-        {
-          "kit_id": "pbandai-wb-1000134667",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "【開催記念商品】METAL BUILD ストライクガンダム ※会場受け取り",
-            "zh": "【開催記念商品】METAL BUILD 强袭高达 ※会場受け取り",
-            "ko": "【開催記念商品】METAL BUILD 스트라이크건담 ※会場受け取り",
-            "en": "[開催記念商品]METAL BUILD Strike Gundam ※会場受け取り"
-          },
-          "release_date": null,
-          "price_jpy": 16000,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000134667/"
-          ]
-        }
-      ],
-      "renamed": [
-        {
-          "kit_id": "pokemon-center-4521329339221",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "418 ぬいぐるみ Pok&eacute;mon fit ブイゼル",
-            "zh": "418 毛绒玩偶 宝可梦 fit 泳圈鼬",
-            "ko": "418 봉제인형 Pokémon fit 브이젤",
-            "en": "418 ぬいぐるみ Pok&eacute;mon fit ブイゼル"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329339221.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329350295",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "623 ぬいぐるみ Pok&eacute;mon fit ゴルーグ",
-            "zh": "623 毛绒玩偶 宝可梦 fit 泥偶巨人",
-            "ko": "623 봉제인형 Pokémon fit 골루그",
-            "en": "623 ぬいぐるみ Pok&eacute;mon fit ゴルーグ"
-          },
-          "release_date": null,
-          "price_jpy": 1540,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329350295.html"
-          ]
-        }
-      ],
-      "renamed_count": 2
     }
   ]
 }

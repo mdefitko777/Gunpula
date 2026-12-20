@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "scope": "Individual model kit and official collectible catalog imported from Japanese official BANDAI SPIRITS, Bandai Candy, Bandai Gashapon, Bandai Hobby, Tamashii Web, Kotobukiya, and Takara Tomy sources. Covers Gundam, Armored Core, Pokemon, and BEYBLADE X records. Records are needs_review until field-level human checks are complete.",
   "kits": [
     {
@@ -270665,7 +270665,7 @@
         "https://tamashiiweb.com/storage/images/products/imported/item_0000015098_9xHi3Lmp_12.jpg"
       ],
       "universe": "UC",
-      "work_title": "Z",
+      "work_title": "0079",
       "release_date": "2025-01",
       "price_jpy": 8800,
       "is_limited": true,
@@ -270708,13 +270708,13 @@
         "ko": "RGM-79SC 짐 스나이퍼 커스텀 (자브로 방위대 사양) ver. A.N.I.M.E."
       },
       "series": {
-        "key": "zeta",
-        "sort": 110,
+        "key": "uc_first",
+        "sort": 100,
         "labels": {
-          "zh": "Z",
-          "en": "Z",
-          "ja": "Z",
-          "ko": "Z"
+          "zh": "初代",
+          "en": "0079",
+          "ja": "初代",
+          "ko": "초대"
         }
       },
       "search_zh": [
@@ -749350,6 +749350,58 @@
       }
     },
     {
+      "kit_id": "lego-71054-15",
+      "franchise": "lego",
+      "grade_code": "LEGO_MINIFIG",
+      "subline": "Series 30 Minifigures",
+      "number": "71054-15",
+      "scale": "non-scale",
+      "images": {
+        "box_art_url": "https://cdn.rebrickable.com/media/sets/71054-15/185735.jpg",
+        "box_art_source_id": "rebrickable_lego"
+      },
+      "universe": "LEGO",
+      "work_title": "Collectible Minifigures",
+      "release_date": "2027",
+      "price_jpy": null,
+      "is_limited": false,
+      "data_status": "verified",
+      "source_urls": [
+        "https://rebrickable.com/sets/71054-15/"
+      ],
+      "source_refs": [
+        {
+          "source_id": "rebrickable_lego",
+          "url": "https://rebrickable.com/sets/71054-15/",
+          "fields": [
+            "names",
+            "images",
+            "release_date"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "tags": [
+        "lego"
+      ],
+      "names": {
+        "ja": "Series 30 - Tower Box",
+        "en": "Series 30 - Tower Box",
+        "zh": "Series 30 - Tower Box",
+        "ko": "Series 30 - Tower Box"
+      },
+      "series": {
+        "key": "lego_collectible_minifigures",
+        "sort": 600,
+        "labels": {
+          "zh": "人仔抽抽乐",
+          "en": "Collectible Minifigures",
+          "ja": "Collectible Minifigures",
+          "ko": "미니피규어 시리즈"
+        }
+      }
+    },
+    {
       "kit_id": "lego-71054-2",
       "franchise": "lego",
       "grade_code": "LEGO_MINIFIG",
@@ -754142,7 +754194,7 @@
       "number": "9781837252770",
       "scale": "non-scale",
       "images": {
-        "box_art_url": "https://cdn.rebrickable.com/media/sets/9781837252770-1/185713.jpg",
+        "box_art_url": "https://cdn.rebrickable.com/media/sets/9781837252770-1/185588.jpg",
         "box_art_source_id": "rebrickable_lego"
       },
       "universe": "LEGO",
@@ -786988,12 +787040,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Year of the Goat",
-        "en": "Year of the Goat",
-        "zh": "Year of the Goat",
-        "ko": "Year of the Goat"
-      },
       "series": {
         "key": "lego_seasonal",
         "sort": 600,
@@ -787003,6 +787049,12 @@
           "ja": "Seasonal",
           "ko": "시즌"
         }
+      },
+      "names": {
+        "ja": "Year of the Goat",
+        "en": "Year of the Goat",
+        "zh": "Year of the Goat",
+        "ko": "Year of the Goat"
       }
     },
     {
@@ -787196,12 +787248,6 @@
       "tags": [
         "lego"
       ],
-      "names": {
-        "ja": "Minifigure Shaped Cushion",
-        "en": "Minifigure Shaped Cushion",
-        "zh": "Minifigure Shaped Cushion",
-        "ko": "Minifigure Shaped Cushion"
-      },
       "series": {
         "key": "lego_gear",
         "sort": 600,
@@ -787211,6 +787257,12 @@
           "ja": "Gear",
           "ko": "굿즈"
         }
+      },
+      "names": {
+        "ja": "Minifigure Shaped Cushion",
+        "en": "Minifigure Shaped Cushion",
+        "zh": "Minifigure Shaped Cushion",
+        "ko": "Minifigure Shaped Cushion"
       }
     },
     {
@@ -840584,12 +840636,6 @@
         "lego",
         "pieces:14"
       ],
-      "names": {
-        "ja": "Hero with Zombie and Slime",
-        "en": "Hero with Zombie and Slime",
-        "zh": "Hero with Zombie and Slime",
-        "ko": "Hero with Zombie and Slime"
-      },
       "series": {
         "key": "lego_minecraft",
         "sort": 600,
@@ -840599,6 +840645,12 @@
           "ja": "Minecraft",
           "ko": "마인크래프트"
         }
+      },
+      "names": {
+        "ja": "Hero with Zombie and Slime",
+        "en": "Hero with Zombie and Slime",
+        "zh": "Hero with Zombie and Slime",
+        "ko": "Hero with Zombie and Slime"
       }
     },
     {
@@ -840796,12 +840848,6 @@
         "lego",
         "pieces:16"
       ],
-      "names": {
-        "ja": "Raptor with Nest",
-        "en": "Raptor with Nest",
-        "zh": "Raptor with Nest",
-        "ko": "Raptor with Nest"
-      },
       "series": {
         "key": "lego_jurassic_world",
         "sort": 600,
@@ -840811,6 +840857,12 @@
           "ja": "Jurassic World",
           "ko": "쥬라기 월드"
         }
+      },
+      "names": {
+        "ja": "Raptor with Nest",
+        "en": "Raptor with Nest",
+        "zh": "Raptor with Nest",
+        "ko": "Raptor with Nest"
       }
     },
     {
@@ -877050,6 +877102,58 @@
       }
     },
     {
+      "kit_id": "lego-5009559-1",
+      "franchise": "lego",
+      "grade_code": "LEGO_GEAR",
+      "subline": "Stationery and Office Supplies",
+      "number": "5009559",
+      "scale": "non-scale",
+      "images": {
+        "box_art_url": "https://cdn.rebrickable.com/media/sets/5009559-1/154421.jpg",
+        "box_art_source_id": "rebrickable_lego"
+      },
+      "universe": "LEGO",
+      "work_title": "Gear",
+      "release_date": "2025",
+      "price_jpy": null,
+      "is_limited": false,
+      "data_status": "verified",
+      "source_urls": [
+        "https://rebrickable.com/sets/5009559-1/"
+      ],
+      "source_refs": [
+        {
+          "source_id": "rebrickable_lego",
+          "url": "https://rebrickable.com/sets/5009559-1/",
+          "fields": [
+            "names",
+            "images",
+            "release_date"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "tags": [
+        "lego"
+      ],
+      "names": {
+        "ja": "Botanicals Stationery Box Set",
+        "en": "Botanicals Stationery Box Set",
+        "zh": "Botanicals Stationery Box 套装",
+        "ko": "Botanicals Stationery Box 세트"
+      },
+      "series": {
+        "key": "lego_gear",
+        "sort": 600,
+        "labels": {
+          "zh": "周边",
+          "en": "Gear",
+          "ja": "Gear",
+          "ko": "굿즈"
+        }
+      }
+    },
+    {
       "kit_id": "lego-5009561-1",
       "franchise": "lego",
       "grade_code": "LEGO_GEAR",
@@ -883624,58 +883728,6 @@
         "en": "Botanicals Combination Lock Diary",
         "zh": "Botanicals Combination Lock Diary",
         "ko": "Botanicals Combination Lock Diary"
-      }
-    },
-    {
-      "kit_id": "lego-53599-1",
-      "franchise": "lego",
-      "grade_code": "LEGO_GEAR",
-      "subline": "Stationery and Office Supplies",
-      "number": "53599",
-      "scale": "non-scale",
-      "images": {
-        "box_art_url": "https://cdn.rebrickable.com/media/sets/53599-1/154421.jpg",
-        "box_art_source_id": "rebrickable_lego"
-      },
-      "universe": "LEGO",
-      "work_title": "Gear",
-      "release_date": "2025",
-      "price_jpy": null,
-      "is_limited": false,
-      "data_status": "verified",
-      "source_urls": [
-        "https://rebrickable.com/sets/53599-1/"
-      ],
-      "source_refs": [
-        {
-          "source_id": "rebrickable_lego",
-          "url": "https://rebrickable.com/sets/53599-1/",
-          "fields": [
-            "names",
-            "images",
-            "release_date"
-          ],
-          "confidence": "high"
-        }
-      ],
-      "tags": [
-        "lego"
-      ],
-      "series": {
-        "key": "lego_gear",
-        "sort": 600,
-        "labels": {
-          "zh": "周边",
-          "en": "Gear",
-          "ja": "Gear",
-          "ko": "굿즈"
-        }
-      },
-      "names": {
-        "ja": "Botanicals Stationery Box Set",
-        "en": "Botanicals Stationery Box Set",
-        "zh": "Botanicals Stationery Box 套装",
-        "ko": "Botanicals Stationery Box 세트"
       }
     },
     {
@@ -2342880,7 +2342932,7 @@
       "jan": "8809314517332",
       "pokemon_store_kr": {
         "sale_start": "2026-09-01",
-        "sold_out": false
+        "sold_out": true
       },
       "names": {
         "ja": "TV 애니메이션 포켓몬스터 OST 앨범",
@@ -2603339,6 +2603391,79 @@
       }
     },
     {
+      "kit_id": "pokemon-center-4521329349374",
+      "franchise": "pokemon",
+      "grade_code": "POKE_PLUSH",
+      "subline": "Pokemon Center Plush",
+      "number": "4521329349374",
+      "scale": "non-scale",
+      "names": {
+        "ja": "541 ぬいぐるみ ポケモン fit クルマユ",
+        "en": "541 ぬいぐるみ Pokémon fit クルマユ",
+        "zh": "541 毛绒玩偶 宝可梦 fit 宝包茧",
+        "ko": "541 ぬいぐるみ 포켓몬 fit クルマユ"
+      },
+      "images": {
+        "box_art_url": "https://www.pokemoncenter-online.com/a/img/item/4521329349374/M/6be926a1ca1cab6d0984bcfdd96d7ad08c09e9d1dca22cc1a5ee6110e52c56c6.jpg",
+        "box_art_source_id": "pokemon_center_jp"
+      },
+      "gallery_image_urls": [
+        "https://www.pokemoncenter-online.com/a/img/item/4521329349374/M/6be926a1ca1cab6d0984bcfdd96d7ad08c09e9d1dca22cc1a5ee6110e52c56c6.jpg"
+      ],
+      "universe": "Pokemon",
+      "work_title": "Pokemon",
+      "release_date": null,
+      "price_jpy": 1540,
+      "is_limited": false,
+      "data_status": "verified",
+      "source_urls": [
+        "https://www.pokemoncenter-online.com/4521329349374.html"
+      ],
+      "source_refs": [
+        {
+          "source_id": "pokemon_center_jp",
+          "url": "https://www.pokemoncenter-online.com/4521329349374.html",
+          "fields": [
+            "names",
+            "price_jpy",
+            "images",
+            "grade_code"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "tags": [
+        "pokemon",
+        "pokemon center",
+        "poke_plush"
+      ],
+      "notes": "Imported from Pokemon Center Online Japan category page.",
+      "series": {
+        "key": "pokemon",
+        "sort": 400,
+        "labels": {
+          "zh": "宝可梦",
+          "en": "Pokemon",
+          "ja": "ポケモン",
+          "ko": "포켓몬"
+        }
+      },
+      "search_zh": [
+        "毛绒公仔",
+        "公仔",
+        "布偶",
+        "娃娃",
+        "毛绒玩具",
+        "神奇宝贝",
+        "口袋妖怪",
+        "精灵宝可梦",
+        "宠物小精灵",
+        "寶可夢",
+        "Pokemon",
+        "寶包繭"
+      ]
+    },
+    {
       "kit_id": "pokemon-center-4521329349442",
       "franchise": "pokemon",
       "grade_code": "POKE_PLUSH",
@@ -2618357,12 +2618482,6 @@
       "subline": "Pokemon Center Plush",
       "number": "4521329437019",
       "scale": "non-scale",
-      "names": {
-        "ja": "カラビナ付きマスコット ヒトカゲ",
-        "en": "カラビナ付きマスコット ヒトカゲ",
-        "zh": "带登山扣挂件 小火龙",
-        "ko": "カラビナ付きマスコット ヒトカゲ"
-      },
       "images": {
         "box_art_url": "https://www.pokemoncenter-online.com/a/img/item/4521329437019/M/3cee964b9206a2b73684667168d373f9fd6bb6fd24f3202fc826e498b9b9351e.jpg",
         "box_art_source_id": "pokemon_center_jp"
@@ -2618415,7 +2618534,13 @@
         "毛绒挂件",
         "挂饰",
         "吉祥物挂件"
-      ]
+      ],
+      "names": {
+        "ja": "カラビナ付きマスコット ヒトカゲ",
+        "en": "カラビナ付きマスコット ヒトカゲ",
+        "zh": "带登山扣挂件 小火龙",
+        "ko": "カラビナ付きマスコット ヒトカゲ"
+      }
     },
     {
       "kit_id": "pokemon-center-4521329437033",
@@ -2626446,12 +2626571,6 @@
       "subline": "モンコレ",
       "number": "4904810996330",
       "scale": "non-scale",
-      "names": {
-        "ja": "モンコレ ポカブ",
-        "en": "モンコレ ポカブ",
-        "zh": "宝可梦 Moncolle 小手办 暖暖猪",
-        "ko": "モンコレ ポカブ"
-      },
       "images": {
         "box_art_url": "./assets/catalog/pokemon/pokemon-center-4904810996330-01-104c89b8d7.jpg",
         "box_art_source_id": "pokemon_center_jp",
@@ -2626506,7 +2626625,13 @@
         "Tomy 小人偶",
         "合金小人",
         "暖暖豬"
-      ]
+      ],
+      "names": {
+        "ja": "モンコレ ポカブ",
+        "en": "モンコレ ポカブ",
+        "zh": "宝可梦 Moncolle 小手办 暖暖猪",
+        "ko": "モンコレ ポカブ"
+      }
     },
     {
       "kit_id": "pokemon-center-4904810996590",
@@ -2626648,6 +2626773,74 @@
         "zh": "毛绒玩偶(S) 鲤鱼王",
         "ko": "ぬいぐるみ(S) コイキング"
       }
+    },
+    {
+      "kit_id": "pokemon-center-4905330034212",
+      "franchise": "pokemon",
+      "grade_code": "POKE_PLUSH",
+      "subline": "Pokemon Center Plush",
+      "number": "4905330034212",
+      "scale": "non-scale",
+      "names": {
+        "ja": "ぬいぐるみ（S） サンダース",
+        "en": "ぬいぐるみ (S) サンダース",
+        "zh": "毛绒玩偶(S) 雷伊布",
+        "ko": "ぬいぐるみ（S） サンダース"
+      },
+      "images": {
+        "box_art_url": "https://www.pokemoncenter-online.com/a/img/item/4905330034212/M/06b4021578c1185f7c23506be15444c679de5bafdb4acf67c01a9bf55cf81657.jpg",
+        "box_art_source_id": "pokemon_center_jp"
+      },
+      "gallery_image_urls": [
+        "https://www.pokemoncenter-online.com/a/img/item/4905330034212/M/06b4021578c1185f7c23506be15444c679de5bafdb4acf67c01a9bf55cf81657.jpg"
+      ],
+      "universe": "Pokemon",
+      "work_title": "Pokemon",
+      "release_date": null,
+      "price_jpy": 2640,
+      "is_limited": false,
+      "data_status": "verified",
+      "source_urls": [
+        "https://www.pokemoncenter-online.com/4905330034212.html"
+      ],
+      "source_refs": [
+        {
+          "source_id": "pokemon_center_jp",
+          "url": "https://www.pokemoncenter-online.com/4905330034212.html",
+          "fields": [
+            "names",
+            "price_jpy",
+            "images",
+            "grade_code"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "tags": [
+        "pokemon",
+        "pokemon center",
+        "poke_plush"
+      ],
+      "notes": "Imported from Pokemon Center Online Japan category page.",
+      "series": {
+        "key": "pokemon",
+        "sort": 400,
+        "labels": {
+          "zh": "宝可梦",
+          "en": "Pokemon",
+          "ja": "ポケモン",
+          "ko": "포켓몬"
+        }
+      },
+      "search_zh": [
+        "毛绒公仔",
+        "公仔",
+        "布偶",
+        "娃娃",
+        "毛绒玩具",
+        "雷精灵",
+        "雷精靈"
+      ]
     },
     {
       "kit_id": "pokemon-center-4905330036292",
