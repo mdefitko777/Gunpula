@@ -1,7 +1,7 @@
 {
   "source": "beyblade.phstudy.org",
   "image_base": "https://beyblade.phstudy.org/images",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "products": [
     {
       "product_id": "BX50",
@@ -679,7 +679,7 @@
       "product_id": "BXG72",
       "base_set_id": "BXG-72",
       "names": {
-        "zh": "BX-00 獨眼怒視 7-55FB 金屬塗層:綠",
+        "zh": "BX-00 獨眼巨人 7-55FB 金屬塗層:碧綠",
         "ko": "BX-00 Cyclops Eye 7-55FB 메탈 코트:그린",
         "en": "BX-00 Glare Cyclops 7-55FB Metallic Coat: Green",
         "ja": "BX-00 サイクロプスアイ7-55FB メタルコート:グリーン"
@@ -688,8 +688,8 @@
       "release_date": "2026.12.23",
       "url": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/bx00-ce.html",
       "youtube": "https://www.youtube.com/watch?v=7KvrsZl33kQ&t=426s",
-      "image": "./assets/bbx/bxg72-92e0c4e4fc.png",
-      "image_remote": "https://beyblade.phstudy.org/images/products/BXG-72/990013_01.png"
+      "image": "./assets/bbx/bxg72-380815524d.png",
+      "image_remote": "https://beyblade.phstudy.org/images/products/BXG-72/051886_01.png"
     },
     {
       "product_id": "BXG76",
@@ -704,8 +704,8 @@
       "release_date": "2026.12.23",
       "url": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/ux00-md.html",
       "youtube": "https://www.youtube.com/watch?v=7KvrsZl33kQ&t=471s",
-      "image": "./assets/bbx/bxg76-9d67c69d58.png",
-      "image_remote": "https://beyblade.phstudy.org/images/products/BXG-76/990014_01.png"
+      "image": "./assets/bbx/bxg76-185ad0aeef.png",
+      "image_remote": "https://beyblade.phstudy.org/images/products/BXG-76/049395_01.png"
     },
     {
       "product_id": "BXG79",
@@ -3819,6 +3819,52 @@
         "bx"
       ],
       "collection_order": 229
+    },
+    {
+      "series_id": "SR-PRD-049395-00",
+      "base_set_id": "BXG-76",
+      "names": {
+        "zh": "BXG-76 隕星龍騎士 3-70J 金屬塗層:橘",
+        "ko": "BXG-76 메테오 드래곤 3-70J 메탈 코트:오렌지",
+        "en": "BXG-76 Meteoroid Dragoon 3-70J Metallic Coat: Orange",
+        "ja": "BXG-76 メテオドラグーン3-70J メタルコート:オレンジ"
+      },
+      "model_name": "BXG76_MeteorDragoon3-70J",
+      "blade_id": "BL-PRD-049395-00",
+      "ratchet_id": "RC-PRD-049395-00",
+      "bit_id": "BT-PRD-049395-00",
+      "assist_blade_id": "",
+      "lock_chip_id": "",
+      "main_blade_id": "",
+      "metal_blade_id": "",
+      "over_blade_id": "",
+      "tags": [
+        "ux"
+      ],
+      "collection_order": 324
+    },
+    {
+      "series_id": "SR-PRD-051886-00",
+      "base_set_id": "BXG-72",
+      "names": {
+        "zh": "BXG-72 獨眼巨人 7-55FB 金屬塗層:碧綠",
+        "ko": "BXG-72 Cyclops Eye 7-55FB 메탈 코트:그린",
+        "en": "BXG-72 Glare Cyclops 7-55FB Metallic Coat: Green",
+        "ja": "BXG-72 サイクロプスアイ7-55FB メタルコート:グリーン"
+      },
+      "model_name": "BXG72_CyclopseEye7-55FB",
+      "blade_id": "BL-PRD-051886-00",
+      "ratchet_id": "RC-PRD-051886-00",
+      "bit_id": "BT-PRD-051886-00",
+      "assist_blade_id": "",
+      "lock_chip_id": "",
+      "main_blade_id": "",
+      "metal_blade_id": "",
+      "over_blade_id": "",
+      "tags": [
+        "bx"
+      ],
+      "collection_order": 323
     },
     {
       "series_id": "SR-PRD-056102-00",
@@ -11176,6 +11222,60 @@
         "image": "https://beyblade.phstudy.org/images/site/Blade/BL-FRB-FB2602-00.png",
         "image_fallback": "https://beyblade.phstudy.org/images/app/Big/BL-FRB-FB2602-00.png",
         "image_remote": "https://beyblade.phstudy.org/images/site/Blade/BL-FRB-FB2602-00.png"
+      },
+      {
+        "part_id": "BL-PRD-049395-00",
+        "type": "blade",
+        "base_set_id": "BXG-76",
+        "names": {
+          "zh": "BXG-76 隕星龍騎士 金屬塗層:橘",
+          "ko": "BXG-76 메테오 드래곤 메탈 코트:오렌지",
+          "en": "BXG-76 Meteoroid Dragoon Metallic Coat: Orange",
+          "ja": "BXG-76 メテオドラグーン メタルコート:オレンジ"
+        },
+        "color": "orange",
+        "stats": {
+          "attack": 80,
+          "burst": 0,
+          "dash": 0,
+          "defense": 20,
+          "height": 0,
+          "rotation": "left",
+          "stamina": 40,
+          "weight": 0
+        },
+        "weight_g": null,
+        "collection_order": 324,
+        "image": "https://beyblade.phstudy.org/images/site/Blade/BL-PRD-049395-00.png",
+        "image_fallback": "https://beyblade.phstudy.org/images/app/Big/BL-PRD-049395-00.png",
+        "image_remote": "https://beyblade.phstudy.org/images/site/Blade/BL-PRD-049395-00.png"
+      },
+      {
+        "part_id": "BL-PRD-051886-00",
+        "type": "blade",
+        "base_set_id": "BXG-72",
+        "names": {
+          "zh": "BXG-72 獨眼巨人 金屬塗層:碧綠",
+          "ko": "BXG-72 Cyclops Eye 메탈 코트:그린",
+          "en": "BXG-72 Glare Cyclops Metallic Coat: Green",
+          "ja": "BXG-72 サイクロプスアイ メタルコート:グリーン"
+        },
+        "color": "green",
+        "stats": {
+          "attack": 37,
+          "burst": 0,
+          "dash": 0,
+          "defense": 21,
+          "height": 0,
+          "rotation": "right",
+          "stamina": 57,
+          "weight": 0
+        },
+        "weight_g": null,
+        "collection_order": 323,
+        "image": "https://beyblade.phstudy.org/images/site/Blade/BL-PRD-051886-00.png",
+        "image_fallback": "https://beyblade.phstudy.org/images/app/Big/BL-PRD-051886-00.png",
+        "image_remote": "https://beyblade.phstudy.org/images/site/Blade/BL-PRD-051886-00.png"
       },
       {
         "part_id": "BL-PRD-056102-00",
@@ -19577,6 +19677,60 @@
         "image_remote": "https://beyblade.phstudy.org/images/app/Ratchet/RC-FRB-CR2502-00.png"
       },
       {
+        "part_id": "RC-PRD-049395-00",
+        "type": "ratchet",
+        "base_set_id": "BXG-76",
+        "names": {
+          "zh": "BXG-76 3-70",
+          "ko": "BXG-76 3-70",
+          "en": "BXG-76 3-70",
+          "ja": "BXG-76 3-70"
+        },
+        "color": "",
+        "stats": {
+          "attack": 15,
+          "burst": 0,
+          "dash": 0,
+          "defense": 8,
+          "height": 70,
+          "rotation": null,
+          "stamina": 7,
+          "weight": 0
+        },
+        "weight_g": null,
+        "collection_order": 324,
+        "image": "https://beyblade.phstudy.org/images/app/Ratchet/RC-PRD-049395-00.png",
+        "image_fallback": null,
+        "image_remote": "https://beyblade.phstudy.org/images/app/Ratchet/RC-PRD-049395-00.png"
+      },
+      {
+        "part_id": "RC-PRD-051886-00",
+        "type": "ratchet",
+        "base_set_id": "BXG-72",
+        "names": {
+          "zh": "BXG-72 7-55",
+          "ko": "BXG-72 7-55",
+          "en": "BXG-72 7-55",
+          "ja": "BXG-72 7-55"
+        },
+        "color": "",
+        "stats": {
+          "attack": 6,
+          "burst": 30,
+          "dash": 0,
+          "defense": 14,
+          "height": 55,
+          "rotation": null,
+          "stamina": 10,
+          "weight": 0
+        },
+        "weight_g": null,
+        "collection_order": 323,
+        "image": "https://beyblade.phstudy.org/images/app/Ratchet/RC-PRD-051886-00.png",
+        "image_fallback": null,
+        "image_remote": "https://beyblade.phstudy.org/images/app/Ratchet/RC-PRD-051886-00.png"
+      },
+      {
         "part_id": "RC-PRD-056102-00",
         "type": "ratchet",
         "base_set_id": "BXG-65",
@@ -27731,6 +27885,60 @@
         "image": "https://beyblade.phstudy.org/images/app/Bit/BT-FRB-CR2502-00.png",
         "image_fallback": null,
         "image_remote": "https://beyblade.phstudy.org/images/app/Bit/BT-FRB-CR2502-00.png"
+      },
+      {
+        "part_id": "BT-PRD-049395-00",
+        "type": "bit",
+        "base_set_id": "BXG-76",
+        "names": {
+          "zh": "BXG-76 J",
+          "ko": "BXG-76 J",
+          "en": "BXG-76 J",
+          "ja": "BXG-76 J"
+        },
+        "color": "",
+        "stats": {
+          "attack": 35,
+          "burst": 80,
+          "dash": 40,
+          "defense": 10,
+          "height": 0,
+          "rotation": null,
+          "stamina": 15,
+          "weight": 0
+        },
+        "weight_g": null,
+        "collection_order": 324,
+        "image": "https://beyblade.phstudy.org/images/app/Bit/BT-PRD-049395-00.png",
+        "image_fallback": null,
+        "image_remote": "https://beyblade.phstudy.org/images/app/Bit/BT-PRD-049395-00.png"
+      },
+      {
+        "part_id": "BT-PRD-051886-00",
+        "type": "bit",
+        "base_set_id": "BXG-72",
+        "names": {
+          "zh": "BXG-72 FB",
+          "ko": "BXG-72 FB",
+          "en": "BXG-72 FB",
+          "ja": "BXG-72 FB"
+        },
+        "color": "",
+        "stats": {
+          "attack": 10,
+          "burst": 30,
+          "dash": 5,
+          "defense": 25,
+          "height": 0,
+          "rotation": null,
+          "stamina": 60,
+          "weight": 0
+        },
+        "weight_g": null,
+        "collection_order": 323,
+        "image": "https://beyblade.phstudy.org/images/app/Bit/BT-PRD-051886-00.png",
+        "image_fallback": null,
+        "image_remote": "https://beyblade.phstudy.org/images/app/Bit/BT-PRD-051886-00.png"
       },
       {
         "part_id": "BT-PRD-056102-00",

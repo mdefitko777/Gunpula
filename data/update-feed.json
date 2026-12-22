@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-22",
-  "generated_at": "2026-12-22T01:22:43.031Z",
+  "generated_at": "2026-12-22T23:51:55.293Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,18 +20,18 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-22T01:22:20.980Z",
+    "generated_at": "2026-12-22T23:51:42.083Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T01:22:43.031Z",
+      "generated_at": "2026-12-22T23:51:55.293Z",
       "total_before": 42510,
-      "total_after": 42571,
-      "added_count": 63,
-      "changed_count": 22,
+      "total_after": 42573,
+      "added_count": 65,
+      "changed_count": 25,
       "removed_count": 2,
       "watched_count": 4,
       "merged_count": 0,
@@ -41,24 +41,24 @@
       "bbx_count": 0,
       "franchise_counts": {
         "gundam": 4,
+        "pokemon": 32,
         "lego": 51,
-        "pokemon": 27,
         "madoka": 3
       },
       "reason_counts": {
-        "new": 63,
+        "new": 65,
         "image": 2,
-        "source": 16,
-        "name": 1,
         "limited": 1,
+        "source": 16,
+        "name": 4,
         "price": 2,
         "removed": 2
       },
       "interest_tags": [
         "gundam",
         "seed",
-        "lego",
         "pokemon",
+        "lego",
         "madoka"
       ],
       "watch_tags": [
@@ -1107,6 +1107,43 @@
           ],
           "source_urls": [
             "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=139032208"
+          ]
+        },
+        {
+          "kit_id": "academy-2227",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "몬콜레",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "몬콜레 MS 함께하는 피카츄",
+            "zh": "몬콜레 MS 함께하는 피카츄",
+            "ko": "몬콜레 MS 함께하는 피카츄",
+            "en": "몬콜레 MS 함께하는 피카츄"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2227"
           ]
         },
         {
@@ -2403,6 +2440,43 @@
           "source_urls": [
             "https://www.pokemoncenter-online.com/4905330034335.html"
           ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810932758",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ MS-59 ウェルカモ",
+            "zh": "宝可梦 Moncolle 小手办 MS-59 涌跃鸭",
+            "ko": "モンコレ MS-59 ウェルカモ",
+            "en": "モンコレ MS-59 ウェルカモ"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810932758.html"
+          ]
         }
       ],
       "changed": [
@@ -2973,6 +3047,80 @@
           ]
         },
         {
+          "kit_id": "pokemon-kr-138193138",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "포켓몬 스토어 오리지널",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더"
+          },
+          "release_date": "2026-11-18",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_store_kr"
+          ],
+          "source_urls": [
+            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=138193138"
+          ]
+        },
+        {
+          "kit_id": "pokemon-kr-138193150",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "포켓몬 스토어 오리지널",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
+          },
+          "release_date": "2026-11-18",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_store_kr"
+          ],
+          "source_urls": [
+            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=138193150"
+          ]
+        },
+        {
           "kit_id": "lego-6669168-1",
           "change_type": "changed",
           "franchise": "lego",
@@ -3229,6 +3377,43 @@
           ],
           "source_urls": [
             "https://www.goodsmile.com/ja/product/60079"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329399966",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "マスコット POKÉMON TRAINERS コルサ",
+            "zh": "挂件 宝可梦训练家系列 寇沙",
+            "ko": "마스코트 POKÉMON TRAINERS 코르사",
+            "en": "マスコット POKÉMON TRAINERS コルサ"
+          },
+          "release_date": null,
+          "price_jpy": 1650,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329399966.html"
           ]
         }
       ],
@@ -30554,10 +30739,10 @@
             "ko": "포켓몬"
           },
           "names": {
-            "ja": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더",
-            "zh": "【预售】宝可梦商店 2027年 台历",
-            "ko": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더",
-            "en": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더"
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더"
           },
           "release_date": "2026-11-18",
           "price_jpy": null,
@@ -30591,10 +30776,10 @@
             "ko": "포켓몬"
           },
           "names": {
-            "ja": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
-            "zh": "【预售】宝可梦商店 2027年 台历&手账套装",
-            "ko": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
-            "en": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
           },
           "release_date": "2026-11-18",
           "price_jpy": null,
@@ -69320,10 +69505,10 @@
             "ko": "포켓몬"
           },
           "names": {
-            "ja": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더",
-            "zh": "【预售】宝可梦商店 2027年 台历",
-            "ko": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더",
-            "en": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더"
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더"
           },
           "release_date": "2026-11-18",
           "price_jpy": null,
@@ -69357,10 +69542,10 @@
             "ko": "포켓몬"
           },
           "names": {
-            "ja": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
-            "zh": "【预售】宝可梦商店 2027年 台历&手账套装",
-            "ko": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
-            "en": "[예약 판매] 포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
           },
           "release_date": "2026-11-18",
           "price_jpy": null,

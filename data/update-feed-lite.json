@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-22",
-  "generated_at": "2026-12-22T01:22:43.031Z",
+  "generated_at": "2026-12-22T23:51:55.293Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,18 +20,18 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-22T01:22:20.980Z",
+    "generated_at": "2026-12-22T23:51:42.083Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
     {
       "date": "2026-12-22",
-      "generated_at": "2026-12-22T01:22:43.031Z",
+      "generated_at": "2026-12-22T23:51:55.293Z",
       "total_before": 42510,
-      "total_after": 42571,
-      "added_count": 63,
-      "changed_count": 22,
+      "total_after": 42573,
+      "added_count": 65,
+      "changed_count": 25,
       "removed_count": 2,
       "watched_count": 4,
       "merged_count": 0,
@@ -41,24 +41,24 @@
       "bbx_count": 0,
       "franchise_counts": {
         "gundam": 4,
+        "pokemon": 32,
         "lego": 51,
-        "pokemon": 27,
         "madoka": 3
       },
       "reason_counts": {
-        "new": 63,
+        "new": 65,
         "image": 2,
-        "source": 16,
-        "name": 1,
         "limited": 1,
+        "source": 16,
+        "name": 4,
         "price": 2,
         "removed": 2
       },
       "interest_tags": [
         "gundam",
         "seed",
-        "lego",
         "pokemon",
+        "lego",
         "madoka"
       ],
       "watch_tags": [
@@ -1382,6 +1382,80 @@
           ]
         },
         {
+          "kit_id": "pokemon-kr-138193138",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "포켓몬 스토어 오리지널",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더"
+          },
+          "release_date": "2026-11-18",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_store_kr"
+          ],
+          "source_urls": [
+            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=138193138"
+          ]
+        },
+        {
+          "kit_id": "pokemon-kr-138193150",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "포켓몬 스토어 오리지널",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "zh": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "ko": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "en": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
+          },
+          "release_date": "2026-11-18",
+          "price_jpy": null,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_store_kr"
+          ],
+          "source_urls": [
+            "https://pokemonstore.co.kr/pages/product/product-detail.html?productNo=138193150"
+          ]
+        },
+        {
           "kit_id": "lego-6669168-1",
           "change_type": "changed",
           "franchise": "lego",
@@ -1490,80 +1564,6 @@
           ],
           "source_urls": [
             "https://rebrickable.com/sets/TRADINGCARD-15/"
-          ]
-        },
-        {
-          "kit_id": "lego-database-2015",
-          "change_type": "changed",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Database Sets",
-          "series_key": "lego_other",
-          "series_labels": {
-            "zh": "其他",
-            "en": "Other",
-            "ja": "Other",
-            "ko": "기타"
-          },
-          "names": {
-            "ja": "2015 - Unused Parts Database Set",
-            "zh": "2015 - Unused Parts Database 套装",
-            "ko": "2015 - Unused Parts Database 세트",
-            "en": "2015 - Unused Parts Database Set"
-          },
-          "release_date": "2015",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/DATABASE-2015/"
-          ]
-        },
-        {
-          "kit_id": "lego-6450-1",
-          "change_type": "changed",
-          "franchise": "lego",
-          "grade_code": "LEGO_SET",
-          "subline": "Classic Town",
-          "series_key": "lego_town",
-          "series_labels": {
-            "zh": "城镇",
-            "en": "Town",
-            "ja": "Town",
-            "ko": "타운"
-          },
-          "names": {
-            "ja": "Mobile Police Truck",
-            "zh": "Mobile Police Truck",
-            "ko": "Mobile Police Truck",
-            "en": "Mobile Police Truck"
-          },
-          "release_date": "1986",
-          "price_jpy": null,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "lego"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "rebrickable_lego"
-          ],
-          "source_urls": [
-            "https://rebrickable.com/sets/6450-1/"
           ]
         }
       ],
