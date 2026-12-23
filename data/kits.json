@@ -228985,7 +228985,8 @@
       "is_limited": false,
       "data_status": "needs_review",
       "source_urls": [
-        "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325"
+        "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325",
+        "https://p-bandai.jp/item/item-1000262338/"
       ],
       "source_refs": [
         {
@@ -229004,13 +229005,25 @@
             "universe"
           ],
           "confidence": "high"
+        },
+        {
+          "source_id": "p_bandai_jp",
+          "url": "https://p-bandai.jp/item/item-1000262338/",
+          "fields": [
+            "source_urls",
+            "sales_channel"
+          ],
+          "confidence": "high"
         }
       ],
       "tags": [
         "gunpla",
-        "bandai spirits import"
+        "bandai spirits import",
+        "premium bandai jp",
+        "p-bandai jp",
+        "official store"
       ],
-      "notes": "Imported from BANDAI SPIRITS product search. Release text: 2026年12月19日.",
+      "notes": "Imported from BANDAI SPIRITS product search. Release text: 2026年12月19日. Premium Bandai Japan official store link recovered from the Japanese BANDAI SPIRITS product page.",
       "series": {
         "key": "seed",
         "sort": 30,
@@ -229062,8 +229075,7 @@
       "is_limited": false,
       "data_status": "needs_review",
       "source_urls": [
-        "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325",
-        "https://p-bandai.jp/item/item-1000261880/"
+        "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325"
       ],
       "source_refs": [
         {
@@ -229095,12 +229107,9 @@
       ],
       "tags": [
         "gunpla",
-        "bandai spirits import",
-        "premium bandai jp",
-        "p-bandai jp",
-        "official store"
+        "bandai spirits import"
       ],
-      "notes": "Imported from BANDAI SPIRITS product search. Release text: 2026年12月12日. Premium Bandai Japan official store link recovered from the Japanese BANDAI SPIRITS product page.",
+      "notes": "Imported from BANDAI SPIRITS product search. Release text: 2026年12月12日.",
       "series": {
         "key": "seed",
         "sort": 30,
@@ -2334638,76 +2334647,6 @@
       }
     },
     {
-      "kit_id": "academy-2179",
-      "franchise": "pokemon",
-      "grade_code": "POKE_MONCOLLE",
-      "subline": "몬콜레",
-      "number": "S26061",
-      "scale": "non-scale",
-      "source_name": "몬콜레 MM 메가라이츄Y",
-      "images": {
-        "box_art_url": "./assets/catalog/pokemon/academy-2179-01-6fab410dea.png",
-        "box_art_source_id": "academy_kr",
-        "cached_from": [
-          "https://academy.co.kr/web/product/medium/202612/be566b524bbfe8a747ac06e465c10d42.png"
-        ]
-      },
-      "gallery_image_urls": [
-        "./assets/catalog/pokemon/academy-2179-01-6fab410dea.png"
-      ],
-      "series": {
-        "key": "pokemon",
-        "sort": 400,
-        "labels": {
-          "zh": "宝可梦",
-          "en": "Pokemon",
-          "ja": "ポケモン",
-          "ko": "포켓몬"
-        }
-      },
-      "universe": "Pokemon",
-      "work_title": "Pokemon",
-      "release_date": "2026-12",
-      "price_jpy": null,
-      "price_krw": 14000,
-      "is_limited": false,
-      "data_status": "verified",
-      "source_urls": [
-        "https://academy.co.kr/product/detail.html?product_no=2179"
-      ],
-      "source_refs": [
-        {
-          "source_id": "academy_kr",
-          "url": "https://academy.co.kr/product/detail.html?product_no=2179",
-          "fields": [
-            "names",
-            "images",
-            "grade_code",
-            "price_krw"
-          ],
-          "confidence": "high"
-        }
-      ],
-      "tags": [
-        "pokemon",
-        "korea",
-        "poke_moncolle",
-        "academy",
-        "takara tomy"
-      ],
-      "notes": "Imported from 아카데미과학 (academy.co.kr), the Korean licensee of Takara Tomy's Pokémon toys; the year comes from its S{YY} product code.",
-      "academy_kr": {
-        "code": "S26061",
-        "sold_out": false
-      },
-      "names": {
-        "ja": "몬콜레 MM 메가라이츄Y",
-        "en": "몬콜레 MM 메가라이츄Y",
-        "zh": "Moncolle MM 超级雷丘Y",
-        "ko": "몬콜레 MM 메가라이츄Y"
-      }
-    },
-    {
       "kit_id": "academy-2206",
       "franchise": "pokemon",
       "grade_code": "POKE_FIGURE",
@@ -2610126,11 +2610065,17 @@
         "布偶",
         "娃娃",
         "毛绒玩具",
+        "神奇宝贝",
+        "口袋妖怪",
+        "精灵宝可梦",
+        "宠物小精灵",
+        "寶可夢",
+        "Pokemon",
         "小嘴蝸"
       ],
       "names": {
-        "ja": "616 ぬいぐるみ Pok&eacute;mon fit チョボマキ",
-        "en": "616 ぬいぐるみ Pok&eacute;mon fit チョボマキ",
+        "ja": "616 ぬいぐるみ ポケモン fit チョボマキ",
+        "en": "616 ぬいぐるみ Pokémon fit チョボマキ",
         "zh": "616 毛绒玩偶 宝可梦 fit 小嘴蜗",
         "ko": "616 봉제인형 Pokémon fit 쪼마리"
       }
@@ -2628991,6 +2628936,73 @@
       }
     },
     {
+      "kit_id": "pokemon-center-4904810074847",
+      "franchise": "pokemon",
+      "grade_code": "POKE_MONCOLLE",
+      "subline": "モンコレ",
+      "number": "4904810074847",
+      "scale": "non-scale",
+      "names": {
+        "ja": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ",
+        "en": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ",
+        "zh": "30周年纪念 宝可梦 Moncolle 小手办皮卡丘精选 つづく皮卡丘",
+        "ko": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ"
+      },
+      "images": {
+        "box_art_url": "https://www.pokemoncenter-online.com/a/img/item/4904810074847/M/aadbc333ed8cc4158b84239cdbc15aabe8c260fd18acc818dbcea5deab007c2d.jpg",
+        "box_art_source_id": "pokemon_center_jp"
+      },
+      "gallery_image_urls": [
+        "https://www.pokemoncenter-online.com/a/img/item/4904810074847/M/aadbc333ed8cc4158b84239cdbc15aabe8c260fd18acc818dbcea5deab007c2d.jpg"
+      ],
+      "universe": "Pokemon",
+      "work_title": "Pokemon",
+      "release_date": null,
+      "price_jpy": 715,
+      "is_limited": false,
+      "data_status": "verified",
+      "source_urls": [
+        "https://www.pokemoncenter-online.com/4904810074847.html"
+      ],
+      "source_refs": [
+        {
+          "source_id": "pokemon_center_jp",
+          "url": "https://www.pokemoncenter-online.com/4904810074847.html",
+          "fields": [
+            "names",
+            "price_jpy",
+            "images",
+            "grade_code"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "tags": [
+        "pokemon",
+        "pokemon center",
+        "poke_moncolle"
+      ],
+      "notes": "Imported from Pokemon Center Online Japan category page.",
+      "series": {
+        "key": "pokemon",
+        "sort": 400,
+        "labels": {
+          "zh": "宝可梦",
+          "en": "Pokemon",
+          "ja": "ポケモン",
+          "ko": "포켓몬"
+        }
+      },
+      "search_zh": [
+        "MONCOLLE",
+        "多美 宝可梦",
+        "Tomy 小人偶",
+        "合金小人",
+        "皮神",
+        "比卡超"
+      ]
+    },
+    {
       "kit_id": "pokemon-center-4904810075288",
       "franchise": "pokemon",
       "grade_code": "POKE_MONCOLLE",
@@ -2629014,7 +2629026,8 @@
       "is_limited": false,
       "data_status": "verified",
       "source_urls": [
-        "https://www.pokemoncenter-online.com/4904810075288.html"
+        "https://www.pokemoncenter-online.com/4904810075288.html",
+        "https://academy.co.kr/product/detail.html?product_no=2179"
       ],
       "source_refs": [
         {
@@ -2629025,6 +2629038,14 @@
             "price_jpy",
             "images",
             "grade_code"
+          ],
+          "confidence": "high"
+        },
+        {
+          "source_id": "academy_kr",
+          "url": "https://academy.co.kr/product/detail.html?product_no=2179",
+          "fields": [
+            "price_krw"
           ],
           "confidence": "high"
         }
@@ -2629059,7 +2629080,8 @@
         "en": "モンコレ メガライチュウY",
         "zh": "宝可梦 Moncolle 小手办 超级雷丘Y",
         "ko": "몬콜레 메가라이츄Y"
-      }
+      },
+      "price_krw": 14000
     },
     {
       "kit_id": "pokemon-center-4904810075318",
@@ -2630270,7 +2630292,8 @@
       "is_limited": false,
       "data_status": "verified",
       "source_urls": [
-        "https://www.pokemoncenter-online.com/4904810996217.html"
+        "https://www.pokemoncenter-online.com/4904810996217.html",
+        "https://academy.co.kr/product/detail.html?product_no=994"
       ],
       "source_refs": [
         {
@@ -2630281,6 +2630304,14 @@
             "price_jpy",
             "images",
             "grade_code"
+          ],
+          "confidence": "high"
+        },
+        {
+          "source_id": "academy_kr",
+          "url": "https://academy.co.kr/product/detail.html?product_no=994",
+          "fields": [
+            "price_krw"
           ],
           "confidence": "high"
         }
@@ -2630315,7 +2630346,8 @@
         "en": "モンコレ MS-21 ブラッキー",
         "zh": "宝可梦 Moncolle 小手办 MS-21 月亮伊布",
         "ko": "몬콜레 MS-21 블래키"
-      }
+      },
+      "price_krw": 9000
     },
     {
       "kit_id": "pokemon-center-4904810996231",
@@ -2630338,7 +2630370,8 @@
       "is_limited": false,
       "data_status": "verified",
       "source_urls": [
-        "https://www.pokemoncenter-online.com/4904810996231.html"
+        "https://www.pokemoncenter-online.com/4904810996231.html",
+        "https://academy.co.kr/product/detail.html?product_no=1528"
       ],
       "source_refs": [
         {
@@ -2630349,6 +2630382,14 @@
             "price_jpy",
             "images",
             "grade_code"
+          ],
+          "confidence": "high"
+        },
+        {
+          "source_id": "academy_kr",
+          "url": "https://academy.co.kr/product/detail.html?product_no=1528",
+          "fields": [
+            "price_krw"
           ],
           "confidence": "high"
         }
@@ -2630382,7 +2630423,8 @@
         "en": "モンコレ MS-37 グレイシア",
         "zh": "宝可梦 Moncolle 小手办 MS-37 冰伊布",
         "ko": "몬콜레 MS-37 글레이시아"
-      }
+      },
+      "price_krw": 9000
     },
     {
       "kit_id": "pokemon-center-4904810996323",
@@ -2631829,6 +2631871,71 @@
         "zh": "纳米积木 火伊布",
         "ko": "나노블록 부스터"
       }
+    },
+    {
+      "kit_id": "pokemon-center-4972825221549",
+      "franchise": "pokemon",
+      "grade_code": "POKE_GOODS",
+      "subline": "Pokemon Center Goods",
+      "number": "4972825221549",
+      "scale": "non-scale",
+      "names": {
+        "ja": "ミニナノ ポケットモンスター ドラゴンタイプ",
+        "en": "ミニナノ ポケットモンスター ドラゴンタイプ",
+        "zh": "ミニナノ 宝可梦 龙属性",
+        "ko": "ミニナノ ポケットモンスター ドラゴンタイプ"
+      },
+      "images": {
+        "box_art_url": "https://www.pokemoncenter-online.com/a/img/item/4972825221549/M/40601e9f3e7f29f619357d319aa3853cb337b9fcadd0c877f5e9843082d87113.jpg",
+        "box_art_source_id": "pokemon_center_jp"
+      },
+      "gallery_image_urls": [
+        "https://www.pokemoncenter-online.com/a/img/item/4972825221549/M/40601e9f3e7f29f619357d319aa3853cb337b9fcadd0c877f5e9843082d87113.jpg"
+      ],
+      "universe": "Pokemon",
+      "work_title": "Pokemon",
+      "release_date": null,
+      "price_jpy": 770,
+      "is_limited": false,
+      "data_status": "verified",
+      "source_urls": [
+        "https://www.pokemoncenter-online.com/4972825221549.html"
+      ],
+      "source_refs": [
+        {
+          "source_id": "pokemon_center_jp",
+          "url": "https://www.pokemoncenter-online.com/4972825221549.html",
+          "fields": [
+            "names",
+            "price_jpy",
+            "images",
+            "grade_code"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "tags": [
+        "pokemon",
+        "pokemon center",
+        "poke_goods"
+      ],
+      "notes": "Imported from Pokemon Center Online Japan category page.",
+      "series": {
+        "key": "pokemon",
+        "sort": 400,
+        "labels": {
+          "zh": "宝可梦",
+          "en": "Pokemon",
+          "ja": "ポケモン",
+          "ko": "포켓몬"
+        }
+      },
+      "search_zh": [
+        "精灵宝可梦",
+        "口袋妖怪",
+        "神奇宝贝",
+        "龙系"
+      ]
     },
     {
       "kit_id": "pokemon-center-4972825234693",

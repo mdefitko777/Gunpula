@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-23",
-  "generated_at": "2026-12-23T06:43:33.476Z",
+  "generated_at": "2026-12-23T23:48:31.892Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,35 +20,40 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-23T06:43:15.824Z",
+    "generated_at": "2026-12-23T23:48:18.852Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
     {
       "date": "2026-12-23",
-      "generated_at": "2026-12-23T06:43:33.476Z",
+      "generated_at": "2026-12-23T23:48:31.892Z",
       "total_before": 42573,
-      "total_after": 42573,
-      "added_count": 0,
-      "changed_count": 5,
+      "total_after": 42574,
+      "added_count": 2,
+      "changed_count": 11,
       "removed_count": 0,
-      "watched_count": 1,
-      "merged_count": 0,
+      "watched_count": 3,
+      "merged_count": 1,
       "backfilled_count": 0,
       "renamed_count": 0,
-      "premium_bandai_count": 1,
+      "premium_bandai_count": 3,
       "bbx_count": 0,
       "franchise_counts": {
-        "gundam": 3,
+        "pokemon": 6,
+        "gundam": 5,
         "madoka": 2
       },
       "reason_counts": {
+        "new": 2,
         "image": 3,
+        "source": 5,
         "series": 1,
-        "price": 1
+        "price": 1,
+        "name": 1
       },
       "interest_tags": [
+        "pokemon",
         "gundam",
         "seed",
         "premium_bandai",
@@ -57,7 +62,82 @@
       "watch_tags": [
         "seed"
       ],
-      "added": [],
+      "added": [
+        {
+          "kit_id": "pokemon-center-4904810074847",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ",
+            "zh": "30周年纪念 宝可梦 Moncolle 小手办皮卡丘精选 つづく皮卡丘",
+            "ko": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ",
+            "en": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810074847.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4972825221549",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "Pokemon Center Goods",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ミニナノ ポケットモンスター ドラゴンタイプ",
+            "zh": "ミニナノ 宝可梦 龙属性",
+            "ko": "ミニナノ ポケットモンスター ドラゴンタイプ",
+            "en": "ミニナノ ポケットモンスター ドラゴンタイプ"
+          },
+          "release_date": null,
+          "price_jpy": 770,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4972825221549.html"
+          ]
+        }
+      ],
       "changed": [
         {
           "kit_id": "tamashii-16166",
@@ -98,6 +178,91 @@
           "source_urls": [
             "https://tamashiiweb.com/item/16166/",
             "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4580886845286000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
+            "zh": "HG 1 / 144 村雨改(初期生产型)",
+            "ko": "HG 1/144 무라사메 개(초기 생산형)",
+            "en": "HG 1 / 144 ムラサメ改(初期生産型)"
+          },
+          "release_date": "2026-12-19",
+          "price_jpy": 2970,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262338/"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-4580886844623000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
+            "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
+          },
+          "release_date": "2026-12-12",
+          "price_jpy": 8250,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325"
           ]
         },
         {
@@ -250,6 +415,160 @@
           "source_urls": [
             "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4573102616852000&grp_id=5325"
           ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329350226",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "616 ぬいぐるみ ポケモン fit チョボマキ",
+            "zh": "616 毛绒玩偶 宝可梦 fit 小嘴蜗",
+            "ko": "616 봉제인형 Pokémon fit 쪼마리",
+            "en": "616 ぬいぐるみ Pokémon fit チョボマキ"
+          },
+          "release_date": null,
+          "price_jpy": 1320,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329350226.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810996217",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ MS-21 ブラッキー",
+            "zh": "宝可梦 Moncolle 小手办 MS-21 月亮伊布",
+            "ko": "몬콜레 MS-21 블래키",
+            "en": "モンコレ MS-21 ブラッキー"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810996217.html",
+            "https://academy.co.kr/product/detail.html?product_no=994"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810996231",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ MS-37 グレイシア",
+            "zh": "宝可梦 Moncolle 小手办 MS-37 冰伊布",
+            "ko": "몬콜레 MS-37 글레이시아",
+            "en": "モンコレ MS-37 グレイシア"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810996231.html",
+            "https://academy.co.kr/product/detail.html?product_no=1528"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810075288",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ メガライチュウY",
+            "zh": "宝可梦 Moncolle 小手办 超级雷丘Y",
+            "ko": "몬콜레 메가라이츄Y",
+            "en": "モンコレ メガライチュウY"
+          },
+          "release_date": null,
+          "price_jpy": 1067,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810075288.html",
+            "https://academy.co.kr/product/detail.html?product_no=2179"
+          ]
         }
       ],
       "removed": [],
@@ -294,9 +613,133 @@
             "https://tamashiiweb.com/item/16166/",
             "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
           ]
+        },
+        {
+          "kit_id": "hg-hg-1-144-4580886845286000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "HG",
+          "subline": "HG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
+            "zh": "HG 1 / 144 村雨改(初期生产型)",
+            "ko": "HG 1/144 무라사메 개(초기 생산형)",
+            "en": "HG 1 / 144 ムラサメ改(初期生産型)"
+          },
+          "release_date": "2026-12-19",
+          "price_jpy": 2970,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886845286000&grp_id=5325",
+            "https://p-bandai.jp/item/item-1000262338/"
+          ]
+        },
+        {
+          "kit_id": "mg-mg-1-100-4580886844623000",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MG",
+          "subline": "MG",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
+            "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
+          },
+          "release_date": "2026-12-12",
+          "price_jpy": 8250,
+          "is_limited": false,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "bandai_spirits_products_jp",
+            "p_bandai_jp"
+          ],
+          "source_urls": [
+            "https://www.bandaispirits.co.jp/products/search/detail.php?prd_id=4580886844623000&grp_id=5325"
+          ]
         }
       ],
-      "merged": [],
+      "merged": [
+        {
+          "kit_id": "academy-2179",
+          "change_type": "removed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "몬콜레",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "몬콜레 MM 메가라이츄Y",
+            "zh": "Moncolle MM 超级雷丘Y",
+            "ko": "몬콜레 MM 메가라이츄Y",
+            "en": "몬콜레 MM 메가라이츄Y"
+          },
+          "release_date": "2026-12",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=2179"
+          ],
+          "merged_into": "pokemon-center-4904810075288"
+        }
+      ],
       "backfilled": [],
       "renamed": []
     },
@@ -396,8 +839,8 @@
           },
           "names": {
             "ja": "マルチプルアサルトストライカー Completion Option Set",
-            "zh": "マルチプルアサルトストライカー Completion Option Set",
-            "ko": "マルチプル 어설트 ストライカー Completion Option 세트",
+            "zh": "多重突击装备 Completion Option Set",
+            "ko": "멀티플 어설트 스트라이커 Completion Option Set",
             "en": "マルチプル Assault ストライカー Completion Option Set"
           },
           "release_date": "2027-05",
@@ -437,7 +880,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! A4 클리어 파일",
-            "zh": "포켓몬센터 크리스마스 준비츄! A4 클리어 파일",
+            "zh": "宝可梦中心 圣诞准备啾! A4 透明文件夹",
             "ko": "포켓몬센터 크리스마스 준비츄! A4 클리어 파일",
             "en": "포켓몬센터 크리스마스 준비츄! A4 클리어 파일"
           },
@@ -474,7 +917,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 가랜드",
-            "zh": "포켓몬센터 크리스마스 준비츄! 가랜드",
+            "zh": "宝可梦中心 圣诞准备啾! 挂旗",
             "ko": "포켓몬센터 크리스마스 준비츄! 가랜드",
             "en": "포켓몬센터 크리스마스 준비츄! 가랜드"
           },
@@ -511,7 +954,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 뚜껑 달린 머그컵",
-            "zh": "포켓몬센터 크리스마스 준비츄! 뚜껑 달린 머그컵",
+            "zh": "宝可梦中心 圣诞准备啾! 带盖马克杯",
             "ko": "포켓몬센터 크리스마스 준비츄! 뚜껑 달린 머그컵",
             "en": "포켓몬센터 크리스마스 준비츄! 뚜껑 달린 머그컵"
           },
@@ -548,7 +991,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 로고 핀",
-            "zh": "포켓몬센터 크리스마스 준비츄! 로고 핀",
+            "zh": "宝可梦中心 圣诞准备啾! 标志徽章",
             "ko": "포켓몬센터 크리스마스 준비츄! 로고 핀",
             "en": "포켓몬센터 크리스마스 준비츄! 로고 핀"
           },
@@ -585,7 +1028,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 눈투성이 피카츄",
-            "zh": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 눈투성이 피카츄",
+            "zh": "宝可梦中心 圣诞准备啾! 挂件钥匙扣 满身是雪的皮卡丘",
             "ko": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 눈투성이 피카츄",
             "en": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 눈투성이 피카츄"
           },
@@ -622,7 +1065,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 몰래 냠냠 피카츄",
-            "zh": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 몰래 냠냠 피카츄",
+            "zh": "宝可梦中心 圣诞准备啾! 挂件钥匙扣 偷吃的皮卡丘",
             "ko": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 몰래 냠냠 피카츄",
             "en": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 몰래 냠냠 피카츄"
           },
@@ -659,7 +1102,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 피카츄&장난감 폴리곤2",
-            "zh": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 피카츄&장난감 폴리곤2",
+            "zh": "宝可梦中心 圣诞准备啾! 挂件钥匙扣 皮卡丘&玩具多边兽Ⅱ",
             "ko": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 피카츄&장난감 폴리곤2",
             "en": "포켓몬센터 크리스마스 준비츄! 마스코트 키링 피카츄&장난감 폴리곤2"
           },
@@ -696,7 +1139,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 메시지 카드",
-            "zh": "포켓몬센터 크리스마스 준비츄! 메시지 카드",
+            "zh": "宝可梦中心 圣诞准备啾! 留言卡",
             "ko": "포켓몬센터 크리스마스 준비츄! 메시지 카드",
             "en": "포켓몬센터 크리스마스 준비츄! 메시지 카드"
           },
@@ -733,7 +1176,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄",
-            "zh": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄",
+            "zh": "宝可梦中心 圣诞准备啾! 迷你卡片套装 皮卡丘",
             "ko": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄",
             "en": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄"
           },
@@ -770,7 +1213,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄&팔데아 우파",
-            "zh": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄&팔데아 우파",
+            "zh": "宝可梦中心 圣诞准备啾! 迷你卡片套装 皮卡丘&帕底亚乌波",
             "ko": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄&팔데아 우파",
             "en": "포켓몬센터 크리스마스 준비츄! 미니 카드 세트 피카츄&팔데아 우파"
           },
@@ -807,7 +1250,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 반짝반짝 볼록 스티커",
-            "zh": "포켓몬센터 크리스마스 준비츄! 반짝반짝 볼록 스티커",
+            "zh": "宝可梦中心 圣诞准备啾! 闪亮立体贴纸",
             "ko": "포켓몬센터 크리스마스 준비츄! 반짝반짝 볼록 스티커",
             "en": "포켓몬센터 크리스마스 준비츄! 반짝반짝 볼록 스티커"
           },
@@ -844,7 +1287,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 보들보들 미니 인형(랜덤 상품)",
-            "zh": "포켓몬센터 크리스마스 준비츄! 보들보들 미니 인형(랜덤 상품)",
+            "zh": "宝可梦中心 圣诞准备啾! 软绵绵迷你玩偶(随机款)",
             "ko": "포켓몬센터 크리스마스 준비츄! 보들보들 미니 인형(랜덤 상품)",
             "en": "포켓몬센터 크리스마스 준비츄! 보들보들 미니 인형(랜덤 상품)"
           },
@@ -881,7 +1324,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 보들포근 봉제인형 트리놀이 피카츄",
-            "zh": "포켓몬센터 크리스마스 준비츄! 보들포근 봉제인형 트리놀이 피카츄",
+            "zh": "宝可梦中心 圣诞准备啾! 软绵绵毛绒玩偶 装饰圣诞树的皮卡丘",
             "ko": "포켓몬센터 크리스마스 준비츄! 보들포근 봉제인형 트리놀이 피카츄",
             "en": "포켓몬센터 크리스마스 준비츄! 보들포근 봉제인형 트리놀이 피카츄"
           },
@@ -918,7 +1361,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 복조리백",
-            "zh": "포켓몬센터 크리스마스 준비츄! 복조리백",
+            "zh": "宝可梦中心 圣诞准备啾! 束口袋",
             "ko": "포켓몬센터 크리스마스 준비츄! 복조리백",
             "en": "포켓몬센터 크리스마스 준비츄! 복조리백"
           },
@@ -955,7 +1398,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 선물 전달츄 봉제인형 피카츄&토오",
-            "zh": "포켓몬센터 크리스마스 준비츄! 선물 전달츄 봉제인형 피카츄&토오",
+            "zh": "宝可梦中心 圣诞准备啾! 送礼啾 毛绒玩偶 皮卡丘&土王",
             "ko": "포켓몬센터 크리스마스 준비츄! 선물 전달츄 봉제인형 피카츄&토오",
             "en": "포켓몬센터 크리스마스 준비츄! 선물 전달츄 봉제인형 피카츄&토오"
           },
@@ -992,7 +1435,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 오너먼트 컬렉션(랜덤 상품)",
-            "zh": "포켓몬센터 크리스마스 준비츄! 오너먼트 컬렉션(랜덤 상품)",
+            "zh": "宝可梦中心 圣诞准备啾! 挂饰收藏(随机款)",
             "ko": "포켓몬센터 크리스마스 준비츄! 오너먼트 컬렉션(랜덤 상품)",
             "en": "포켓몬센터 크리스마스 준비츄! 오너먼트 컬렉션(랜덤 상품)"
           },
@@ -1029,7 +1472,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 쿠션 블랭킷",
-            "zh": "포켓몬센터 크리스마스 준비츄! 쿠션 블랭킷",
+            "zh": "宝可梦中心 圣诞准备啾! 抱枕毯",
             "ko": "포켓몬센터 크리스마스 준비츄! 쿠션 블랭킷",
             "en": "포켓몬센터 크리스마스 준비츄! 쿠션 블랭킷"
           },
@@ -1066,7 +1509,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 크리스마스 스웨터 덩쿠림보 L",
-            "zh": "포켓몬센터 크리스마스 준비츄! 크리스마스 스웨터 덩쿠림보 L",
+            "zh": "宝可梦中心 圣诞准备啾! 圣诞毛衣 巨蔓藤 L",
             "ko": "포켓몬센터 크리스마스 준비츄! 크리스마스 스웨터 덩쿠림보 L",
             "en": "포켓몬센터 크리스마스 준비츄! 크리스마스 스웨터 덩쿠림보 L"
           },
@@ -1103,7 +1546,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 크리스마스 카디건 메더",
-            "zh": "포켓몬센터 크리스마스 준비츄! 크리스마스 카디건 메더",
+            "zh": "宝可梦中心 圣诞准备啾! 圣诞开衫 泥巴鱼",
             "ko": "포켓몬센터 크리스마스 준비츄! 크리스마스 카디건 메더",
             "en": "포켓몬센터 크리스마스 준비츄! 크리스마스 카디건 메더"
           },
@@ -1140,7 +1583,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 탁상용 미러볼 두파팡",
-            "zh": "포켓몬센터 크리스마스 준비츄! 탁상용 미러볼 두파팡",
+            "zh": "宝可梦中心 圣诞准备啾! 桌面迪斯科球 砰头小丑",
             "ko": "포켓몬센터 크리스마스 준비츄! 탁상용 미러볼 두파팡",
             "en": "포켓몬센터 크리스마스 준비츄! 탁상용 미러볼 두파팡"
           },
@@ -1177,7 +1620,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 파우치",
-            "zh": "포켓몬센터 크리스마스 준비츄! 파우치",
+            "zh": "宝可梦中心 圣诞准备啾! 收纳包",
             "ko": "포켓몬센터 크리스마스 준비츄! 파우치",
             "en": "포켓몬센터 크리스마스 준비츄! 파우치"
           },
@@ -1214,7 +1657,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 파티 머리띠 덩쿠림보",
-            "zh": "포켓몬센터 크리스마스 준비츄! 파티 머리띠 덩쿠림보",
+            "zh": "宝可梦中心 圣诞准备啾! 派对发箍 巨蔓藤",
             "ko": "포켓몬센터 크리스마스 준비츄! 파티 머리띠 덩쿠림보",
             "en": "포켓몬센터 크리스마스 준비츄! 파티 머리띠 덩쿠림보"
           },
@@ -1251,7 +1694,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 피어스 피카츄 눈사람&오너먼트",
-            "zh": "포켓몬센터 크리스마스 준비츄! 피어스 피카츄 눈사람&오너먼트",
+            "zh": "宝可梦中心 圣诞准备啾! 耳环 皮卡丘雪人&挂饰",
             "ko": "포켓몬센터 크리스마스 준비츄! 피어스 피카츄 눈사람&오너먼트",
             "en": "포켓몬센터 크리스마스 준비츄! 피어스 피카츄 눈사람&오너먼트"
           },
@@ -1288,7 +1731,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 피카츄 귀 산타모자 키링",
-            "zh": "포켓몬센터 크리스마스 준비츄! 피카츄 귀 산타모자 키링",
+            "zh": "宝可梦中心 圣诞准备啾! 皮卡丘耳朵圣诞帽钥匙扣",
             "ko": "포켓몬센터 크리스마스 준비츄! 피카츄 귀 산타모자 키링",
             "en": "포켓몬센터 크리스마스 준비츄! 피카츄 귀 산타모자 키링"
           },
@@ -1325,7 +1768,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 헤어핀",
-            "zh": "포켓몬센터 크리스마스 준비츄! 헤어핀",
+            "zh": "宝可梦中心 圣诞准备啾! 发夹",
             "ko": "포켓몬센터 크리스마스 준비츄! 헤어핀",
             "en": "포켓몬센터 크리스마스 준비츄! 헤어핀"
           },
@@ -1362,7 +1805,7 @@
           },
           "names": {
             "ja": "포켓몬센터 크리스마스 준비츄! 후드 머플러",
-            "zh": "포켓몬센터 크리스마스 준비츄! 후드 머플러",
+            "zh": "宝可梦中心 圣诞准备啾! 连帽围巾",
             "ko": "포켓몬센터 크리스마스 준비츄! 후드 머플러",
             "en": "포켓몬센터 크리스마스 준비츄! 후드 머플러"
           },
@@ -1399,7 +1842,7 @@
           },
           "names": {
             "ja": "몬콜레 MS 함께하는 피카츄",
-            "zh": "몬콜레 MS 함께하는 피카츄",
+            "zh": "宝可梦 Moncolle 小手办 MS 相伴的皮卡丘",
             "ko": "몬콜레 MS 함께하는 피카츄",
             "en": "몬콜레 MS 함께하는 피카츄"
           },
@@ -2695,7 +3138,7 @@
           "names": {
             "ja": "ぬいぐるみ(S) リーフィア",
             "zh": "毛绒玩偶(S) 叶伊布",
-            "ko": "ぬいぐるみ(S) リーフィア",
+            "ko": "봉제인형(S) 리피아",
             "en": "ぬいぐるみ(S) リーフィア"
           },
           "release_date": null,
@@ -2732,7 +3175,7 @@
           "names": {
             "ja": "モンコレ MS-59 ウェルカモ",
             "zh": "宝可梦 Moncolle 小手办 MS-59 涌跃鸭",
-            "ko": "モンコレ MS-59 ウェルカモ",
+            "ko": "몬콜레 MS-59 아꾸왁",
             "en": "モンコレ MS-59 ウェルカモ"
           },
           "release_date": null,
@@ -3336,7 +3779,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 2027년 탁상 캘린더",
-            "zh": "포켓몬 스토어 2027년 탁상 캘린더",
+            "zh": "宝可梦商店 2027年台历",
             "ko": "포켓몬 스토어 2027년 탁상 캘린더",
             "en": "포켓몬 스토어 2027년 탁상 캘린더"
           },
@@ -3373,7 +3816,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
-            "zh": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "zh": "宝可梦商店 2027年台历&日记本套装",
             "ko": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
             "en": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
           },
@@ -3825,8 +4268,8 @@
           },
           "names": {
             "ja": "マルチプルアサルトストライカー Completion Option Set",
-            "zh": "マルチプルアサルトストライカー Completion Option Set",
-            "ko": "マルチプル 어설트 ストライカー Completion Option 세트",
+            "zh": "多重突击装备 Completion Option Set",
+            "ko": "멀티플 어설트 스트라이커 Completion Option Set",
             "en": "マルチプル Assault ストライカー Completion Option Set"
           },
           "release_date": "2027-05",
@@ -4023,7 +4466,7 @@
           "names": {
             "ja": "541 ぬいぐるみ ポケモン fit クルマユ",
             "zh": "541 毛绒玩偶 宝可梦 fit 宝包茧",
-            "ko": "541 ぬいぐるみ 포켓몬 fit クルマユ",
+            "ko": "541 봉제인형 Pokémon fit 두르쿤",
             "en": "541 ぬいぐるみ Pokémon fit クルマユ"
           },
           "release_date": null,
@@ -4060,7 +4503,7 @@
           "names": {
             "ja": "ぬいぐるみ（S） サンダース",
             "zh": "毛绒玩偶(S) 雷伊布",
-            "ko": "ぬいぐるみ（S） サンダース",
+            "ko": "봉제인형(S) 쥬피썬더",
             "en": "ぬいぐるみ (S) サンダース"
           },
           "release_date": null,
@@ -4439,7 +4882,7 @@
           "names": {
             "ja": "カラビナ付きマスコット ヒトカゲ",
             "zh": "带登山扣挂件 小火龙",
-            "ko": "カラビナ付きマスコット ヒトカゲ",
+            "ko": "카라비너 마스코트 파이리",
             "en": "カラビナ付きマスコット ヒトカゲ"
           },
           "release_date": null,
@@ -4898,7 +5341,7 @@
           },
           "names": {
             "ja": "포코피아 몬콜레 MS 메타몽(망나뇽 변신)",
-            "zh": "포코피아 몬콜레 MS 메타몽(망나뇽 변신)",
+            "zh": "Pokopia 宝可梦 Moncolle 小手办 MS 百变怪(变身快龙)",
             "ko": "포코피아 몬콜레 MS 메타몽(망나뇽 변신)",
             "en": "포코피아 몬콜레 MS 메타몽(망나뇽 변신)"
           },
@@ -5898,7 +6341,7 @@
           "names": {
             "ja": "161 ぬいぐるみ ポケモン fit オタチ",
             "zh": "161 毛绒玩偶 宝可梦 fit 尾立",
-            "ko": "161 ぬいぐるみ 포켓몬 fit オタチ",
+            "ko": "161 봉제인형 Pokémon fit 꼬리선",
             "en": "161 ぬいぐるみ Pokémon fit オタチ"
           },
           "release_date": null,
@@ -5935,7 +6378,7 @@
           "names": {
             "ja": "174 ぬいぐるみ ポケモン fit ププリン",
             "zh": "174 毛绒玩偶 宝可梦 fit 宝宝丁",
-            "ko": "174 ぬいぐるみ 포켓몬 fit ププリン",
+            "ko": "174 봉제인형 Pokémon fit 푸푸린",
             "en": "174 ぬいぐるみ Pokémon fit ププリン"
           },
           "release_date": null,
@@ -5972,7 +6415,7 @@
           "names": {
             "ja": "197 ぬいぐるみ ポケモン fit ブラッキー",
             "zh": "197 毛绒玩偶 宝可梦 fit 月亮伊布",
-            "ko": "197 ぬいぐるみ 포켓몬 fit ブラッキー",
+            "ko": "197 봉제인형 Pokémon fit 블래키",
             "en": "197 ぬいぐるみ Pokémon fit ブラッキー"
           },
           "release_date": null,
@@ -6009,7 +6452,7 @@
           "names": {
             "ja": "246 ぬいぐるみ ポケモン fit ヨーギラス",
             "zh": "246 毛绒玩偶 宝可梦 fit 幼基拉斯",
-            "ko": "246 ぬいぐるみ 포켓몬 fit ヨーギラス",
+            "ko": "246 봉제인형 Pokémon fit 애버라스",
             "en": "246 ぬいぐるみ Pokémon fit ヨーギラス"
           },
           "release_date": null,
@@ -6046,7 +6489,7 @@
           "names": {
             "ja": "333 ぬいぐるみ ポケモン fit チルット",
             "zh": "333 毛绒玩偶 宝可梦 fit 青绵鸟",
-            "ko": "333 ぬいぐるみ 포켓몬 fit チルット",
+            "ko": "333 봉제인형 Pokémon fit 파비코",
             "en": "333 ぬいぐるみ Pokémon fit チルット"
           },
           "release_date": null,
@@ -6083,7 +6526,7 @@
           "names": {
             "ja": "354 ぬいぐるみ ポケモン fit ジュペッタ",
             "zh": "354 毛绒玩偶 宝可梦 fit 诅咒娃娃",
-            "ko": "354 ぬいぐるみ 포켓몬 fit ジュペッタ",
+            "ko": "354 봉제인형 Pokémon fit 다크펫",
             "en": "354 ぬいぐるみ Pokémon fit ジュペッタ"
           },
           "release_date": null,
@@ -6120,7 +6563,7 @@
           "names": {
             "ja": "52 ぬいぐるみ ポケモン fit ニャース",
             "zh": "52 毛绒玩偶 宝可梦 fit 喵喵",
-            "ko": "52 ぬいぐるみ 포켓몬 fit ニャース",
+            "ko": "52 봉제인형 Pokémon fit 나옹",
             "en": "52 ぬいぐるみ Pokémon fit ニャース"
           },
           "release_date": null,
@@ -6157,7 +6600,7 @@
           "names": {
             "ja": "A026 ぬいぐるみ ポケモン fit ライチュウ(アローラのすがた)",
             "zh": "A026 毛绒玩偶 宝可梦 fit 雷丘(阿罗拉的样子)",
-            "ko": "A026 ぬいぐるみ 포켓몬 fit ライチュウ(アローラのすがた)",
+            "ko": "A026 봉제인형 Pokémon fit 라이츄(알로라의 모습)",
             "en": "A026 ぬいぐるみ Pokémon fit ライチュウ(アローラのすがた)"
           },
           "release_date": null,
@@ -6193,8 +6636,8 @@
           },
           "names": {
             "ja": "ぽこ あ ポケモン のんびりドール メタモン（ニンゲンへんしん・ハット）",
-            "zh": "Pokopia のんびりドール 百变怪(ニンゲンへんしん·ハット)",
-            "ko": "ぽこ あ 포켓몬 のんびりドール メタモン（ニンゲンへんしん・ハット）",
+            "zh": "Pokopia 悠闲玩偶 百变怪(变身人类·帽子)",
+            "ko": "포코피아 느긋한 인형 메타몽(인간 변신·모자)",
             "en": "ぽこ あ Pokemon のんびりドール メタモン (ニンゲンへんしん ハット)"
           },
           "release_date": null,
@@ -6230,8 +6673,8 @@
           },
           "names": {
             "ja": "モンコレ ぽこ あ ポケモン コレクション メタモン(ラプラスへんしん)",
-            "zh": "宝可梦 Moncolle 小手办 Pokopia 收藏 百变怪(拉普拉斯へんしん)",
-            "ko": "モンコレ ぽこ あ 포켓몬 コレクション メタモン(ラプラスへんしん)",
+            "zh": "宝可梦 Moncolle 小手办 Pokopia 收藏 百变怪(变身拉普拉斯)",
+            "ko": "몬콜레 포코피아 컬렉션 메타몽(라프라스 변신)",
             "en": "モンコレ ぽこ あ Pokemon コレクション メタモン(ラプラスへんしん)"
           },
           "release_date": null,
@@ -6269,8 +6712,8 @@
           },
           "names": {
             "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
-            "zh": "劇場版 魔法少女小圆〈瓦尔普吉斯的回天〉 ワス ノンスケールフィギュア",
-            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 瓦斯 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉 와스 논스케일 피규어",
             "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア"
           },
           "release_date": "2027-11",
@@ -11532,8 +11975,8 @@
           },
           "names": {
             "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
-            "zh": "劇場版 魔法少女小圆〈瓦尔普吉斯的回天〉 ワス ノンスケールフィギュア",
-            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 瓦斯 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉 와스 논스케일 피규어",
             "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア"
           },
           "release_date": "2027-11",
@@ -16354,7 +16797,7 @@
           "names": {
             "ja": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
             "zh": "【万代南梦宫游乐场限定】机动战士高达 MSMECHANICAL BUST 强袭自由高达 SPECIAL",
-            "ko": "【バンダイナムコアミューズメント한정】기동전사 건담 MSメカニカルバスト 스트라이크 프리덤건담 SPECIAL",
+            "ko": "【반다이남코 어뮤즈먼트 한정】기동전사 건담 MS 메커니컬 버스트 스트라이크 프리덤 건담 SPECIAL",
             "en": "[バンダイナムコアミューズメントLimited]Mobile Suit Gundam MSメカニカルバスト Strike Freedom Gundam SPECIAL"
           },
           "release_date": "2027-01",
@@ -16394,8 +16837,8 @@
           },
           "names": {
             "ja": "BX-00 【アプリ・イベント限定】 サイクロプスアイ7-55FB メタルコート:グリーン",
-            "zh": "BX-00 【App/活动限定】 サイクロプスアイ7-55FB 金属镀层:绿色",
-            "ko": "BX-00 【アプリ・イベント한정】 サイクロプスアイ7-55FB メタルコート:グリーン",
+            "zh": "BX-00 【App/活动限定】 Cyclops Eye 7-55FB 金属镀层:绿色",
+            "ko": "BX-00 【앱·이벤트 한정】 사이클롭스 아이 7-55FB 메탈 코트:그린",
             "en": "BX-00 [アプリ イベントLimited] サイクロプスアイ7-55FB メタルコート:グリーン"
           },
           "release_date": "2026-12-23",
@@ -16439,7 +16882,7 @@
           "names": {
             "ja": "BX-00 【アプリ・イベント限定】 ストリングランチャー ホワイト×ゴールド",
             "zh": "BX-00 【App/活动限定】 拉线发射器 白色×金色",
-            "ko": "BX-00 【アプリ・イベント한정】 ストリングランチャー ホワイト×ゴールド",
+            "ko": "BX-00 【앱·이벤트 한정】 스트링 런처 화이트×골드",
             "en": "BX-00 [アプリ イベントLimited] ストリングランチャー ホワイト×ゴールド"
           },
           "release_date": "2026-12-23",
@@ -16483,7 +16926,7 @@
           "names": {
             "ja": "UX-00 【アプリ・イベント限定】 メテオドラグーン3-70J メタルコート:オレンジ",
             "zh": "UX-00 【App/活动限定】 陨星龙骑士3-70J 金属镀层:橙色",
-            "ko": "UX-00 【アプリ・イベント한정】 メテオドラグーン3-70J メタルコート:オレンジ",
+            "ko": "UX-00 【앱·이벤트 한정】 메테오 드라군 3-70J 메탈 코트:오렌지",
             "en": "UX-00 [アプリ イベントLimited] メテオドラグーン3-70J メタルコート:オレンジ"
           },
           "release_date": "2026-12-23",
@@ -16528,7 +16971,7 @@
           "names": {
             "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
             "zh": "HG 1 / 144 村雨改(初期生产型)",
-            "ko": "HG 1/144 무라사메 改(初期生産型)",
+            "ko": "HG 1/144 무라사메 개(초기 생산형)",
             "en": "HG 1 / 144 ムラサメ改(初期生産型)"
           },
           "release_date": "2026-12-19",
@@ -16568,7 +17011,7 @@
           "names": {
             "ja": "GUNDAM × hololive production カプセルラバーマスコット2",
             "zh": "GUNDAM × hololive production 扭蛋橡胶挂件2",
-            "ko": "건담 × hololive production カプセルラバーマスコット2",
+            "ko": "GUNDAM × hololive production 캡슐 러버 마스코트 2",
             "en": "GUNDAM × hololive production カプセルラバーマスコット2"
           },
           "release_date": "2026-12",
@@ -17126,7 +17569,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 「ポケモン The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
-            "zh": "포켓몬 스토어 「宝可梦 The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
+            "zh": "宝可梦商店「宝可梦 The Orchestra」灯光手办(手持指挥棒的皮卡丘)",
             "ko": "포켓몬 스토어 「포켓몬 The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)",
             "en": "포켓몬 스토어 「Pokémon The Orchestra」 라이트 피규어(지휘봉을 든 피카츄)"
           },
@@ -17163,7 +17606,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 「ポケモン The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
-            "zh": "포켓몬 스토어 「宝可梦 The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
+            "zh": "宝可梦商店「宝可梦 The Orchestra」毛绒玩偶(手持指挥棒的皮卡丘)",
             "ko": "포켓몬 스토어 「포켓몬 The Orchestra」 봉제인형(지휘봉을 든 피카츄)",
             "en": "포켓몬 스토어 「Pokémon The Orchestra」 봉제인형(지휘봉을 든 피카츄)"
           },
@@ -17200,7 +17643,7 @@
           },
           "names": {
             "ja": "[뱃지 Box] ポケモン Lucky Box",
-            "zh": "[뱃지 Box] 宝可梦 Lucky Box",
+            "zh": "[徽章 Box] 宝可梦 Lucky Box",
             "ko": "[뱃지 Box] 포켓몬 Lucky Box",
             "en": "[뱃지 Box] Pokémon Lucky Box"
           },
@@ -17237,7 +17680,7 @@
           },
           "names": {
             "ja": "[봉제인형 Box] ポケモン Lucky Box",
-            "zh": "[봉제인형 Box] 宝可梦 Lucky Box",
+            "zh": "[毛绒玩偶 Box] 宝可梦 Lucky Box",
             "ko": "[봉제인형 Box] 포켓몬 Lucky Box",
             "en": "[봉제인형 Box] Pokémon Lucky Box"
           },
@@ -17274,7 +17717,7 @@
           },
           "names": {
             "ja": "[키링 Box] ポケモン Lucky Box",
-            "zh": "[키링 Box] 宝可梦 Lucky Box",
+            "zh": "[钥匙扣 Box] 宝可梦 Lucky Box",
             "ko": "[키링 Box] 포켓몬 Lucky Box",
             "en": "[키링 Box] Pokémon Lucky Box"
           },
@@ -17311,7 +17754,7 @@
           },
           "names": {
             "ja": "[피규어 Box] ポケモン Lucky Box",
-            "zh": "[피규어 Box] 宝可梦 Lucky Box",
+            "zh": "[手办 Box] 宝可梦 Lucky Box",
             "ko": "[피규어 Box] 포켓몬 Lucky Box",
             "en": "[피규어 Box] Pokémon Lucky Box"
           },
@@ -17428,8 +17871,8 @@
           },
           "names": {
             "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
-            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
-            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
             "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
           },
           "release_date": "2026-12-12",
@@ -21944,7 +22387,7 @@
           "names": {
             "ja": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
             "zh": "【万代南梦宫游乐场限定】机动战士高达 MSMECHANICAL BUST 强袭自由高达 SPECIAL",
-            "ko": "【バンダイナムコアミューズメント한정】기동전사 건담 MSメカニカルバスト 스트라이크 프리덤건담 SPECIAL",
+            "ko": "【반다이남코 어뮤즈먼트 한정】기동전사 건담 MS 메커니컬 버스트 스트라이크 프리덤 건담 SPECIAL",
             "en": "[バンダイナムコアミューズメントLimited]Mobile Suit Gundam MSメカニカルバスト Strike Freedom Gundam SPECIAL"
           },
           "release_date": "2027-01",
@@ -22024,8 +22467,8 @@
           },
           "names": {
             "ja": "BX-00 【アプリ・イベント限定】 サイクロプスアイ7-55FB メタルコート:グリーン",
-            "zh": "BX-00 【App/活动限定】 サイクロプスアイ7-55FB 金属镀层:绿色",
-            "ko": "BX-00 【アプリ・イベント한정】 サイクロプスアイ7-55FB メタルコート:グリーン",
+            "zh": "BX-00 【App/活动限定】 Cyclops Eye 7-55FB 金属镀层:绿色",
+            "ko": "BX-00 【앱·이벤트 한정】 사이클롭스 아이 7-55FB 메탈 코트:그린",
             "en": "BX-00 [アプリ イベントLimited] サイクロプスアイ7-55FB メタルコート:グリーン"
           },
           "release_date": "2026-12-23",
@@ -22069,7 +22512,7 @@
           "names": {
             "ja": "BX-00 【アプリ・イベント限定】 ストリングランチャー ホワイト×ゴールド",
             "zh": "BX-00 【App/活动限定】 拉线发射器 白色×金色",
-            "ko": "BX-00 【アプリ・イベント한정】 ストリングランチャー ホワイト×ゴールド",
+            "ko": "BX-00 【앱·이벤트 한정】 스트링 런처 화이트×골드",
             "en": "BX-00 [アプリ イベントLimited] ストリングランチャー ホワイト×ゴールド"
           },
           "release_date": "2026-12-23",
@@ -22113,7 +22556,7 @@
           "names": {
             "ja": "UX-00 【アプリ・イベント限定】 メテオドラグーン3-70J メタルコート:オレンジ",
             "zh": "UX-00 【App/活动限定】 陨星龙骑士3-70J 金属镀层:橙色",
-            "ko": "UX-00 【アプリ・イベント한정】 メテオドラグーン3-70J メタルコート:オレンジ",
+            "ko": "UX-00 【앱·이벤트 한정】 메테오 드라군 3-70J 메탈 코트:오렌지",
             "en": "UX-00 [アプリ イベントLimited] メテオドラグーン3-70J メタルコート:オレンジ"
           },
           "release_date": "2026-12-23",
@@ -22158,7 +22601,7 @@
           "names": {
             "ja": "HG 1 / 144 ムラサメ改(初期生産型)",
             "zh": "HG 1 / 144 村雨改(初期生产型)",
-            "ko": "HG 1/144 무라사메 改(初期生産型)",
+            "ko": "HG 1/144 무라사메 개(초기 생산형)",
             "en": "HG 1 / 144 ムラサメ改(初期生産型)"
           },
           "release_date": "2026-12-19",
@@ -22197,8 +22640,8 @@
           },
           "names": {
             "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
-            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
-            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
             "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
           },
           "release_date": "2026-12-12",
@@ -22241,7 +22684,7 @@
           "names": {
             "ja": "GUNDAM × hololive production カプセルラバーマスコット2",
             "zh": "GUNDAM × hololive production 扭蛋橡胶挂件2",
-            "ko": "건담 × hololive production カプセルラバーマスコット2",
+            "ko": "GUNDAM × hololive production 캡슐 러버 마스코트 2",
             "en": "GUNDAM × hololive production カプセルラバーマスコット2"
           },
           "release_date": "2026-12",
@@ -23829,8 +24272,8 @@
           },
           "names": {
             "ja": "ポケピース／ファニーフェイス／ボールチェーンマスコット／ポッチャマ",
-            "zh": "Poképeace/ファニーフェイス/珠链挂件/波加曼",
-            "ko": "ポケピース / ファニーフェイス / 볼チェーンマスコット / ポッチャマ",
+            "zh": "Poképeace/搞怪表情/珠链挂件/波加曼",
+            "ko": "포케피스/퍼니 페이스/볼체인 마스코트/팽도리",
             "en": "ポケピース／ファニーフェイス／Ballチェーンマスコット／ポッチャマ"
           },
           "release_date": null,
@@ -24244,7 +24687,7 @@
           "names": {
             "ja": "カラビナ付きマスコット ツタージャ",
             "zh": "带登山扣挂件 藤藤蛇",
-            "ko": "カラビナ付きマスコット ツタージャ",
+            "ko": "카라비너 마스코트 주리비얀",
             "en": "カラビナ付きマスコット ツタージャ"
           },
           "release_date": null,
@@ -24281,7 +24724,7 @@
           "names": {
             "ja": "ポケピース／ボールチェーンマスコット／プリン",
             "zh": "Poképeace/珠链挂件/胖丁",
-            "ko": "ポケピース / 볼チェーンマスコット / プリン",
+            "ko": "포케피스/볼체인 마스코트/푸린",
             "en": "ポケピース／Ballチェーンマスコット／プリン"
           },
           "release_date": null,
@@ -24780,7 +25223,7 @@
           "names": {
             "ja": "ポケットモンスター もふぐっと カラーセレクションぬいぐるみ white～トゲキッス・ユキハミ～",
             "zh": "宝可梦 蓬松 色彩精选毛绒玩偶 white~波克基斯·雪吞虫~",
-            "ko": "ポケットモンスター もふぐっと カラーセレクションぬいぐるみ white~トゲキッス・ユキハミ~",
+            "ko": "포켓몬스터 모후굿 컬러 셀렉션 봉제인형 white~토게키스·누니머기~",
             "en": "ポケットモンスター もふぐっと カラーセレクションぬいぐるみ white - トゲキッス ユキハミ -"
           },
           "release_date": "2026-12-24",
@@ -24816,8 +25259,8 @@
           },
           "names": {
             "ja": "ねんどろいど カービィ べーしっく",
-            "zh": "ねんどろいど カービィ べーしっく",
-            "ko": "ねんどろいど カービィ べーしっく",
+            "zh": "粘土人 卡比 基础款",
+            "ko": "넨도로이드 커비 베이식",
             "en": "Nendoroid Kirby [Basic]"
           },
           "release_date": null,
@@ -24854,8 +25297,8 @@
           },
           "names": {
             "ja": "ねんどろいど ワドルディ べーしっく",
-            "zh": "ねんどろいど ワドルディ べーしっく",
-            "ko": "ねんどろいど ワドルディ べーしっく",
+            "zh": "粘土人 瓦豆鲁迪 基础款",
+            "ko": "넨도로이드 와들디 베이식",
             "en": "Nendoroid Waddle Dee [Basic]"
           },
           "release_date": null,
@@ -24892,8 +25335,8 @@
           },
           "names": {
             "ja": "ふわふわ抱きぬいぐるみ ドオー",
-            "zh": "软绵绵抱き毛绒玩偶 土王",
-            "ko": "ふわふわ抱きぬいぐるみ ドオー",
+            "zh": "软绵绵抱抱毛绒玩偶 土王",
+            "ko": "푹신푹신 안는 봉제인형 토오",
             "en": "ふわふわ抱きぬいぐるみ ドオー"
           },
           "release_date": null,
@@ -24930,7 +25373,7 @@
           "names": {
             "ja": "マスコット エネコ",
             "zh": "挂件 向尾喵",
-            "ko": "マスコット エネコ",
+            "ko": "마스코트 에나비",
             "en": "マスコット エネコ"
           },
           "release_date": null,
@@ -24969,7 +25412,7 @@
           "names": {
             "ja": "HG 1 / 144 ガンダムアシュタロン",
             "zh": "HG 1 / 144 阿斯塔隆高达",
-            "ko": "HG 1/144 건담アシュタロン",
+            "ko": "HG 1/144 건담 아슈타론",
             "en": "HG 1 / 144 Gundamアシュタロン"
           },
           "release_date": "2026-11-28",
@@ -25838,8 +26281,8 @@
           },
           "names": {
             "ja": "魔法少女まどか☆マギカ － ナイトライト － 鹿目まどか",
-            "zh": "魔法少女小圆 - ナイトライト - 鹿目圆",
-            "ko": "魔法少女まどか☆マギカ - ナイトライト - 鹿目まどか",
+            "zh": "魔法少女小圆 - 小夜灯 - 鹿目圆",
+            "ko": "마법소녀 마도카☆마기카 - 나이트 라이트 - 카나메 마도카",
             "en": "魔法少女まどか☆マギカ － ナイトライト － 鹿目まどか"
           },
           "release_date": null,
@@ -26099,8 +26542,8 @@
           },
           "names": {
             "ja": "【BOX】魔法少女まどか☆マギカ － ぬいぐるみセット（6個入）",
-            "zh": "【BOX】魔法少女小圆 - ぬいぐるみセット(6個入)",
-            "ko": "【BOX】魔法少女まどか☆マギカ - ぬいぐるみ세트（6個入）",
+            "zh": "【BOX】魔法少女小圆 - 毛绒玩偶套装(6个装)",
+            "ko": "【BOX】마법소녀 마도카☆마기카 - 봉제인형 세트(6개입)",
             "en": "[BOX]魔法少女まどか☆マギカ － ぬいぐるみSet (6個入)"
           },
           "release_date": null,
@@ -26136,8 +26579,8 @@
           },
           "names": {
             "ja": "魔法少女まどか☆マギカ － ナイトライト － 鹿目まどか",
-            "zh": "魔法少女小圆 - ナイトライト - 鹿目圆",
-            "ko": "魔法少女まどか☆マギカ - ナイトライト - 鹿目まどか",
+            "zh": "魔法少女小圆 - 小夜灯 - 鹿目圆",
+            "ko": "마법소녀 마도카☆마기카 - 나이트 라이트 - 카나메 마도카",
             "en": "魔法少女まどか☆マギカ － ナイトライト － 鹿目まどか"
           },
           "release_date": null,
@@ -26173,8 +26616,8 @@
           },
           "names": {
             "ja": "魔法少女まどか☆マギカ － ぬいぐるみ",
-            "zh": "魔法少女小圆 - ぬいぐるみ",
-            "ko": "魔法少女まどか☆マギカ - ぬいぐるみ",
+            "zh": "魔法少女小圆 - 毛绒玩偶",
+            "ko": "마법소녀 마도카☆마기카 - 봉제인형",
             "en": "魔法少女まどか☆マギカ － ぬいぐるみ"
           },
           "release_date": null,
@@ -26210,8 +26653,8 @@
           },
           "names": {
             "ja": "魔法少女まどか☆マギカ － フィギュアシット － 鹿目まどか",
-            "zh": "魔法少女小圆 - フィギュアシット - 鹿目圆",
-            "ko": "魔法少女まどか☆マギカ - フィギュアシット - 鹿目まどか",
+            "zh": "魔法少女小圆 - 坐姿手办 - 鹿目圆",
+            "ko": "마법소녀 마도카☆마기카 - 피규어 싯 - 카나메 마도카",
             "en": "魔法少女まどか☆マギカ － フィギュアシット － 鹿目まどか"
           },
           "release_date": null,
@@ -26250,7 +26693,7 @@
           "names": {
             "ja": "ポケットモンスター 組立可動！メガライチュウX・メガライチュウY",
             "zh": "宝可梦 組立可動!超级雷丘X·超级雷丘Y",
-            "ko": "ポケットモンスター 組立可動!メガライチュウX・メガライチュウY",
+            "ko": "포켓몬스터 조립 가동! 메가라이츄X·메가라이츄Y",
             "en": "ポケットモンスター 組立可動！メガライチュウX メガライチュウY"
           },
           "release_date": "2026-12",
@@ -26627,7 +27070,7 @@
           "names": {
             "ja": "636 ぬいぐるみ ポケモン fit メラルバ",
             "zh": "636 毛绒玩偶 宝可梦 fit 燃烧虫",
-            "ko": "636 ぬいぐるみ 포켓몬 fit メラルバ",
+            "ko": "636 봉제인형 Pokémon fit 활화르바",
             "en": "636 ぬいぐるみ Pokémon fit メラルバ"
           },
           "release_date": null,
@@ -26664,7 +27107,7 @@
           "names": {
             "ja": "N響×ポケモン ぬいぐるみ ピカチュウ",
             "zh": "N響×宝可梦 毛绒玩偶 皮卡丘",
-            "ko": "N響×포켓몬 ぬいぐるみ ピカチュウ",
+            "ko": "N향×포켓몬 봉제인형 피카츄",
             "en": "N響×Pokemon ぬいぐるみ ピカチュウ"
           },
           "release_date": null,
@@ -26701,7 +27144,7 @@
           "names": {
             "ja": "ぬいぐるみ(S) ウパー(パルデアのすがた)",
             "zh": "毛绒玩偶(S) 乌波(帕底亚的样子)",
-            "ko": "ぬいぐるみ(S) ウパー(パルデアのすがた)",
+            "ko": "봉제인형(S) 우파(팔데아의 모습)",
             "en": "ぬいぐるみ(S) ウパー(パルデアのすがた)"
           },
           "release_date": null,
@@ -27572,7 +28015,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 알로라지방(솔가레오, 루나아라)",
-            "zh": "포켓몬 30주년 전설세트 알로라지방(솔가레오, 루나아라)",
+            "zh": "宝可梦 30周年传说套装 阿罗拉地区(索尔迦雷欧、露奈雅拉)",
             "ko": "포켓몬 30주년 전설세트 알로라지방(솔가레오, 루나아라)",
             "en": "포켓몬 30주년 전설세트 알로라지방(솔가레오, 루나아라)"
           },
@@ -27609,7 +28052,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 하나지방(레시라무, 제크로무)",
-            "zh": "포켓몬 30주년 전설세트 하나지방(레시라무, 제크로무)",
+            "zh": "宝可梦 30周年传说套装 合众地区(莱希拉姆、捷克罗姆)",
             "ko": "포켓몬 30주년 전설세트 하나지방(레시라무, 제크로무)",
             "en": "포켓몬 30주년 전설세트 하나지방(레시라무, 제크로무)"
           },
@@ -27646,7 +28089,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 진화세트 관동지방(이상해꽃, 리자몽, 거북왕)",
-            "zh": "포켓몬 30주년 진화세트 관동지방(이상해꽃, 리자몽, 거북왕)",
+            "zh": "宝可梦 30周年进化套装 关都地区(妙蛙花、喷火龙、水箭龟)",
             "ko": "포켓몬 30주년 진화세트 관동지방(이상해꽃, 리자몽, 거북왕)",
             "en": "포켓몬 30주년 진화세트 관동지방(이상해꽃, 리자몽, 거북왕)"
           },
@@ -27720,8 +28163,8 @@
           },
           "names": {
             "ja": "Journey with You！Anniversary 新たなる旅立ち BOX",
-            "zh": "Journey with You!Anniversary 新たなる旅立ち BOX",
-            "ko": "Journey with You!Anniversary 新たなる旅立ち BOX",
+            "zh": "Journey with You! Anniversary 新的旅程 BOX",
+            "ko": "Journey with You! Anniversary 새로운 여행의 시작 BOX",
             "en": "Journey with You！Anniversary 新たなる旅立ち BOX"
           },
           "release_date": null,
@@ -27758,7 +28201,7 @@
           "names": {
             "ja": "Mocchi-Mocchi-Style／マスコット／モンスターボール",
             "zh": "Mocchi-Mocchi-Style/挂件/精灵球",
-            "ko": "Mocchi-Mocchi-Style / マスコット / モンスター볼",
+            "ko": "Mocchi-Mocchi-Style/마스코트/몬스터볼",
             "en": "Mocchi-Mocchi-Style／マスコット／モンスターBall"
           },
           "release_date": null,
@@ -27794,8 +28237,8 @@
           },
           "names": {
             "ja": "ぬいぐるみ ハブロウ",
-            "zh": "毛绒玩偶 ハブロウ",
-            "ko": "ぬいぐるみ ハブロウ",
+            "zh": "毛绒玩偶 Haburou",
+            "ko": "봉제인형 하브로우",
             "en": "ぬいぐるみ ハブロウ"
           },
           "release_date": null,
@@ -27831,8 +28274,8 @@
           },
           "names": {
             "ja": "ぬいぐるみ ポムケン",
-            "zh": "毛绒玩偶 ポムケン",
-            "ko": "ぬいぐるみ ポムケン",
+            "zh": "毛绒玩偶 Pomuken",
+            "ko": "봉제인형 포무켄",
             "en": "ぬいぐるみ ポムケン"
           },
           "release_date": null,
@@ -27868,8 +28311,8 @@
           },
           "names": {
             "ja": "ぬいぐるみ ミオリー",
-            "zh": "毛绒玩偶 ミオリー",
-            "ko": "ぬいぐるみ ミオリー",
+            "zh": "毛绒玩偶 Miorii",
+            "ko": "봉제인형 미오리",
             "en": "ぬいぐるみ ミオリー"
           },
           "release_date": null,
@@ -27905,8 +28348,8 @@
           },
           "names": {
             "ja": "ポケピース／アイドルマイクチャーム／プリン",
-            "zh": "Poképeace/アイドルマイクチャーム/胖丁",
-            "ko": "ポケピース / アイドルマイクチャーム / プリン",
+            "zh": "Poképeace/偶像麦克风挂饰/胖丁",
+            "ko": "포케피스/아이돌 마이크 참/푸린",
             "en": "ポケピース／アイドルマイクチャーム／プリン"
           },
           "release_date": null,
@@ -27943,7 +28386,7 @@
           "names": {
             "ja": "マスコット ウリムー",
             "zh": "挂件 小山猪",
-            "ko": "マスコット ウリムー",
+            "ko": "마스코트 꾸꾸리",
             "en": "マスコット ウリムー"
           },
           "release_date": null,
@@ -27980,7 +28423,7 @@
           "names": {
             "ja": "マスコット ジラーチ",
             "zh": "挂件 基拉祈",
-            "ko": "マスコット ジラーチ",
+            "ko": "마스코트 지라치",
             "en": "マスコット ジラーチ"
           },
           "release_date": null,
@@ -28017,7 +28460,7 @@
           "names": {
             "ja": "マスコット チラーミィ",
             "zh": "挂件 泡沫栗鼠",
-            "ko": "マスコット チラーミィ",
+            "ko": "마스코트 치라미",
             "en": "マスコット チラーミィ"
           },
           "release_date": null,
@@ -28054,7 +28497,7 @@
           "names": {
             "ja": "マスコット ライチュウ",
             "zh": "挂件 雷丘",
-            "ko": "マスコット ライチュウ",
+            "ko": "마스코트 라이츄",
             "en": "マスコット ライチュウ"
           },
           "release_date": null,
@@ -28133,8 +28576,8 @@
           },
           "names": {
             "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
-            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
-            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
             "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
           },
           "release_date": "2026-12-12",
@@ -28980,8 +29423,8 @@
           },
           "names": {
             "ja": "ポケットモンスター いろんなおかおぬいぐるみ～ニャース・ヌメラ～",
-            "zh": "宝可梦 いろんなおかお毛绒玩偶~喵喵·黏黏宝~",
-            "ko": "ポケットモンスター いろんなおかおぬいぐるみ~ニャース・ヌメラ~",
+            "zh": "宝可梦 多表情毛绒玩偶~喵喵·黏黏宝~",
+            "ko": "포켓몬스터 여러 가지 표정 봉제인형~나옹·미끄메라~",
             "en": "ポケットモンスター いろんなおかおぬいぐるみ - ニャース ヌメラ -"
           },
           "release_date": "2026-12-24",
@@ -29018,7 +29461,7 @@
           "names": {
             "ja": "ポケットモンスター カラーセレクションぬいぐるみ white～トサキント・トゲチック・クマシュン～",
             "zh": "宝可梦 色彩精选毛绒玩偶 white~角金鱼·波克基古·喷嚏熊~",
-            "ko": "ポケットモンスター カラーセレクションぬいぐるみ white~トサキント・トゲチック・クマシュン~",
+            "ko": "포켓몬스터 컬러 셀렉션 봉제인형 white~콘치·토게틱·코고미~",
             "en": "ポケットモンスター カラーセレクションぬいぐるみ white - トサキント トゲチック クマシュン -"
           },
           "release_date": "2026-12-24",
@@ -29055,7 +29498,7 @@
           "names": {
             "ja": "ポケットモンスター めちゃもふぐっとぬいぐるみ～コイキング～",
             "zh": "宝可梦 超蓬松毛绒玩偶~鲤鱼王~",
-            "ko": "ポケットモンスター めちゃもふぐっとぬいぐるみ~コイキング~",
+            "ko": "포켓몬스터 메차 모후굿 봉제인형~잉어킹~",
             "en": "ポケットモンスター めちゃもふぐっとぬいぐるみ - コイキング -"
           },
           "release_date": "2026-12-24",
@@ -29091,7 +29534,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)",
-            "zh": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)",
+            "zh": "宝可梦中心 包装磁贴收藏 1996-2002(随机款)",
             "ko": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)",
             "en": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)"
           },
@@ -29128,7 +29571,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)",
-            "zh": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)",
+            "zh": "宝可梦中心 包装磁贴收藏 2006-2016(随机款)",
             "ko": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)",
             "en": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)"
           },
@@ -29165,7 +29608,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)",
-            "zh": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)",
+            "zh": "宝可梦中心 包装磁贴收藏 2019-2025(随机款)",
             "ko": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)",
             "en": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)"
           },
@@ -29202,7 +29645,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 미니 크로스백 포켓몬스터",
-            "zh": "포켓몬센터 패키지 미니 크로스백 포켓몬스터",
+            "zh": "宝可梦中心 包装 迷你斜挎包 宝可梦",
             "ko": "포켓몬센터 패키지 미니 크로스백 포켓몬스터",
             "en": "포켓몬센터 패키지 미니 크로스백 포켓몬스터"
           },
@@ -29239,7 +29682,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 캡모자 포켓몬스터",
-            "zh": "포켓몬센터 패키지 캡모자 포켓몬스터",
+            "zh": "宝可梦中心 包装 棒球帽 宝可梦",
             "ko": "포켓몬센터 패키지 캡모자 포켓몬스터",
             "en": "포켓몬센터 패키지 캡모자 포켓몬스터"
           },
@@ -29276,7 +29719,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 ポケモン LEGENDS Z-A",
-            "zh": "포켓몬센터 패키지 핀 宝可梦 LEGENDS Z-A",
+            "zh": "宝可梦中心 包装徽章 宝可梦传说 Z-A",
             "ko": "포켓몬센터 패키지 핀 포켓몬 LEGENDS Z-A",
             "en": "포켓몬센터 패키지 핀 Pokémon LEGENDS Z-A"
           },
@@ -29313,7 +29756,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 ポケモン LEGENDS 아르세우스",
-            "zh": "포켓몬센터 패키지 핀 宝可梦 LEGENDS 아르세우스",
+            "zh": "宝可梦中心 包装徽章 宝可梦传说 阿尔宙斯",
             "ko": "포켓몬센터 패키지 핀 포켓몬 LEGENDS 아르세우스",
             "en": "포켓몬센터 패키지 핀 Pokémon LEGENDS 아르세우스"
           },
@@ -29350,7 +29793,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025",
-            "zh": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025",
+            "zh": "宝可梦中心 包装徽章 全收藏 1996-2025",
             "ko": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025",
             "en": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025"
           },
@@ -29387,7 +29830,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 X・Y",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 X·Y",
+            "zh": "宝可梦中心 包装徽章 宝可梦 X·Y",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 X・Y",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 X Y"
           },
@@ -29424,7 +29867,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 금・은・크리스탈",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 금·은·크리스탈",
+            "zh": "宝可梦中心 包装徽章 宝可梦 金·银·水晶",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 금·은·크리스탈",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 금 은 크리스탈"
           },
@@ -29461,7 +29904,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 레드・그린・블루・피카츄",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 레드·그린·블루·피카츄",
+            "zh": "宝可梦中心 包装徽章 宝可梦 红·绿·蓝·皮卡丘",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 레드·그린·블루·피카츄",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 레드 그린 블루 피카츄"
           },
@@ -29498,7 +29941,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄・레츠고! 이브이",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄·레츠고! 이브이",
+            "zh": "宝可梦中心 包装徽章 宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄·레츠고! 이브이",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄 레츠고! 이브이"
           },
@@ -29535,7 +29978,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 루비・사파이어・에메랄드",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 루비·사파이어·에메랄드",
+            "zh": "宝可梦中心 包装徽章 宝可梦 红宝石·蓝宝石·绿宝石",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 루비·사파이어·에메랄드",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 루비 사파이어 에메랄드"
           },
@@ -29572,7 +30015,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 브릴리언트 다이아몬드・샤이닝 펄",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 브릴리언트 다이아몬드·샤이닝 펄",
+            "zh": "宝可梦中心 包装徽章 宝可梦 晶灿钻石·明亮珍珠",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 브릴리언트 다이아몬드·샤이닝 펄",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 브릴리언트 다이아몬드 샤이닝 펄"
           },
@@ -29609,7 +30052,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 블랙・화이트・블랙 2・화이트 2",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 블랙·화이트·블랙 2·화이트 2",
+            "zh": "宝可梦中心 包装徽章 宝可梦 黑·白·黑2·白2",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 블랙·화이트·블랙 2·화이트 2",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 블랙 화이트 블랙 2 화이트 2"
           },
@@ -29646,7 +30089,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 오메가루비・알파사파이어",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 오메가루비·알파사파이어",
+            "zh": "宝可梦中心 包装徽章 宝可梦 终极红宝石·始源蓝宝石",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 오메가루비·알파사파이어",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 오메가루비 알파사파이어"
           },
@@ -29683,7 +30126,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 파이어레드・리프그린",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 파이어레드·리프그린",
+            "zh": "宝可梦中心 包装徽章 宝可梦 火红·叶绿",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 파이어레드·리프그린",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 파이어레드 리프그린"
           },
@@ -29720,7 +30163,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 하트골드・소울실버",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 하트골드·소울실버",
+            "zh": "宝可梦中心 包装徽章 宝可梦 心金·魂银",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 하트골드·소울실버",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 하트골드 소울실버"
           },
@@ -29757,7 +30200,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터DP 디아루가・펄기아・Pt기라티나",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터DP 디아루가·펄기아·Pt기라티나",
+            "zh": "宝可梦中心 包装徽章 宝可梦DP 帝牙卢卡·帕路奇亚·Pt骑拉帝纳",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터DP 디아루가·펄기아·Pt기라티나",
             "en": "포켓몬센터 패키지 핀 포켓몬스터DP 디아루가 펄기아 Pt기라티나"
           },
@@ -29794,7 +30237,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터소드・실드",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터소드·실드",
+            "zh": "宝可梦中心 包装徽章 宝可梦 剑·盾",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터소드·실드",
             "en": "포켓몬센터 패키지 핀 포켓몬스터소드 실드"
           },
@@ -29831,7 +30274,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터스칼렛・바이올렛",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터스칼렛·바이올렛",
+            "zh": "宝可梦中心 包装徽章 宝可梦 朱·紫",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터스칼렛·바이올렛",
             "en": "포켓몬센터 패키지 핀 포켓몬스터스칼렛 바이올렛"
           },
@@ -29868,7 +30311,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터썬・문・울트라썬・울트라문",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터썬·문·울트라썬·울트라문",
+            "zh": "宝可梦中心 包装徽章 宝可梦 太阳·月亮·究极之日·究极之月",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터썬·문·울트라썬·울트라문",
             "en": "포켓몬센터 패키지 핀 포켓몬스터썬 문 울트라썬 울트라문"
           },
@@ -29905,7 +30348,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2006-2016(랜덤 상품)",
-            "zh": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2006-2016(랜덤 상품)",
+            "zh": "宝可梦中心 包装&游戏卡钥匙扣收藏 2006-2016(随机款)",
             "ko": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2006-2016(랜덤 상품)",
             "en": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2006-2016(랜덤 상품)"
           },
@@ -29942,7 +30385,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2019-2025(랜덤 상품)",
-            "zh": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2019-2025(랜덤 상품)",
+            "zh": "宝可梦中心 包装&游戏卡钥匙扣收藏 2019-2025(随机款)",
             "ko": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2019-2025(랜덤 상품)",
             "en": "포켓몬센터 패키지&게임 카드 키홀더 컬렉션 2019-2025(랜덤 상품)"
           },
@@ -29979,7 +30422,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&카트리지 키홀더 컬렉션 1996-2002(랜덤 상품)",
-            "zh": "포켓몬센터 패키지&카트리지 키홀더 컬렉션 1996-2002(랜덤 상품)",
+            "zh": "宝可梦中心 包装&卡带钥匙扣收藏 1996-2002(随机款)",
             "ko": "포켓몬센터 패키지&카트리지 키홀더 컬렉션 1996-2002(랜덤 상품)",
             "en": "포켓몬센터 패키지&카트리지 키홀더 컬렉션 1996-2002(랜덤 상품)"
           },
@@ -30016,7 +30459,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 ポケモン LEGENDS Z-A Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 宝可梦 LEGENDS Z-A Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦传说 Z-A Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬 LEGENDS Z-A Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 Pokémon LEGENDS Z-A Unisex L"
           },
@@ -30053,7 +30496,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 ポケモン LEGENDS 아르세우스 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 宝可梦 LEGENDS 아르세우스 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦传说 阿尔宙斯 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬 LEGENDS 아르세우스 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 Pokémon LEGENDS 아르세우스 Unisex L"
           },
@@ -30090,7 +30533,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 X Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 X Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 X Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 X Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 X Unisex L"
           },
@@ -30127,7 +30570,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 Y Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 Y Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 Y Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 Y Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 Y Unisex L"
           },
@@ -30164,7 +30607,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 그린 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 그린 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 绿 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 그린 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 그린 Unisex L"
           },
@@ -30201,7 +30644,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 금 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 금 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 金 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 금 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 금 Unisex L"
           },
@@ -30238,7 +30681,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 레드 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 레드 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 红 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 레드 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 레드 Unisex L"
           },
@@ -30275,7 +30718,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 루비 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 루비 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 红宝石 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 루비 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 루비 Unisex L"
           },
@@ -30312,7 +30755,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 블랙 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 블랙 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 黑 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 블랙 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 블랙 Unisex L"
           },
@@ -30349,7 +30792,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 사파이어 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 사파이어 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 蓝宝石 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 사파이어 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 사파이어 Unisex L"
           },
@@ -30386,7 +30829,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 은 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 은 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 银 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 은 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 은 Unisex L"
           },
@@ -30423,7 +30866,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 화이트 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 화이트 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 白 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 화이트 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터 화이트 Unisex L"
           },
@@ -30460,7 +30903,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 디아루가 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 디아루가 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 钻石 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 디아루가 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 디아루가 Unisex L"
           },
@@ -30497,7 +30940,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 펄기아 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 펄기아 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 珍珠 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 펄기아 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터DP 펄기아 Unisex L"
           },
@@ -30534,7 +30977,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터문 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터문 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 月亮 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터문 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터문 Unisex L"
           },
@@ -30571,7 +31014,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터바이올렛 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터바이올렛 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 紫 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터바이올렛 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터바이올렛 Unisex L"
           },
@@ -30608,7 +31051,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터소드 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터소드 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 剑 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터소드 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터소드 Unisex L"
           },
@@ -30645,7 +31088,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터스칼렛 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터스칼렛 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 朱 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터스칼렛 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터스칼렛 Unisex L"
           },
@@ -30682,7 +31125,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터실드 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터실드 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 盾 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터실드 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터실드 Unisex L"
           },
@@ -30719,7 +31162,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터썬 Unisex L",
-            "zh": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터썬 Unisex L",
+            "zh": "宝可梦中心 包装&T恤 收纳袋装 宝可梦 太阳 Unisex L",
             "ko": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터썬 Unisex L",
             "en": "포켓몬센터 패키지&티셔츠 in 파우치 포켓몬스터썬 Unisex L"
           },
@@ -30830,7 +31273,7 @@
           },
           "names": {
             "ja": "몬콜레 MS 기념 외출하는 피카츄",
-            "zh": "몬콜레 MS 기념 외출하는 피카츄",
+            "zh": "宝可梦 Moncolle 小手办 MS 纪念 出游的皮卡丘",
             "ko": "몬콜레 MS 기념 외출하는 피카츄",
             "en": "몬콜레 MS 기념 외출하는 피카츄"
           },
@@ -30867,7 +31310,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
-            "zh": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
+            "zh": "宝可梦 30周年传说套装 伽勒尔地区(苍响、藏玛然特)",
             "ko": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
             "en": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)"
           },
@@ -30904,7 +31347,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
-            "zh": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
+            "zh": "宝可梦 30周年传说套装 神奥地区(帝牙卢卡、帕路奇亚)",
             "ko": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
             "en": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)"
           },
@@ -30941,7 +31384,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
-            "zh": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
+            "zh": "宝可梦 30周年传说套装 帕底亚地区(故勒顿、密勒顿)",
             "ko": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
             "en": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)"
           },
@@ -30978,7 +31421,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
-            "zh": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
+            "zh": "宝可梦 30周年传说套装 丰缘地区(固拉多、盖欧卡)",
             "ko": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
             "en": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)"
           },
@@ -31015,7 +31458,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 2027년 탁상 캘린더",
-            "zh": "포켓몬 스토어 2027년 탁상 캘린더",
+            "zh": "宝可梦商店 2027年台历",
             "ko": "포켓몬 스토어 2027년 탁상 캘린더",
             "en": "포켓몬 스토어 2027년 탁상 캘린더"
           },
@@ -31052,7 +31495,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
-            "zh": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "zh": "宝可梦商店 2027年台历&日记本套装",
             "ko": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
             "en": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
           },
@@ -32532,7 +32975,7 @@
           },
           "names": {
             "ja": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)",
-            "zh": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)",
+            "zh": "宝可梦 Moncolle 小手办 30周年传说套装 城都地区(凤王、洛奇亚)",
             "ko": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)",
             "en": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)"
           },
@@ -32613,8 +33056,8 @@
           },
           "names": {
             "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
-            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
-            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
             "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
           },
           "release_date": "2026-12-12",
@@ -33173,7 +33616,7 @@
           },
           "names": {
             "ja": "포켓몬 LCD 파트너즈 몬스터볼",
-            "zh": "포켓몬 LCD 파트너즈 몬스터볼",
+            "zh": "宝可梦 LCD 伙伴 精灵球",
             "ko": "포켓몬 LCD 파트너즈 몬스터볼",
             "en": "포켓몬 LCD 파트너즈 몬스터볼"
           },
@@ -33531,8 +33974,8 @@
           },
           "names": {
             "ja": "HG 1 / 144 ティエルヴァ",
-            "zh": "HG 1 / 144 ティエルヴァ",
-            "ko": "HG 1/144 ティエルヴァ",
+            "zh": "HG 1/144 提尔瓦",
+            "ko": "HG 1/144 티엘바",
             "en": "HG 1 / 144 ティエルヴァ"
           },
           "release_date": "2027-06",
@@ -33572,8 +34015,8 @@
           },
           "names": {
             "ja": "機動戦士ガンダム GフレームFA リグ・コンティオ【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA リグ・コンティオ【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 GフレームFA リグ・コンティオ【프리미엄 반다이한정】",
+            "zh": "机动战士高达 G FRAME FA 里格·康提欧【PREMIUM BANDAI 限定】",
+            "ko": "기동전사 건담 G프레임FA 리그 콘티오【프리미엄 반다이 한정】",
             "en": "Mobile Suit Gundam GフレームFA リグ コンティオ[Premium BandaiLimited]"
           },
           "release_date": "2027-05",
@@ -33924,8 +34367,8 @@
           },
           "names": {
             "ja": "機動戦士ガンダム GフレームFA リグ・コンティオ【プレミアムバンダイ限定】",
-            "zh": "机动战士高达 G FRAME FA リグ・コンティオ【PREMIUM BANDAI 限定】",
-            "ko": "기동전사 건담 GフレームFA リグ・コンティオ【프리미엄 반다이한정】",
+            "zh": "机动战士高达 G FRAME FA 里格·康提欧【PREMIUM BANDAI 限定】",
+            "ko": "기동전사 건담 G프레임FA 리그 콘티오【프리미엄 반다이 한정】",
             "en": "Mobile Suit Gundam GフレームFA リグ コンティオ[Premium BandaiLimited]"
           },
           "release_date": "2027-05",
@@ -33964,7 +34407,7 @@
           "names": {
             "ja": "Figure-rise Standard プルツー",
             "zh": "Figure-rise Standard 普露托",
-            "ko": "Figure-rise Standard プルツー",
+            "ko": "Figure-rise Standard 플루투",
             "en": "Figure-rise Standard プルツー"
           },
           "release_date": "2027-02",
@@ -34001,8 +34444,8 @@
           },
           "names": {
             "ja": "STRICT-G BASIC『機動戦士ガンダムＺＺ』ポケット付き刺繍Tシャツ ＺＺロゴ",
-            "zh": "STRICT-G BASIC『机动战士高达ZZ』ポケット付き刺绣T恤 ZZ标志",
-            "ko": "STRICT-G BASIC『기동전사 건담ZZ』ポケット付き刺繍Tシャツ ZZロゴ",
+            "zh": "STRICT-G BASIC『机动战士高达ZZ』带口袋刺绣T恤 ZZ标志",
+            "ko": "STRICT-G BASIC『기동전사 건담 ZZ』 포켓 자수 티셔츠 ZZ 로고",
             "en": "STRICT-G BASIC『Mobile Suit GundamＺＺ』ポケット付き刺繍Tシャツ ＺＺロゴ"
           },
           "release_date": "2027-02",
@@ -34039,8 +34482,8 @@
           },
           "names": {
             "ja": "STRICT-G かまわぬ『機動戦士ガンダムZZ』手ぬぐい エンブレム",
-            "zh": "STRICT-G かまわぬ『机动战士高达ZZ』手ぬぐい 徽章",
-            "ko": "STRICT-G かまわぬ『기동전사 건담ZZ』手ぬぐい エンブレム",
+            "zh": "STRICT-G KAMAWANU『机动战士高达ZZ』手巾 徽章",
+            "ko": "STRICT-G 카마와누『기동전사 건담 ZZ』 테누구이 엠블럼",
             "en": "STRICT-G かまわぬ『Mobile Suit Gundam ZZ』手ぬぐい エンブレム"
           },
           "release_date": "2027-02",
@@ -34077,8 +34520,8 @@
           },
           "names": {
             "ja": "STRICT-G かまわぬ『機動戦士ガンダムZZ』手ぬぐい 手習帖",
-            "zh": "STRICT-G かまわぬ『机动战士高达ZZ』手ぬぐい 手習帖",
-            "ko": "STRICT-G かまわぬ『기동전사 건담ZZ』手ぬぐい 手習帖",
+            "zh": "STRICT-G KAMAWANU『机动战士高达ZZ』手巾 习字帖",
+            "ko": "STRICT-G 카마와누『기동전사 건담 ZZ』 테누구이 습자첩",
             "en": "STRICT-G かまわぬ『Mobile Suit Gundam ZZ』手ぬぐい 手習帖"
           },
           "release_date": "2027-02",
@@ -34116,7 +34559,7 @@
           "names": {
             "ja": "STRICT-G『機動戦士ガンダム』MSデフォルメワンポイントTシャツ ガンダム",
             "zh": "STRICT-G『机动战士高达』MSQ版小图案T恤 高达",
-            "ko": "STRICT-G『기동전사 건담』MSデフォルメワンポイントTシャツ 건담",
+            "ko": "STRICT-G『기동전사 건담』 MS 데포르메 원포인트 티셔츠 건담",
             "en": "STRICT-G『Mobile Suit Gundam』MSデフォルメワンポイントTシャツ Gundam"
           },
           "release_date": "2027-02",
@@ -34153,8 +34596,8 @@
           },
           "names": {
             "ja": "STRICT-G『機動戦士ガンダムZZ』アロハシャツ キュベレイMk-II",
-            "zh": "STRICT-G『机动战士高达ZZ』アロハシャツ 京宝梵Mk-II",
-            "ko": "STRICT-G『기동전사 건담ZZ』アロハシャツ 큐베레이Mk-II",
+            "zh": "STRICT-G『机动战士高达ZZ』夏威夷衫 京宝梵Mk-II",
+            "ko": "STRICT-G『기동전사 건담 ZZ』 알로하 셔츠 큐베레이 Mk-II",
             "en": "STRICT-G『Mobile Suit Gundam ZZ』アロハシャツ QubeleyMk-II"
           },
           "release_date": "2027-02",
@@ -34191,8 +34634,8 @@
           },
           "names": {
             "ja": "STRICT-G『機動戦士ガンダムＺＺ』ナイロン刺繍トートバッグ MSN-00100 百式",
-            "zh": "STRICT-G『机动战士高达ZZ』ナイロン刺绣托特包 MSN-00100 百式",
-            "ko": "STRICT-G『기동전사 건담ZZ』ナイロン刺繍トートバッグ MSN-00100 백식",
+            "zh": "STRICT-G『机动战士高达ZZ』尼龙刺绣托特包 MSN-00100 百式",
+            "ko": "STRICT-G『기동전사 건담 ZZ』 나일론 자수 토트백 MSN-00100 백식",
             "en": "STRICT-G『Mobile Suit GundamＺＺ』ナイロン刺繍トートバッグ MSN-00100 Hyaku Shiki"
           },
           "release_date": "2027-02",
@@ -34229,8 +34672,8 @@
           },
           "names": {
             "ja": "STRICT-G『機動戦士ガンダムＺＺ』ナイロン刺繍トートバッグ MSZ-010 ＺＺガンダム",
-            "zh": "STRICT-G『机动战士高达ZZ』ナイロン刺绣托特包 MSZ-010 ZZ高达",
-            "ko": "STRICT-G『기동전사 건담ZZ』ナイロン刺繍トートバッグ MSZ-010 ZZ건담",
+            "zh": "STRICT-G『机动战士高达ZZ』尼龙刺绣托特包 MSZ-010 ZZ高达",
+            "ko": "STRICT-G『기동전사 건담 ZZ』 나일론 자수 토트백 MSZ-010 ZZ건담",
             "en": "STRICT-G『Mobile Suit GundamＺＺ』ナイロン刺繍トートバッグ MSZ-010 ＺＺGundam"
           },
           "release_date": "2027-02",
@@ -34267,8 +34710,8 @@
           },
           "names": {
             "ja": "STRICT-G『機動戦士ガンダムZZ』フェイスピンズコレクション ZZガンダム",
-            "zh": "STRICT-G『机动战士高达ZZ』フェイスピンズコレクション ZZ高达",
-            "ko": "STRICT-G『기동전사 건담ZZ』フェイスピンズコレクション ZZ건담",
+            "zh": "STRICT-G『机动战士高达ZZ』头像徽章收藏 ZZ高达",
+            "ko": "STRICT-G『기동전사 건담 ZZ』 페이스 핀즈 컬렉션 ZZ건담",
             "en": "STRICT-G『Mobile Suit Gundam ZZ』フェイスピンズコレクション ZZ Gundam"
           },
           "release_date": "2027-02",
@@ -34305,8 +34748,8 @@
           },
           "names": {
             "ja": "STRICT-G『機動戦士ガンダムZZ』フェイスピンズコレクション ドーベンウルフ",
-            "zh": "STRICT-G『机动战士高达ZZ』フェイスピンズコレクション 德本·沃尔夫",
-            "ko": "STRICT-G『기동전사 건담ZZ』フェイスピンズコレクション ドーベンウルフ",
+            "zh": "STRICT-G『机动战士高达ZZ』头像徽章收藏 德本·沃尔夫",
+            "ko": "STRICT-G『기동전사 건담 ZZ』 페이스 핀즈 컬렉션 도벤 울프",
             "en": "STRICT-G『Mobile Suit Gundam ZZ』フェイスピンズコレクション ドーベンウルフ"
           },
           "release_date": "2027-02",
@@ -34343,8 +34786,8 @@
           },
           "names": {
             "ja": "STRICT-G『機動戦士ガンダムＺＺ』ミニショルダーバッグ ハマーン・カーン マスク",
-            "zh": "STRICT-G『机动战士高达ZZ』ミニショルダーバッグ 哈曼·坎 面具",
-            "ko": "STRICT-G『기동전사 건담ZZ』ミニショルダーバッグ ハマーン・カーン マスク",
+            "zh": "STRICT-G『机动战士高达ZZ』迷你单肩包 哈曼·坎 面具",
+            "ko": "STRICT-G『기동전사 건담 ZZ』 미니 숄더백 하만 칸 마스크",
             "en": "STRICT-G『Mobile Suit GundamＺＺ』ミニショルダーバッグ ハマーン カーン マスク"
           },
           "release_date": "2027-02",
@@ -34382,7 +34825,7 @@
           "names": {
             "ja": "STRICT-G『機動戦士ガンダムＺＺ』刺繍オープンカラーシャツ MSN-00100 百式",
             "zh": "STRICT-G『机动战士高达ZZ』刺绣古巴领衬衫 MSN-00100 百式",
-            "ko": "STRICT-G『기동전사 건담ZZ』刺繍オープンカラーシャツ MSN-00100 백식",
+            "ko": "STRICT-G『기동전사 건담 ZZ』 자수 오픈 칼라 셔츠 MSN-00100 백식",
             "en": "STRICT-G『Mobile Suit GundamＺＺ』刺繍オープンカラーシャツ MSN-00100 Hyaku Shiki"
           },
           "release_date": "2027-02",
@@ -34419,8 +34862,8 @@
           },
           "names": {
             "ja": "ガンダムシリーズ 官給品メスティン",
-            "zh": "高达系列 官給品メスティン",
-            "ko": "건담シリーズ 官給品メスティン",
+            "zh": "高达系列 官方配给饭盒",
+            "ko": "건담 시리즈 관급품 메스틴",
             "en": "Gundamシリーズ 官給品メスティン"
           },
           "release_date": "2027-02",
@@ -34531,8 +34974,8 @@
           },
           "names": {
             "ja": "Chibiぬいおすわりマスコット 初音ミク×ウイングガンダムゼロEW",
-            "zh": "Chibiぬいおすわり挂件 初音未来×飞翼零式高达EW",
-            "ko": "Chibiぬいおすわりマスコット 하츠네 미쿠×윙건담ゼロEW",
+            "zh": "Chibi坐姿玩偶挂件 初音未来×飞翼零式高达EW",
+            "ko": "Chibi 누이 앉은 마스코트 하츠네 미쿠×윙 건담 제로 EW",
             "en": "Chibiぬいおすわりマスコット Hatsune Miku×Wing GundamゼロEW"
           },
           "release_date": "2025-12",
@@ -34569,7 +35012,7 @@
           },
           "names": {
             "ja": "11910 포켓몬 멀티 캐링케이스 포코피아 A ver.",
-            "zh": "11910 포켓몬 멀티 캐링케이스 포코피아 A ver.",
+            "zh": "11910 宝可梦 多用收纳包 Pokopia A ver.",
             "ko": "11910 포켓몬 멀티 캐링케이스 포코피아 A ver.",
             "en": "11910 포켓몬 멀티 캐링케이스 포코피아 A ver."
           },
@@ -34606,7 +35049,7 @@
           },
           "names": {
             "ja": "11911 포켓몬 멀티 캐링케이스 포코피아 B ver.",
-            "zh": "11911 포켓몬 멀티 캐링케이스 포코피아 B ver.",
+            "zh": "11911 宝可梦 多用收纳包 Pokopia B ver.",
             "ko": "11911 포켓몬 멀티 캐링케이스 포코피아 B ver.",
             "en": "11911 포켓몬 멀티 캐링케이스 포코피아 B ver."
           },
@@ -34643,8 +35086,8 @@
           },
           "names": {
             "ja": "機動戦士Zガンダム 日めくり万年カレンダー カミーユ・ビダンの言葉",
-            "zh": "机动战士Z高达 日めくり万年カレンダー カミーユ・ビダンの言葉",
-            "ko": "機動戦士Z건담 日めくり万年カレンダー カミーユ・ビダンの言葉",
+            "zh": "机动战士Z高达 万年日历 卡缪·维丹语录",
+            "ko": "기동전사 Z건담 일력 만년 달력 카미유 비단의 말",
             "en": "機動戦士Z Gundam 日めくり万年カレンダー カミーユ ビダンの言葉"
           },
           "release_date": null,
@@ -35212,8 +35655,8 @@
           },
           "names": {
             "ja": "新約SDガンダム外伝 創世超竜譚 歪みし神の軍勢",
-            "zh": "新約SD高达外传 創世超竜譚 歪みし神の軍勢",
-            "ko": "新約SD건담外伝 創世超竜譚 歪みし神の軍勢",
+            "zh": "新约SD高达外传 创世超龙谭 扭曲之神的军势",
+            "ko": "신약 SD건담 외전 창세초룡담 일그러진 신의 군세",
             "en": "新約SD Gundam外伝 創世超竜譚 歪みし神の軍勢"
           },
           "release_date": "2019-07",
@@ -35250,8 +35693,8 @@
           },
           "names": {
             "ja": "HG タケシ",
-            "zh": "HG タケシ",
-            "ko": "HG タケシ (2016년)",
+            "zh": "HG 小刚",
+            "ko": "HG 웅 (2016년)",
             "en": "HG タケシ"
           },
           "release_date": "2016-02",
@@ -35288,8 +35731,8 @@
           },
           "names": {
             "ja": "HG タケシ",
-            "zh": "HG タケシ",
-            "ko": "HG タケシ (2015년)",
+            "zh": "HG 小刚",
+            "ko": "HG 웅 (2015년)",
             "en": "HG タケシ"
           },
           "release_date": "2015-11",
@@ -39444,7 +39887,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)",
-            "zh": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)",
+            "zh": "宝可梦中心 包装磁贴收藏 1996-2002(随机款)",
             "ko": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)",
             "en": "포켓몬센터 패키지 마그넷 컬렉션 1996-2002(랜덤 상품)"
           },
@@ -39481,7 +39924,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)",
-            "zh": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)",
+            "zh": "宝可梦中心 包装磁贴收藏 2006-2016(随机款)",
             "ko": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)",
             "en": "포켓몬센터 패키지 마그넷 컬렉션 2006-2016(랜덤 상품)"
           },
@@ -39518,7 +39961,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)",
-            "zh": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)",
+            "zh": "宝可梦中心 包装磁贴收藏 2019-2025(随机款)",
             "ko": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)",
             "en": "포켓몬센터 패키지 마그넷 컬렉션 2019-2025(랜덤 상품)"
           },
@@ -39555,7 +39998,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 미니 크로스백 포켓몬스터",
-            "zh": "포켓몬센터 패키지 미니 크로스백 포켓몬스터",
+            "zh": "宝可梦中心 包装 迷你斜挎包 宝可梦",
             "ko": "포켓몬센터 패키지 미니 크로스백 포켓몬스터",
             "en": "포켓몬센터 패키지 미니 크로스백 포켓몬스터"
           },
@@ -39592,7 +40035,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 캡모자 포켓몬스터",
-            "zh": "포켓몬센터 패키지 캡모자 포켓몬스터",
+            "zh": "宝可梦中心 包装 棒球帽 宝可梦",
             "ko": "포켓몬센터 패키지 캡모자 포켓몬스터",
             "en": "포켓몬센터 패키지 캡모자 포켓몬스터"
           },
@@ -39629,7 +40072,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 ポケモン LEGENDS Z-A",
-            "zh": "포켓몬센터 패키지 핀 宝可梦 LEGENDS Z-A",
+            "zh": "宝可梦中心 包装徽章 宝可梦传说 Z-A",
             "ko": "포켓몬센터 패키지 핀 포켓몬 LEGENDS Z-A",
             "en": "포켓몬센터 패키지 핀 Pokémon LEGENDS Z-A"
           },
@@ -39666,7 +40109,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 ポケモン LEGENDS 아르세우스",
-            "zh": "포켓몬센터 패키지 핀 宝可梦 LEGENDS 아르세우스",
+            "zh": "宝可梦中心 包装徽章 宝可梦传说 阿尔宙斯",
             "ko": "포켓몬센터 패키지 핀 포켓몬 LEGENDS 아르세우스",
             "en": "포켓몬센터 패키지 핀 Pokémon LEGENDS 아르세우스"
           },
@@ -39703,7 +40146,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025",
-            "zh": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025",
+            "zh": "宝可梦中心 包装徽章 全收藏 1996-2025",
             "ko": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025",
             "en": "포켓몬센터 패키지 핀 올 컬렉션 1996-2025"
           },
@@ -39740,7 +40183,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 X・Y",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 X·Y",
+            "zh": "宝可梦中心 包装徽章 宝可梦 X·Y",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 X・Y",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 X Y"
           },
@@ -39777,7 +40220,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 금・은・크리스탈",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 금·은·크리스탈",
+            "zh": "宝可梦中心 包装徽章 宝可梦 金·银·水晶",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 금·은·크리스탈",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 금 은 크리스탈"
           },
@@ -39814,7 +40257,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 레드・그린・블루・피카츄",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 레드·그린·블루·피카츄",
+            "zh": "宝可梦中心 包装徽章 宝可梦 红·绿·蓝·皮卡丘",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 레드·그린·블루·피카츄",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 레드 그린 블루 피카츄"
           },
@@ -39851,7 +40294,7 @@
           },
           "names": {
             "ja": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄・레츠고! 이브이",
-            "zh": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄·레츠고! 이브이",
+            "zh": "宝可梦中心 包装徽章 宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布",
             "ko": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄·레츠고! 이브이",
             "en": "포켓몬센터 패키지 핀 포켓몬스터 레츠고! 피카츄 레츠고! 이브이"
           },
@@ -39890,8 +40333,8 @@
           },
           "names": {
             "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
-            "zh": "劇場版 魔法少女小圆〈瓦尔普吉斯的回天〉 ワス ノンスケールフィギュア",
-            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 瓦斯 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉 와스 논스케일 피규어",
             "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア"
           },
           "release_date": "2027-11",
@@ -40607,8 +41050,8 @@
           },
           "names": {
             "ja": "Journey with You！Anniversary 未来への旅路 BOX",
-            "zh": "Journey with You!Anniversary 未来への旅路 BOX",
-            "ko": "Journey with You!Anniversary 未来への旅路 BOX",
+            "zh": "Journey with You! Anniversary 通往未来的旅途 BOX",
+            "ko": "Journey with You! Anniversary 미래로의 여정 BOX",
             "en": "Journey with You！Anniversary 未来への旅路 BOX"
           },
           "release_date": null,
@@ -40645,7 +41088,7 @@
           "names": {
             "ja": "ぬいぐるみ ジガルデ・10%フォルム",
             "zh": "毛绒玩偶 基格尔德10%形态",
-            "ko": "ぬいぐるみ ジガルデ・10%フォルム",
+            "ko": "봉제인형 지가르데·10%폼",
             "en": "ぬいぐるみ ジガルデ 10%フォルム"
           },
           "release_date": null,
@@ -40719,7 +41162,7 @@
           "names": {
             "ja": "モンコレ メガライチュウY",
             "zh": "宝可梦 Moncolle 小手办 超级雷丘Y",
-            "ko": "モンコレ メガライチュウY",
+            "ko": "몬콜레 메가라이츄Y",
             "en": "モンコレ メガライチュウY"
           },
           "release_date": null,
@@ -40888,8 +41331,8 @@
           },
           "names": {
             "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
-            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
-            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
             "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
           },
           "release_date": "2026-12",
@@ -41705,7 +42148,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
-            "zh": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
+            "zh": "宝可梦 30周年传说套装 伽勒尔地区(苍响、藏玛然特)",
             "ko": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)",
             "en": "포켓몬 30주년 전설세트 가라르지방(자시안, 자마젠타)"
           },
@@ -41742,7 +42185,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
-            "zh": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
+            "zh": "宝可梦 30周年传说套装 神奥地区(帝牙卢卡、帕路奇亚)",
             "ko": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)",
             "en": "포켓몬 30주년 전설세트 신오지방(디아루가, 펄기아)"
           },
@@ -41779,7 +42222,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
-            "zh": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
+            "zh": "宝可梦 30周年传说套装 帕底亚地区(故勒顿、密勒顿)",
             "ko": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)",
             "en": "포켓몬 30주년 전설세트 팔데아지방(코라이돈, 미라이돈)"
           },
@@ -41816,7 +42259,7 @@
           },
           "names": {
             "ja": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
-            "zh": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
+            "zh": "宝可梦 30周年传说套装 丰缘地区(固拉多、盖欧卡)",
             "ko": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)",
             "en": "포켓몬 30주년 전설세트 호연지방(그란돈, 가이오가)"
           },
@@ -41853,8 +42296,8 @@
           },
           "names": {
             "ja": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス",
-            "zh": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス",
-            "ko": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス",
+            "zh": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER 马戏团",
+            "ko": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER 서커스",
             "en": "30MM ARMORED CORE VI FIRES OF RUBICON RaD CC-3000 WRECKER サーカス"
           },
           "release_date": "2026-11-28",
@@ -41930,7 +42373,7 @@
           "names": {
             "ja": "HG 1 / 144 ガンダムアシュタロン",
             "zh": "HG 1 / 144 阿斯塔隆高达",
-            "ko": "HG 1/144 건담アシュタロン",
+            "ko": "HG 1/144 건담 아슈타론",
             "en": "HG 1 / 144 Gundamアシュタロン"
           },
           "release_date": "2026-11-28",
@@ -44585,8 +45028,8 @@
           },
           "names": {
             "ja": "ポケットモンスター いろんなおかおぬいぐるみ～ニャース・ヌメラ～",
-            "zh": "宝可梦 いろんなおかお毛绒玩偶~喵喵·黏黏宝~",
-            "ko": "ポケットモンスター いろんなおかおぬいぐるみ~ニャース・ヌメラ~",
+            "zh": "宝可梦 多表情毛绒玩偶~喵喵·黏黏宝~",
+            "ko": "포켓몬스터 여러 가지 표정 봉제인형~나옹·미끄메라~",
             "en": "ポケットモンスター いろんなおかおぬいぐるみ - ニャース ヌメラ -"
           },
           "release_date": "2026-12-24",
@@ -44623,7 +45066,7 @@
           "names": {
             "ja": "ポケットモンスター カラーセレクションぬいぐるみ white～トサキント・トゲチック・クマシュン～",
             "zh": "宝可梦 色彩精选毛绒玩偶 white~角金鱼·波克基古·喷嚏熊~",
-            "ko": "ポケットモンスター カラーセレクションぬいぐるみ white~トサキント・トゲチック・クマシュン~",
+            "ko": "포켓몬스터 컬러 셀렉션 봉제인형 white~콘치·토게틱·코고미~",
             "en": "ポケットモンスター カラーセレクションぬいぐるみ white - トサキント トゲチック クマシュン -"
           },
           "release_date": "2026-12-24",
@@ -44660,7 +45103,7 @@
           "names": {
             "ja": "ポケットモンスター めちゃもふぐっとぬいぐるみ～コイキング～",
             "zh": "宝可梦 超蓬松毛绒玩偶~鲤鱼王~",
-            "ko": "ポケットモンスター めちゃもふぐっとぬいぐるみ~コイキング~",
+            "ko": "포켓몬스터 메차 모후굿 봉제인형~잉어킹~",
             "en": "ポケットモンスター めちゃもふぐっとぬいぐるみ - コイキング -"
           },
           "release_date": "2026-12-24",
@@ -45728,8 +46171,8 @@
           },
           "names": {
             "ja": "MG 1 / 100 ガンダムリバティアストレイ レッドフレーム",
-            "zh": "MG 1 / 100 ガンダムリバティアストレイ 红色机",
-            "ko": "MG 1/100 건담リバティ아스트레이 レッドフレーム",
+            "zh": "MG 1/100 自由异端高达 红色机",
+            "ko": "MG 1/100 건담 리버티 어스트레이 레드 프레임",
             "en": "MG 1 / 100 GundamリバティAstray レッドフレーム"
           },
           "release_date": "2026-12",
@@ -45982,7 +46425,7 @@
           "names": {
             "ja": "機動戦士ガンダム MSメカニカルバスト10 デスティニーガンダム",
             "zh": "机动战士高达 MSMECHANICAL BUST10 命运高达",
-            "ko": "기동전사 건담 MSメカニカルバスト10 데스티니건담",
+            "ko": "기동전사 건담 MS 메커니컬 버스트 10 데스티니 건담",
             "en": "Mobile Suit Gundam MSメカニカルバスト10 Destiny Gundam"
           },
           "release_date": "2026-12",
@@ -46022,8 +46465,8 @@
           },
           "names": {
             "ja": "【フラットガシャポン】どうぶつの森 クリアラバーコースター2",
-            "zh": "【フラットガシャポン】どうぶつの森 クリアラバーコースター2",
-            "ko": "【フラットガシャポン】どうぶつの森 クリアラバーコースター2",
+            "zh": "【扁平扭蛋】动物森友会 透明橡胶杯垫2",
+            "ko": "【플랫 가샤폰】 동물의 숲 클리어 러버 코스터 2",
             "en": "【フラットガシャポン】どうぶつの森 クリアラバーコースター2"
           },
           "release_date": "2026-12",
@@ -46059,8 +46502,8 @@
           },
           "names": {
             "ja": "スーパーマリオ めじるしアクセサリー ～ヨッシーコレクション～",
-            "zh": "スーパーマリオ めじるしアクセサリー ~ヨッシーコレクション~",
-            "ko": "スーパーマリオ めじるしアクセサリー ~ヨッシーコレクション~",
+            "zh": "超级马力欧 标记饰品 ~耀西收藏~",
+            "ko": "슈퍼 마리오 표식 액세서리 ~요시 컬렉션~",
             "en": "スーパーマリオ めじるしアクセサリー ～ヨッシーコレクション～"
           },
           "release_date": "2026-12",
@@ -46096,8 +46539,8 @@
           },
           "names": {
             "ja": "ポケットモンスター しっぽみてみて！フィギュア4",
-            "zh": "宝可梦 しっぽみてみて!手办4",
-            "ko": "ポケットモンスター しっぽみてみて!フィギュア4",
+            "zh": "宝可梦 看看尾巴!手办4",
+            "ko": "포켓몬스터 꼬리 봐봐! 피규어 4",
             "en": "ポケットモンスター しっぽみてみて！フィギュア4"
           },
           "release_date": "2026-12",
@@ -46134,8 +46577,8 @@
           },
           "names": {
             "ja": "ポケットモンスター バトルコレクションライト2",
-            "zh": "宝可梦 バトルコレクションライト2",
-            "ko": "ポケットモンスター バトルコレクションライト2",
+            "zh": "宝可梦 对战收藏 LIGHT 2",
+            "ko": "포켓몬스터 배틀 컬렉션 라이트 2",
             "en": "ポケットモンスター バトルコレクションライト2"
           },
           "release_date": "2026-12",
@@ -46173,7 +46616,7 @@
           "names": {
             "ja": "ポケットモンスター 組立可動！メガライチュウX・メガライチュウY",
             "zh": "宝可梦 組立可動!超级雷丘X·超级雷丘Y",
-            "ko": "ポケットモンスター 組立可動!メガライチュウX・メガライチュウY",
+            "ko": "포켓몬스터 조립 가동! 메가라이츄X·메가라이츄Y",
             "en": "ポケットモンスター 組立可動！メガライチュウX メガライチュウY"
           },
           "release_date": "2026-12",
@@ -46211,7 +46654,7 @@
           "names": {
             "ja": "まちぼうけ ガンダムの場合5",
             "zh": "苦等系列 高达篇5",
-            "ko": "まちぼうけ 건담の場合5",
+            "ko": "마치보케 건담의 경우 5",
             "en": "まちぼうけ Gundamの場合5"
           },
           "release_date": "2026-12",
@@ -46286,8 +46729,8 @@
           },
           "names": {
             "ja": "機動戦士ガンダム カラフルマルチチャーム～ハロ～",
-            "zh": "机动战士高达 カラフルマルチチャーム~哈罗~",
-            "ko": "기동전사 건담 カラフルマルチチャーム~ハロ~",
+            "zh": "机动战士高达 彩色多用挂饰~哈罗~",
+            "ko": "기동전사 건담 컬러풀 멀티 참~하로~",
             "en": "Mobile Suit Gundam カラフルマルチチャーム - ハロ -"
           },
           "release_date": "2026-12",
@@ -46324,8 +46767,8 @@
           },
           "names": {
             "ja": "星のカービィ めじるしアクセサリー3 フロッキーver.",
-            "zh": "星のカービィ めじるしアクセサリー3 フロッキーver.",
-            "ko": "星のカービィ めじるしアクセサリー3 フロッキーver.",
+            "zh": "星之卡比 标记饰品3 植绒ver.",
+            "ko": "별의 커비 표식 액세서리 3 플로키 ver.",
             "en": "星のカービィ めじるしアクセサリー3 フロッキーver."
           },
           "release_date": "2026-12",
@@ -46398,8 +46841,8 @@
           },
           "names": {
             "ja": "Journey with You！Anniversary 未来への旅路 BOX",
-            "zh": "Journey with You!Anniversary 未来への旅路 BOX",
-            "ko": "Journey with You!Anniversary 未来への旅路 BOX",
+            "zh": "Journey with You! Anniversary 通往未来的旅途 BOX",
+            "ko": "Journey with You! Anniversary 미래로의 여정 BOX",
             "en": "Journey with You！Anniversary 未来への旅路 BOX"
           },
           "release_date": null,
@@ -46436,7 +46879,7 @@
           "names": {
             "ja": "ぬいぐるみ ジガルデ・10%フォルム",
             "zh": "毛绒玩偶 基格尔德10%形态",
-            "ko": "ぬいぐるみ ジガルデ・10%フォルム",
+            "ko": "봉제인형 지가르데·10%폼",
             "en": "ぬいぐるみ ジガルデ 10%フォルム"
           },
           "release_date": null,
@@ -46473,7 +46916,7 @@
           "names": {
             "ja": "モンコレ メガライチュウY",
             "zh": "宝可梦 Moncolle 小手办 超级雷丘Y",
-            "ko": "モンコレ メガライチュウY",
+            "ko": "몬콜레 메가라이츄Y",
             "en": "モンコレ メガライチュウY"
           },
           "release_date": null,
@@ -47192,7 +47635,7 @@
           "names": {
             "ja": "機動戦士ガンダム MSメカニカルバスト10 デスティニーガンダム",
             "zh": "机动战士高达 MSMECHANICAL BUST10 命运高达",
-            "ko": "기동전사 건담 MSメカニカルバスト10 데스티니건담",
+            "ko": "기동전사 건담 MS 메커니컬 버스트 10 데스티니 건담",
             "en": "Mobile Suit Gundam MSメカニカルバスト10 Destiny Gundam"
           },
           "release_date": "2026-12",
@@ -47461,8 +47904,8 @@
           },
           "names": {
             "ja": "ビーニーバウンサー （ハイパーボール）",
-            "zh": "ビーニーバウンサー (高级球)",
-            "ko": "ビーニーバウンサー （ハイパー볼）",
+            "zh": "豆豆弹跳玩偶 (高级球)",
+            "ko": "비니 바운서 (하이퍼볼)",
             "en": "ビーニーバウンサー (ハイパーBall)"
           },
           "release_date": null,
@@ -47584,8 +48027,8 @@
           },
           "names": {
             "ja": "HG 1 / 144 ティエルヴァ",
-            "zh": "HG 1 / 144 ティエルヴァ",
-            "ko": "HG 1/144 ティエルヴァ",
+            "zh": "HG 1/144 提尔瓦",
+            "ko": "HG 1/144 티엘바",
             "en": "HG 1 / 144 ティエルヴァ"
           },
           "release_date": "2027-06",
@@ -48587,7 +49030,7 @@
           "names": {
             "ja": "136 ぬいぐるみ ポケモン fit ブースター",
             "zh": "136 毛绒玩偶 宝可梦 fit 火伊布",
-            "ko": "136 ぬいぐるみ 포켓몬 fit ブースター",
+            "ko": "136 봉제인형 Pokémon fit 부스터",
             "en": "136 ぬいぐるみ Pokémon fit ブースター"
           },
           "release_date": null,
@@ -48660,8 +49103,8 @@
           },
           "names": {
             "ja": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ",
-            "zh": "おいかけっこ毛绒玩偶 PIKA PIKA Fresh Farm 来电汪と咩利羊",
-            "ko": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ",
+            "zh": "追逐毛绒玩偶 PIKA PIKA Fresh Farm 来电汪和咩利羊",
+            "ko": "술래잡기 봉제인형 PIKA PIKA Fresh Farm 멍파치와 메리프",
             "en": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ"
           },
           "release_date": null,
@@ -48698,7 +49141,7 @@
           "names": {
             "ja": "カラビナ付きマスコット ピカチュウ",
             "zh": "带登山扣挂件 皮卡丘",
-            "ko": "カラビナ付きマスコット ピカチュウ",
+            "ko": "카라비너 마스코트 피카츄",
             "en": "カラビナ付きマスコット ピカチュウ"
           },
           "release_date": null,
@@ -48734,8 +49177,8 @@
           },
           "names": {
             "ja": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ＆オボンのみ",
-            "zh": "き果収穫!リバーシブル毛绒玩偶 PIKA PIKA Fresh Farm 电飞鼠&文柚果",
-            "ko": "きのみ収穫!リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ&オボンのみ",
+            "zh": "树果收获!双面毛绒玩偶 PIKA PIKA Fresh Farm 电飞鼠&文柚果",
+            "ko": "나무열매 수확! 리버시블 봉제인형 PIKA PIKA Fresh Farm 에몽가&자뭉열매",
             "en": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ＆オボンのみ"
           },
           "release_date": null,
@@ -48771,8 +49214,8 @@
           },
           "names": {
             "ja": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス＆オレンのみ",
-            "zh": "き果収穫!リバーシブル毛绒玩偶 PIKA PIKA Fresh Farm 贪心栗鼠&オレン果",
-            "ko": "きのみ収穫!リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス&オレンのみ",
+            "zh": "树果收获!双面毛绒玩偶 PIKA PIKA Fresh Farm 贪心栗鼠&橙橙果",
+            "ko": "나무열매 수확! 리버시블 봉제인형 PIKA PIKA Fresh Farm 탐리스&오랭열매",
             "en": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス＆オレンのみ"
           },
           "release_date": null,
@@ -48808,8 +49251,8 @@
           },
           "names": {
             "ja": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ",
-            "zh": "毛绒玩偶 PIKA PIKA Fresh Farm 農場すがたの皮卡丘",
-            "ko": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ",
+            "zh": "毛绒玩偶 PIKA PIKA Fresh Farm 农场装扮皮卡丘",
+            "ko": "봉제인형 PIKA PIKA Fresh Farm 농장 차림 피카츄",
             "en": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ"
           },
           "release_date": null,
@@ -48920,7 +49363,7 @@
           "names": {
             "ja": "マスコット POKÉMON TRAINERS オルティガ",
             "zh": "挂件 POKÉMON TRAINERS 奥尔迪加",
-            "ko": "マスコット POKÉMON TRAINERS オルティガ",
+            "ko": "마스코트 POKÉMON TRAINERS 오르티가",
             "en": "マスコット POKÉMON TRAINERS オルティガ"
           },
           "release_date": null,
@@ -48957,7 +49400,7 @@
           "names": {
             "ja": "マスコット POKÉMON TRAINERS シュウメイ",
             "zh": "挂件 POKÉMON TRAINERS 秋明",
-            "ko": "マスコット POKÉMON TRAINERS シュウメイ",
+            "ko": "마스코트 POKÉMON TRAINERS 슈메이",
             "en": "マスコット POKÉMON TRAINERS シュウメイ"
           },
           "release_date": null,
@@ -48994,7 +49437,7 @@
           "names": {
             "ja": "マスコット チルット",
             "zh": "挂件 青绵鸟",
-            "ko": "マスコット チルット",
+            "ko": "마스코트 파비코",
             "en": "マスコット チルット"
           },
           "release_date": null,
@@ -49031,7 +49474,7 @@
           "names": {
             "ja": "マスコット プラスル",
             "zh": "挂件 正电拍拍",
-            "ko": "マスコット プラスル",
+            "ko": "마스코트 플러시",
             "en": "マスコット プラスル"
           },
           "release_date": null,
@@ -49068,7 +49511,7 @@
           "names": {
             "ja": "マスコット マイナン",
             "zh": "挂件 負电拍拍",
-            "ko": "マスコット マイナン",
+            "ko": "마스코트 마이농",
             "en": "マスコット マイナン"
           },
           "release_date": null,
@@ -49105,7 +49548,7 @@
           "names": {
             "ja": "マスコット ヤブクロン",
             "zh": "挂件 破破袋",
-            "ko": "マスコット ヤブクロン",
+            "ko": "마스코트 깨봉이",
             "en": "マスコット ヤブクロン"
           },
           "release_date": null,
@@ -49345,8 +49788,8 @@
           },
           "names": {
             "ja": "HG 1 / 144 ティエルヴァ",
-            "zh": "HG 1 / 144 ティエルヴァ",
-            "ko": "HG 1/144 ティエルヴァ",
+            "zh": "HG 1/144 提尔瓦",
+            "ko": "HG 1/144 티엘바",
             "en": "HG 1 / 144 ティエルヴァ"
           },
           "release_date": "2027-06",
@@ -49876,8 +50319,8 @@
           },
           "names": {
             "ja": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
-            "zh": "劇場版 魔法少女小圆〈瓦尔普吉斯的回天〉 ワス ノンスケールフィギュア",
-            "ko": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア",
+            "zh": "剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉 瓦斯 无比例手办",
+            "ko": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉 와스 논스케일 피규어",
             "en": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉 ワス ノンスケールフィギュア"
           },
           "release_date": "2027-11",
@@ -49914,7 +50357,7 @@
           "names": {
             "ja": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
             "zh": "POP UP PARADE SP 晓美焰 〈瓦尔普吉斯的回天〉Ver.",
-            "ko": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
+            "ko": "POP UP PARADE SP 아케미 호무라 〈발푸르기스의 회천〉Ver.",
             "en": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver."
           },
           "release_date": null,
@@ -49951,7 +50394,7 @@
           "names": {
             "ja": "マスコット POKÉMON TRAINERS オルティガ",
             "zh": "挂件 POKÉMON TRAINERS 奥尔迪加",
-            "ko": "マスコット POKÉMON TRAINERS オルティガ",
+            "ko": "마스코트 POKÉMON TRAINERS 오르티가",
             "en": "マスコット POKÉMON TRAINERS オルティガ"
           },
           "release_date": null,
@@ -49988,7 +50431,7 @@
           "names": {
             "ja": "マスコット チルット",
             "zh": "挂件 青绵鸟",
-            "ko": "マスコット チルット",
+            "ko": "마스코트 파비코",
             "en": "マスコット チルット"
           },
           "release_date": null,
@@ -50025,7 +50468,7 @@
           "names": {
             "ja": "マスコット プラスル",
             "zh": "挂件 正电拍拍",
-            "ko": "マスコット プラスル",
+            "ko": "마스코트 플러시",
             "en": "マスコット プラスル"
           },
           "release_date": null,
@@ -50062,7 +50505,7 @@
           "names": {
             "ja": "マスコット マイナン",
             "zh": "挂件 負电拍拍",
-            "ko": "マスコット マイナン",
+            "ko": "마스코트 마이농",
             "en": "マスコット マイナン"
           },
           "release_date": null,
@@ -50099,7 +50542,7 @@
           "names": {
             "ja": "マスコット ヤブクロン",
             "zh": "挂件 破破袋",
-            "ko": "マスコット ヤブクロン",
+            "ko": "마스코트 깨봉이",
             "en": "マスコット ヤブクロン"
           },
           "release_date": null,
@@ -54896,8 +55339,8 @@
           },
           "names": {
             "ja": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ",
-            "zh": "おいかけっこ毛绒玩偶 PIKA PIKA Fresh Farm 来电汪と咩利羊",
-            "ko": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ",
+            "zh": "追逐毛绒玩偶 PIKA PIKA Fresh Farm 来电汪和咩利羊",
+            "ko": "술래잡기 봉제인형 PIKA PIKA Fresh Farm 멍파치와 메리프",
             "en": "おいかけっこぬいぐるみ PIKA PIKA Fresh Farm ワンパチとメリープ"
           },
           "release_date": null,
@@ -54934,7 +55377,7 @@
           "names": {
             "ja": "カラビナ付きマスコット ピカチュウ",
             "zh": "带登山扣挂件 皮卡丘",
-            "ko": "カラビナ付きマスコット ピカチュウ",
+            "ko": "카라비너 마스코트 피카츄",
             "en": "カラビナ付きマスコット ピカチュウ"
           },
           "release_date": null,
@@ -54970,8 +55413,8 @@
           },
           "names": {
             "ja": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ＆オボンのみ",
-            "zh": "き果収穫!リバーシブル毛绒玩偶 PIKA PIKA Fresh Farm 电飞鼠&文柚果",
-            "ko": "きのみ収穫!リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ&オボンのみ",
+            "zh": "树果收获!双面毛绒玩偶 PIKA PIKA Fresh Farm 电飞鼠&文柚果",
+            "ko": "나무열매 수확! 리버시블 봉제인형 PIKA PIKA Fresh Farm 에몽가&자뭉열매",
             "en": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm エモンガ＆オボンのみ"
           },
           "release_date": null,
@@ -55007,8 +55450,8 @@
           },
           "names": {
             "ja": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス＆オレンのみ",
-            "zh": "き果収穫!リバーシブル毛绒玩偶 PIKA PIKA Fresh Farm 贪心栗鼠&オレン果",
-            "ko": "きのみ収穫!リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス&オレンのみ",
+            "zh": "树果收获!双面毛绒玩偶 PIKA PIKA Fresh Farm 贪心栗鼠&橙橙果",
+            "ko": "나무열매 수확! 리버시블 봉제인형 PIKA PIKA Fresh Farm 탐리스&오랭열매",
             "en": "きのみ収穫！リバーシブルぬいぐるみ PIKA PIKA Fresh Farm ホシガリス＆オレンのみ"
           },
           "release_date": null,
@@ -55044,8 +55487,8 @@
           },
           "names": {
             "ja": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ",
-            "zh": "毛绒玩偶 PIKA PIKA Fresh Farm 農場すがたの皮卡丘",
-            "ko": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ",
+            "zh": "毛绒玩偶 PIKA PIKA Fresh Farm 农场装扮皮卡丘",
+            "ko": "봉제인형 PIKA PIKA Fresh Farm 농장 차림 피카츄",
             "en": "ぬいぐるみ PIKA PIKA Fresh Farm 農場すがたのピカチュウ"
           },
           "release_date": null,
@@ -55082,7 +55525,7 @@
           "names": {
             "ja": "マスコット POKÉMON TRAINERS シュウメイ",
             "zh": "挂件 POKÉMON TRAINERS 秋明",
-            "ko": "マスコット POKÉMON TRAINERS シュウメイ",
+            "ko": "마스코트 POKÉMON TRAINERS 슈메이",
             "en": "マスコット POKÉMON TRAINERS シュウメイ"
           },
           "release_date": null,
@@ -55775,7 +56218,7 @@
           "names": {
             "ja": "HG 1 / 144 ジーライン・アサルトアーマー",
             "zh": "HG 1 / 144 G-Line·突击装甲",
-            "ko": "HG 1/144 ジーライン・ 어설트 アーマー",
+            "ko": "HG 1/144 지라인 어설트 아머",
             "en": "HG 1 / 144 ジーライン Assault アーマー"
           },
           "release_date": "2027-02",
@@ -55890,8 +56333,8 @@
           },
           "names": {
             "ja": "ポケットモンスター いろんなおかおぬいぐるみ～ニャース・ヌメラ～",
-            "zh": "宝可梦 いろんなおかお毛绒玩偶~喵喵·黏黏宝~",
-            "ko": "ポケットモンスター いろんなおかおぬいぐるみ~ニャース・ヌメラ~",
+            "zh": "宝可梦 多表情毛绒玩偶~喵喵·黏黏宝~",
+            "ko": "포켓몬스터 여러 가지 표정 봉제인형~나옹·미끄메라~",
             "en": "ポケットモンスター いろんなおかおぬいぐるみ - ニャース ヌメラ -"
           },
           "release_date": "2026-12-23",
@@ -55928,7 +56371,7 @@
           "names": {
             "ja": "ポケットモンスター カラーセレクションぬいぐるみ white～トサキント・トゲチック・クマシュン～",
             "zh": "宝可梦 色彩精选毛绒玩偶 white~角金鱼·波克基古·喷嚏熊~",
-            "ko": "ポケットモンスター カラーセレクションぬいぐるみ white~トサキント・トゲチック・クマシュン~",
+            "ko": "포켓몬스터 컬러 셀렉션 봉제인형 white~콘치·토게틱·코고미~",
             "en": "ポケットモンスター カラーセレクションぬいぐるみ white - トサキント トゲチック クマシュン -"
           },
           "release_date": "2026-12-23",
@@ -55965,7 +56408,7 @@
           "names": {
             "ja": "ポケットモンスター めちゃもふぐっとぬいぐるみ～コイキング～",
             "zh": "宝可梦 超蓬松毛绒玩偶~鲤鱼王~",
-            "ko": "ポケットモンスター めちゃもふぐっとぬいぐるみ~コイキング~",
+            "ko": "포켓몬스터 메차 모후굿 봉제인형~잉어킹~",
             "en": "ポケットモンスター めちゃもふぐっとぬいぐるみ - コイキング -"
           },
           "release_date": "2026-12-23",
@@ -56272,8 +56715,8 @@
           },
           "names": {
             "ja": "ポケットモンスター いろんなおかおぬいぐるみ～ニャース・ヌメラ～",
-            "zh": "宝可梦 いろんなおかお毛绒玩偶~喵喵·黏黏宝~",
-            "ko": "ポケットモンスター いろんなおかおぬいぐるみ~ニャース・ヌメラ~",
+            "zh": "宝可梦 多表情毛绒玩偶~喵喵·黏黏宝~",
+            "ko": "포켓몬스터 여러 가지 표정 봉제인형~나옹·미끄메라~",
             "en": "ポケットモンスター いろんなおかおぬいぐるみ - ニャース ヌメラ -"
           },
           "release_date": "2026-12-24",
@@ -56310,7 +56753,7 @@
           "names": {
             "ja": "ポケットモンスター カラーセレクションぬいぐるみ white～トサキント・トゲチック・クマシュン～",
             "zh": "宝可梦 色彩精选毛绒玩偶 white~角金鱼·波克基古·喷嚏熊~",
-            "ko": "ポケットモンスター カラーセレクションぬいぐるみ white~トサキント・トゲチック・クマシュン~",
+            "ko": "포켓몬스터 컬러 셀렉션 봉제인형 white~콘치·토게틱·코고미~",
             "en": "ポケットモンスター カラーセレクションぬいぐるみ white - トサキント トゲチック クマシュン -"
           },
           "release_date": "2026-12-24",
@@ -56347,7 +56790,7 @@
           "names": {
             "ja": "ポケットモンスター めちゃもふぐっとぬいぐるみ～コイキング～",
             "zh": "宝可梦 超蓬松毛绒玩偶~鲤鱼王~",
-            "ko": "ポケットモンスター めちゃもふぐっとぬいぐるみ~コイキング~",
+            "ko": "포켓몬스터 메차 모후굿 봉제인형~잉어킹~",
             "en": "ポケットモンスター めちゃもふぐっとぬいぐるみ - コイキング -"
           },
           "release_date": "2026-12-24",
@@ -56383,8 +56826,8 @@
           },
           "names": {
             "ja": "星のカービィ SOFVIMATES～カービィ（もぐもぐver.）～",
-            "zh": "星のカービィ SOFVIMATES~カービィ(もぐもぐver.)~",
-            "ko": "星のカービィ SOFVIMATES~カービィ（もぐもぐver.）~",
+            "zh": "星之卡比 SOFVIMATES~卡比(吃东西ver.)~",
+            "ko": "별의 커비 SOFVIMATES~커비(냠냠 ver.)~",
             "en": "星のカービィ SOFVIMATES～カービィ（もぐもぐver.）～"
           },
           "release_date": "2026-12-08",
@@ -57092,7 +57535,7 @@
           },
           "names": {
             "ja": "포켓몬 포코피아 몬콜레 MS 메타몽 변신(라프라스)",
-            "zh": "포켓몬 포코피아 몬콜레 MS 메타몽 변신(라프라스)",
+            "zh": "宝可梦 Pokopia Moncolle 小手办 MS 百变怪变身(拉普拉斯)",
             "ko": "포켓몬 포코피아 몬콜레 MS 메타몽 변신(라프라스)",
             "en": "포켓몬 포코피아 몬콜레 MS 메타몽 변신(라프라스)"
           },
@@ -57129,7 +57572,7 @@
           },
           "names": {
             "ja": "포켓몬 포코피아 몬콜레 MS 잠만보(이끼투성이)",
-            "zh": "포켓몬 포코피아 몬콜레 MS 잠만보(이끼투성이)",
+            "zh": "宝可梦 Pokopia Moncolle 小手办 MS 卡比兽(满身青苔)",
             "ko": "포켓몬 포코피아 몬콜레 MS 잠만보(이끼투성이)",
             "en": "포켓몬 포코피아 몬콜레 MS 잠만보(이끼투성이)"
           },
@@ -57277,7 +57720,7 @@
           },
           "names": {
             "ja": "81393 포켓몬 크레인 2026 Ver",
-            "zh": "81393 포켓몬 크레인 2026 Ver",
+            "zh": "81393 宝可梦 起重机 2026 Ver",
             "ko": "81393 포켓몬 크레인 2026 Ver",
             "en": "81393 포켓몬 크레인 2026 Ver"
           },
@@ -57427,8 +57870,8 @@
           },
           "names": {
             "ja": "POP UP PARADE SP くるみ割りの魔女",
-            "zh": "POP UP PARADE SP くるみ割りの魔女",
-            "ko": "POP UP PARADE SP くるみ割りの魔女",
+            "zh": "POP UP PARADE SP 胡桃夹子魔女",
+            "ko": "POP UP PARADE SP 호두까기 마녀",
             "en": "POP UP PARADE SP くるみ割りの魔女"
           },
           "release_date": null,
@@ -57503,7 +57946,7 @@
           "names": {
             "ja": "暁美ほむら you are not alone.",
             "zh": "晓美焰 you are not alone.",
-            "ko": "暁美ほむら you are not alone.",
+            "ko": "아케미 호무라 you are not alone.",
             "en": "暁美ほむら you are not alone."
           },
           "release_date": null,
@@ -57694,7 +58137,7 @@
           },
           "names": {
             "ja": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)",
-            "zh": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)",
+            "zh": "宝可梦 Moncolle 小手办 30周年传说套装 城都地区(凤王、洛奇亚)",
             "ko": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)",
             "en": "몬콜레 30주년 전설세트 성도지방(칠색조, 루기아)"
           },
@@ -57731,7 +58174,7 @@
           },
           "names": {
             "ja": "몬콜레 30주년 전설세트 칼로스지방(제르네아스, 이벨타르)",
-            "zh": "몬콜레 30주년 전설세트 칼로스지방(제르네아스, 이벨타르)",
+            "zh": "宝可梦 Moncolle 小手办 30周年传说套装 卡洛斯地区(哲尔尼亚斯、伊裴尔塔尔)",
             "ko": "몬콜레 30주년 전설세트 칼로스지방(제르네아스, 이벨타르)",
             "en": "몬콜레 30주년 전설세트 칼로스지방(제르네아스, 이벨타르)"
           },
@@ -57768,7 +58211,7 @@
           },
           "names": {
             "ja": "몬콜레 MS 야돈&잠만보 2종 세트",
-            "zh": "몬콜레 MS 야돈&잠만보 2종 세트",
+            "zh": "宝可梦 Moncolle 小手办 MS 呆呆兽&卡比兽 2款套装",
             "ko": "몬콜레 MS 야돈&잠만보 2종 세트",
             "en": "몬콜레 MS 야돈&잠만보 2종 세트"
           },
@@ -58065,7 +58508,7 @@
           "names": {
             "ja": "Huggy Good Smile 暁美ほむら",
             "zh": "Huggy Good Smile 晓美焰",
-            "ko": "Huggy Good Smile 暁美ほむら",
+            "ko": "Huggy Good Smile 아케미 호무라",
             "en": "Huggy Good Smile 暁美ほむら"
           },
           "release_date": null,
@@ -58102,7 +58545,7 @@
           "names": {
             "ja": "Huggy Good Smile 鹿目まどか",
             "zh": "Huggy Good Smile 鹿目圆",
-            "ko": "Huggy Good Smile 鹿目まどか",
+            "ko": "Huggy Good Smile 카나메 마도카",
             "en": "Huggy Good Smile 鹿目まどか"
           },
           "release_date": null,
@@ -58138,8 +58581,8 @@
           },
           "names": {
             "ja": "POP UP PARADE SP くるみ割りの魔女",
-            "zh": "POP UP PARADE SP くるみ割りの魔女",
-            "ko": "POP UP PARADE SP くるみ割りの魔女",
+            "zh": "POP UP PARADE SP 胡桃夹子魔女",
+            "ko": "POP UP PARADE SP 호두까기 마녀",
             "en": "POP UP PARADE SP くるみ割りの魔女"
           },
           "release_date": null,
@@ -58176,7 +58619,7 @@
           "names": {
             "ja": "POP UP PARADE 巴 マミ",
             "zh": "POP UP PARADE 巴麻美",
-            "ko": "POP UP PARADE 巴 マミ",
+            "ko": "POP UP PARADE 토모에 마미",
             "en": "POP UP PARADE 巴 マミ"
           },
           "release_date": null,
@@ -58212,8 +58655,8 @@
           },
           "names": {
             "ja": "ねんどろいど ホーリーマミ",
-            "zh": "粘土人 ホーリーマミ",
-            "ko": "ねんどろいど ホーリーマミ",
+            "zh": "粘土人 神圣麻美",
+            "ko": "넨도로이드 홀리 마미",
             "en": "ねんどろいど ホーリーマミ"
           },
           "release_date": null,
@@ -58249,8 +58692,8 @@
           },
           "names": {
             "ja": "ねんどろいどもあ ホーリーマミ マスケット銃パーツセット",
-            "zh": "ねんどろいどもあ ホーリーマミ マスケット銃パーツセット",
-            "ko": "ねんどろいどもあ ホーリーマミ マスケット銃파츠 세트",
+            "zh": "粘土人配件 神圣麻美 火枪零件组",
+            "ko": "넨도로이드 모어 홀리 마미 머스킷 총 파츠 세트",
             "en": "ねんどろいどもあ ホーリーマミ マスケット銃Parts Set"
           },
           "release_date": null,
@@ -58287,7 +58730,7 @@
           "names": {
             "ja": "暁美ほむら you are not alone.",
             "zh": "晓美焰 you are not alone.",
-            "ko": "暁美ほむら you are not alone.",
+            "ko": "아케미 호무라 you are not alone.",
             "en": "暁美ほむら you are not alone."
           },
           "release_date": null,
@@ -58324,7 +58767,7 @@
           "names": {
             "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Huggy Doll 鹿目まどか / 暁美ほむら",
             "zh": "劇場版 魔法少女小圆[新篇]叛逆的物语 Huggy Doll 鹿目圆 / 晓美焰",
-            "ko": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Huggy Doll 鹿目まどか / 暁美ほむら",
+            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 Huggy Doll 카나메 마도카 / 아케미 호무라",
             "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 Huggy Doll 鹿目まどか / 暁美ほむら"
           },
           "release_date": null,
@@ -58360,8 +58803,8 @@
           },
           "names": {
             "ja": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 トレーディング指人形",
-            "zh": "劇場版 魔法少女小圆[新篇]叛逆的物语 トレーディング指人形",
-            "ko": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 トレーディング指人形",
+            "zh": "剧场版 魔法少女小圆[新篇]叛逆的物语 收藏指偶",
+            "ko": "극장판 마법소녀 마도카☆마기카 [신편] 반역의 이야기 트레이딩 손가락 인형",
             "en": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語 トレーディング指人形"
           },
           "release_date": null,
@@ -69781,7 +70224,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 2027년 탁상 캘린더",
-            "zh": "포켓몬 스토어 2027년 탁상 캘린더",
+            "zh": "宝可梦商店 2027年台历",
             "ko": "포켓몬 스토어 2027년 탁상 캘린더",
             "en": "포켓몬 스토어 2027년 탁상 캘린더"
           },
@@ -69818,7 +70261,7 @@
           },
           "names": {
             "ja": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
-            "zh": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
+            "zh": "宝可梦商店 2027年台历&日记本套装",
             "ko": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트",
             "en": "포켓몬 스토어 2027년 탁상 캘린더&다이어리 세트"
           },
@@ -82745,7 +83188,7 @@
           },
           "names": {
             "ja": "포켓몬 LCD 파트너즈 몬스터볼",
-            "zh": "포켓몬 LCD 파트너즈 몬스터볼",
+            "zh": "宝可梦 LCD 伙伴 精灵球",
             "ko": "포켓몬 LCD 파트너즈 몬스터볼",
             "en": "포켓몬 LCD 파트너즈 몬스터볼"
           },
