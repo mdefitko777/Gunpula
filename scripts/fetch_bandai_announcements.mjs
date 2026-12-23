@@ -95,6 +95,8 @@ import {
   unofficialSource,
 } from "./lib/unofficial-feeds.mjs";
 import { NEWS_SOURCE_ID as NINTENDO_KR_NEWS_SOURCE_ID, NEWS_URL as NINTENDO_KR_NEWS_URL, parseNintendoNews } from "./lib/nintendo-kr.mjs";
+import { fillTitles } from "./lib/announcement-titles.mjs";
+import { readTitleSources, writePendingTitles } from "./lib/announcement-title-files.mjs";
 import { loadRobots, robotsAllows } from "./lib/robots.mjs";
 import {
   BEYBLADE_ORDER_TITLE,
@@ -1006,13 +1008,24 @@ try {
   errors.push({ source_id: "announcement_details", message: error.message });
   console.warn(`announcement_details: ${error.message}`);
 }
+// Korean and Chinese titles. Like the details, a failure leaves the Japanese ones and never stops the write.
+let titled = announcements;
+try {
+  const done = fillTitles(announcements, await readTitleSources());
+  titled = done.records;
+  await writePendingTitles(done.pending);
+  console.log(`Titles: ${Object.keys(done.pending).length} left to translate by hand.`);
+} catch (error) {
+  errors.push({ source_id: "announcement_titles", message: error.message });
+  console.warn(`announcement_titles: ${error.message}`);
+}
 // The file as it is on disk (`previous` was tidied on reading), for the stamp.
 await writeFile(OUTPUT_PATH, `${JSON.stringify(stampAnnouncements(await readJson(OUTPUT_PATH, null), {
   sources: SOURCES.map((source) => ({ source_id: source.id, name: source.name, url: source.url })),
   // A partial run (ANNOUNCEMENT_SOURCES, a light run) keeps the other sources' last errors.
   fetch_errors: carryFetchErrors(previous.fetch_errors, errors, ONLY_SOURCES),
   ...replacements,
-  announcements,
+  announcements: titled,
 }, new Date().toISOString()), null, 2)}\n`);
 
 console.log(`Wrote ${announcements.length} announcements to ${OUTPUT_PATH}`);
