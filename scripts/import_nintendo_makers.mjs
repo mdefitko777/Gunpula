@@ -11,6 +11,7 @@
 // robots.txt first, one request at a time per host at least 1.1 s apart (lib/polite-fetch.mjs); a
 // 403 / 429 / 503 or a bot check stops that host for the run and its records stay as they are.
 // Sold-out Kotobukiya kits the shop no longer lists come from data/nintendo/kotobukiya-manual.json.
+// IMPORT_PAUSED_HOSTS (run_importers.mjs, hostPauses) names hosts left out today; their records stay.
 import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { KIT_ALIASES_PATH, retiredKitIds } from "./lib/catalog-cleanup.mjs";
 import { parseGscDetail, parseGscCards } from "./lib/effect-parts.mjs";
@@ -167,7 +168,16 @@ async function main() {
   const existingById = new Map(catalog.kits.map((kit) => [kit.kit_id, kit]));
   const imported = [];
   // Each maker on its own: one that fails keeps yesterday's records.
-  for (const [label, run] of [["Kotobukiya", () => importKotobukiya(existingById, manual)], ["goodsmile.com", () => importGoodSmile(existingById)]]) {
+  const paused = new Set((process.env.IMPORT_PAUSED_HOSTS || "").split(",").filter(Boolean));
+  const makers = [
+    ["Kotobukiya", new URL(kotobukiyaFilterUrl(KOTOBUKIYA_WORK_FILTERS[0][0])).host, () => importKotobukiya(existingById, manual)],
+    ["goodsmile.com", new URL(GSC_BASE).host, () => importGoodSmile(existingById)],
+  ];
+  for (const [label, host, run] of makers) {
+    if (paused.has(host)) {
+      console.log(`${label}: ${host} paused today; its records stay as they are.`);
+      continue;
+    }
     try {
       imported.push(...(await run()));
     } catch (error) {

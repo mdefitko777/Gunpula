@@ -46,4 +46,29 @@ assert.equal(nextTry(bnkr, "2026-11-21"), "2026-11-28");
   assert.match(answered.failures[0], /^import:bnkr-pokemon answered again on its weekly try/);
 }
 
+// One paused host of a step: one known line, its notes are not failures, other notes still are.
+{
+  const host = { since: "2026-12-17", host: "shop.kotobukiya.co.jp", reason: "bot check" };
+  const step = (action, ok = true) => ({ script: "import:nintendo-makers", kind: "source", action: "run", ok, reason: ok ? "" : "exit 1", hostPauses: [{ ...host, action }] });
+  const kotobukiyaNote = "import:nintendo-makers Kotobukiya: https://shop.kotobukiya.co.jp/shop/goods/search.aspx?x answered with a bot check (HTTP 202)";
+  const gscNote = "import:nintendo-makers good_smile_nintendo: HTTP 403 for https://www.goodsmile.com/ja/product/1";
+  assert.equal(pauseAction({ pause: host }, "2026-12-24", { ci: true }), "try");
+  assert.equal(pauseAction({ pause: host }, "2026-12-25", { ci: true }), "skip");
+
+  const skipped = splitReport([step("skip")], [gscNote], "2026-12-25");
+  assert.deepEqual(skipped.failures, [gscNote]);
+  assert.deepEqual(skipped.known, ["import:nintendo-makers shop.kotobukiya.co.jp paused since 2026-12-17 (bot check); skipped today, next try 2026-12-31"]);
+
+  const failedTry = splitReport([step("try")], [kotobukiyaNote], "2026-12-24");
+  assert.deepEqual(failedTry.failures, []);
+  assert.match(failedTry.known[0], /weekly try failed, next try 2026-12-31$/);
+
+  const answered = splitReport([step("try")], [], "2026-12-24");
+  assert.deepEqual(answered.known, []);
+  assert.match(answered.failures[0], /shop\.kotobukiya\.co\.jp answered again on its weekly try/);
+
+  const local = splitReport([step("run")], [kotobukiyaNote], "2026-12-25");
+  assert.deepEqual(local.failures, [kotobukiyaNote], "a local run reports the bot check as before");
+}
+
 console.log("test_import_report: ok");

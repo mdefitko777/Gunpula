@@ -18,6 +18,8 @@ import { pauseAction, splitReport } from "./lib/import-report.mjs";
 // pause: { since, host, reason }: the host refuses GitHub runners on every run (a home line reads
 //        it), so there the step runs once a week and is listed once as "paused (known)"
 //        (lib/import-report.mjs); local runs are not paused. Remove it once a weekly try answers.
+// hostPauses: [{ since, host, reason }]: the same for one host of a step that reads several; on
+//        the other days the step runs without it (IMPORT_PAUSED_HOSTS) and its records stay.
 const STEPS = [
   { script: "import:bandai", kind: "source" },
   { script: "import:collectibles", kind: "source" },
@@ -49,7 +51,13 @@ const STEPS = [
   },
   { script: "import:nintendo-hobby", kind: "source" },
   // Kotobukiya and Good Smile products of Nintendo games; product pages only for new products.
-  { script: "import:nintendo-makers", kind: "source" },
+  {
+    script: "import:nintendo-makers",
+    kind: "source",
+    // The shop search answers runners with HTTP 202 (AWS WAF challenge) since 2026-12-17; the
+    // failure issue got the same comment every day. goodsmile.com in the same step still runs.
+    hostPauses: [{ since: "2026-12-17", host: "shop.kotobukiya.co.jp", reason: "GitHub runners get an HTTP 202 bot check" }],
+  },
   // The 이펙트 channel (魂EFFECT on Tamashii Web, Good Smile effect parts, BANDAI SPIRITS
   // カスタマイズエフェクト); about 12 requests a day once the product pages are read.
   { script: "import:effects", kind: "source" },
@@ -173,7 +181,14 @@ for (const step of STEPS) {
     console.log(`\n${step.script}: paused on GitHub runners since ${step.pause.since} (${step.pause.reason}); skipped.\n`);
     continue;
   }
-  const result = { ...step, action, ...(await runStep(step.script)) };
+  const hostPauses = (step.hostPauses || []).map((hostPause) => ({ ...hostPause, action: pauseAction({ pause: hostPause }, TODAY, { ci: CI }) }));
+  const skippedHosts = hostPauses.filter((hostPause) => hostPause.action === "skip").map((hostPause) => hostPause.host);
+  if (skippedHosts.length) {
+    process.env.IMPORT_PAUSED_HOSTS = skippedHosts.join(",");
+    console.log(`\n${step.script}: ${skippedHosts.join(", ")} paused on GitHub runners; the rest runs.\n`);
+  }
+  const result = { ...step, action, hostPauses, ...(await runStep(step.script)) };
+  delete process.env.IMPORT_PAUSED_HOSTS;
   results.push(result);
   if (!result.ok) console.error(`\n${step.script} failed (${result.reason}); continuing with the next step.\n`);
 }

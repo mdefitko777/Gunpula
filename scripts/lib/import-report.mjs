@@ -10,6 +10,11 @@
 // (www.goodsmile.com 2026-10-23 and 2026-11-19, notes saying "under maintenance") are listed once
 // per report as "paused (known)", not as failures, so the issue is not commented on every day for
 // the same thing. A paused step that answers again is a plain note, so the pause gets removed.
+//
+// Paused hosts: one host of a step that reads several (shop.kotobukiya.co.jp in
+// import:nintendo-makers since 2026-12-17, next to goodsmile.com) gets the same weekly rhythm:
+// run_importers passes it in IMPORT_PAUSED_HOSTS on the other days, the importer leaves that host
+// out and its stored records stay. Its notes on a try day are the one known line, not failures.
 
 export const PAUSE_TRY_DAYS = 7;
 // Words the importers' notes use for a site that is down for everyone, not refusing us.
@@ -37,8 +42,14 @@ export function pausedLine(step, date, outcome) {
   return `${step.script} paused since ${since} (${host}: ${reason}); ${outcome}, next try ${nextTry(step, date)}`;
 }
 
+/** The one line a paused host of a step gets in the report. */
+export function hostPausedLine(script, hostPause, date, outcome) {
+  const { since, host, reason } = hostPause;
+  return `${script} ${host} paused since ${since} (${reason}); ${outcome}, next try ${nextTry({ pause: hostPause }, date)}`;
+}
+
 /**
- * results: [{ script, ok, reason, pause?, action }] from the run; notes: lines the steps appended.
+ * results: [{ script, ok, reason, pause?, action, hostPauses?: [{ host, since, reason, action }] }] from the run; notes: lines the steps appended.
  * → { failures: [lines for the issue], known: [lines listed once as paused (known)] }
  */
 export function splitReport(results, notes, date) {
@@ -50,8 +61,21 @@ export function splitReport(results, notes, date) {
     else if (result.action === "try") failures.push(`${result.script} answered again on its weekly try; remove its pause in scripts/run_importers.mjs`);
     else if (!result.ok) failures.push(`${result.script} (${result.reason})`);
   }
+  // Notes about a paused host are covered by its one known line.
+  const pausedHosts = [];
+  for (const result of results) {
+    for (const hostPause of result.hostPauses || []) {
+      if (hostPause.action === "run") continue;
+      const mine = (note) => note.startsWith(`${result.script} `) && note.includes(hostPause.host);
+      pausedHosts.push(mine);
+      if (hostPause.action === "skip") known.push(hostPausedLine(result.script, hostPause, date, "skipped today"));
+      else if (notes.some(mine)) known.push(hostPausedLine(result.script, hostPause, date, "weekly try failed"));
+      else if (result.ok) failures.push(`${result.script} ${hostPause.host} answered again on its weekly try; remove its host pause in scripts/run_importers.mjs`);
+    }
+  }
   for (const note of notes) {
     if (!note.trim()) continue;
+    if (pausedHosts.some((mine) => mine(note.trim()))) continue;
     (MAINTENANCE_NOTE.test(note) ? known : failures).push(note.trim());
   }
   return { failures, known };
