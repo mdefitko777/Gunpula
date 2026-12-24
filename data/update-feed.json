@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23",
-  "generated_at": "2026-12-23T23:48:31.892Z",
+  "updated_at": "2026-12-24",
+  "generated_at": "2026-12-24T23:39:32.824Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,11 +20,2779 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-23T23:48:18.852Z",
+    "generated_at": "2026-12-24T23:39:13.903Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
+    {
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T23:39:32.824Z",
+      "total_before": 42574,
+      "total_after": 42604,
+      "added_count": 37,
+      "changed_count": 20,
+      "removed_count": 10,
+      "watched_count": 1,
+      "merged_count": 1,
+      "backfilled_count": 4,
+      "renamed_count": 0,
+      "premium_bandai_count": 0,
+      "bbx_count": 0,
+      "franchise_counts": {
+        "gundam": 3,
+        "lego": 49,
+        "pokemon": 5
+      },
+      "reason_counts": {
+        "new": 37,
+        "release": 1,
+        "series": 2,
+        "source": 9,
+        "name": 7,
+        "image": 2,
+        "product_line": 1,
+        "removed": 10
+      },
+      "interest_tags": [
+        "gundam",
+        "00",
+        "lego",
+        "pokemon"
+      ],
+      "watch_tags": [
+        "00"
+      ],
+      "added": [
+        {
+          "kit_id": "tamashii-16317",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "METAL_BUILD",
+          "subline": "METAL BUILD",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "GNアームズ TYPE-K オプションセット",
+            "zh": "GN武装 TYPE-K 配件包",
+            "ko": "GNアームズ TYPE-K 옵션 세트",
+            "en": "GNアームズ TYPE-K Option Set"
+          },
+          "release_date": "2027-07",
+          "price_jpy": 8250,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/16317/",
+            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Bulldozer",
+            "zh": "Bulldozer",
+            "ko": "Bulldozer",
+            "en": "Bulldozer"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-8",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Combine Havester",
+            "zh": "Combine Havester",
+            "ko": "Combine Havester",
+            "en": "Combine Havester"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-8/"
+          ]
+        },
+        {
+          "kit_id": "lego-9781615957187-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Story Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Fantastic Tales of Dragons: Wawel Dragon",
+            "zh": "Fantastic Tales of Dragons: Wawel Dragon",
+            "ko": "Fantastic Tales of Dragons: Wawel Dragon",
+            "en": "Fantastic Tales of Dragons: Wawel Dragon"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9781615957187-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-2",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Forage Havester",
+            "zh": "Forage Havester",
+            "ko": "Forage Havester",
+            "en": "Forage Havester"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-2/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-7",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Forest Forwarder",
+            "zh": "Forest Forwarder",
+            "ko": "Forest Forwarder",
+            "en": "Forest Forwarder"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-7/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-6",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Forest Havester",
+            "zh": "Forest Havester",
+            "ko": "Forest Havester",
+            "en": "Forest Havester"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-6/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-4",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Grapple Skidder",
+            "zh": "Grapple Skidder",
+            "ko": "Grapple Skidder",
+            "en": "Grapple Skidder"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-4/"
+          ]
+        },
+        {
+          "kit_id": "lego-43036-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Editions",
+          "series_key": "lego_editions",
+          "series_labels": {
+            "zh": "Editions",
+            "en": "Editions",
+            "ja": "Editions",
+            "ko": "에디션"
+          },
+          "names": {
+            "ja": "Lamine Yamal – Football Highlights",
+            "zh": "Lamine Yamal – Football Highlights",
+            "ko": "Lamine Yamal – Football Highlights",
+            "en": "Lamine Yamal – Football Highlights"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/43036-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-67003-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Avengers",
+          "series_key": "lego_super_heroes_marvel",
+          "series_labels": {
+            "zh": "漫威超级英雄",
+            "en": "Super Heroes Marvel",
+            "ja": "Super Heroes Marvel",
+            "ko": "마블 슈퍼 히어로"
+          },
+          "names": {
+            "ja": "Mech Battle: Doctor Doom vs. Thor",
+            "zh": "Mech Battle: Doctor Doom vs. Thor",
+            "ko": "Mech Battle: Doctor Doom vs. Thor",
+            "en": "Mech Battle: Doctor Doom vs. Thor"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/67003-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-9",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Mighty Machines Series 1 - Complete - All Sets",
+            "zh": "Mighty Machines Series 1 - Complete - All Sets",
+            "ko": "Mighty Machines Series 1 - Complete - All Sets",
+            "en": "Mighty Machines Series 1 - Complete - All Sets"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-9/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-3",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Round Bale Lifter",
+            "zh": "Round Bale Lifter",
+            "ko": "Round Bale Lifter",
+            "en": "Round Bale Lifter"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-3/"
+          ]
+        },
+        {
+          "kit_id": "lego-42243-5",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Technic",
+          "series_key": "lego_technic",
+          "series_labels": {
+            "zh": "机械组",
+            "en": "Technic",
+            "ja": "Technic",
+            "ko": "테크닉"
+          },
+          "names": {
+            "ja": "Tractor with Round Baler",
+            "zh": "Tractor with Round Baler",
+            "ko": "Tractor with Round Baler",
+            "en": "Tractor with Round Baler"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42243-5/"
+          ]
+        },
+        {
+          "kit_id": "lego-9781615957194-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Story Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Fantastic Tales of Dragons: Yinglong Dragon",
+            "zh": "Fantastic Tales of Dragons: Yinglong Dragon",
+            "ko": "Fantastic Tales of Dragons: Yinglong Dragon",
+            "en": "Fantastic Tales of Dragons: Yinglong Dragon"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9781615957194-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-117390-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Bag and Luggage Tags",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Lego Bag",
+            "zh": "Lego Bag",
+            "ko": "Lego Bag",
+            "en": "Lego Bag"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/117390-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011317-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Posters and Art Prints",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "LEGO Ideas Godzilla Poster",
+            "zh": "LEGO Ideas Godzilla Poster",
+            "ko": "LEGO Ideas Godzilla Poster",
+            "en": "LEGO Ideas Godzilla Poster"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011317-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011143-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School",
+            "zh": "Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School",
+            "ko": "Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School",
+            "en": "Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011143-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011142-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School",
+            "zh": "Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School",
+            "ko": "Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School",
+            "en": "Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011142-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-iu2555001-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Grade School",
+            "zh": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Grade School",
+            "ko": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Grade School",
+            "en": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Grade School"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/IU2555001-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-iu2556001-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School",
+            "zh": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School",
+            "ko": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School",
+            "en": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/IU2556001-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011150-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection 365 T-Shirt – Yellow",
+            "zh": "Nike x LEGO Collection 365 T-Shirt – Yellow",
+            "ko": "Nike x LEGO Collection 365 T-Shirt – Yellow",
+            "en": "Nike x LEGO Collection 365 T-Shirt – Yellow"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011150-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-ja0378925-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Basketball",
+            "zh": "Nike x LEGO Collection Basketball",
+            "ko": "Nike x LEGO Collection Basketball",
+            "en": "Nike x LEGO Collection Basketball"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/JA0378925-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-iu7619425-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Big Kids' Basketball Shorts",
+            "zh": "Nike x LEGO Collection Big Kids' Basketball Shorts",
+            "ko": "Nike x LEGO Collection Big Kids' Basketball Shorts",
+            "en": "Nike x LEGO Collection Big Kids' Basketball Shorts"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/IU7619425-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011149-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Big Kids’ Cargo Pants",
+            "zh": "Nike x LEGO Collection Big Kids’ Cargo Pants",
+            "ko": "Nike x LEGO Collection Big Kids’ Cargo Pants",
+            "en": "Nike x LEGO Collection Big Kids’ Cargo Pants"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011149-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-io2169077-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Big Kids' Jersey T-Shirt",
+            "zh": "Nike x LEGO Collection Big Kids' Jersey T-Shirt",
+            "ko": "Nike x LEGO Collection Big Kids' Jersey T-Shirt",
+            "en": "Nike x LEGO Collection Big Kids' Jersey T-Shirt"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/IO2169077-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-ii0286612-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Big Kids' Sportswear T-Shirt - Rush Red",
+            "zh": "Nike x LEGO Collection Big Kids' Sportswear T-Shirt - Rush Red",
+            "ko": "Nike x LEGO Collection Big Kids' Sportswear T-Shirt - Rush Red",
+            "en": "Nike x LEGO Collection Big Kids' Sportswear T-Shirt - Rush Red"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/II0286612-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-io1960612-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Big Kids' T-Shirt - Rush Red",
+            "zh": "Nike x LEGO Collection Big Kids' T-Shirt - Rush Red",
+            "ko": "Nike x LEGO Collection Big Kids' T-Shirt - Rush Red",
+            "en": "Nike x LEGO Collection Big Kids' T-Shirt - Rush Red"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/IO1960612-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-io1960412-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Big Kids' T-Shirt - University Blue",
+            "zh": "Nike x LEGO Collection Big Kids' T-Shirt - University Blue",
+            "ko": "Nike x LEGO Collection Big Kids' T-Shirt - University Blue",
+            "en": "Nike x LEGO Collection Big Kids' T-Shirt - University Blue"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/IO1960412-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-hv9635905-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Everyday Essentials Crew Socks",
+            "zh": "Nike x LEGO Collection Everyday Essentials Crew Socks",
+            "ko": "Nike x LEGO Collection Everyday Essentials Crew Socks",
+            "en": "Nike x LEGO Collection Everyday Essentials Crew Socks"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/HV9635905-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011148-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Hoodie",
+            "zh": "Nike x LEGO Collection Hoodie",
+            "ko": "Nike x LEGO Collection Hoodie",
+            "en": "Nike x LEGO Collection Hoodie"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011148-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011152-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Hoodie 365 – Copa",
+            "zh": "Nike x LEGO Collection Hoodie 365 – Copa",
+            "ko": "Nike x LEGO Collection Hoodie 365 – Copa",
+            "en": "Nike x LEGO Collection Hoodie 365 – Copa"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011152-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-5011151-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Clothing & Footwear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Nike x LEGO Collection Hoodie 365 – Gamma Blue",
+            "zh": "Nike x LEGO Collection Hoodie 365 – Gamma Blue",
+            "ko": "Nike x LEGO Collection Hoodie 365 – Gamma Blue",
+            "en": "Nike x LEGO Collection Hoodie 365 – Gamma Blue"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5011151-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-9781837252367-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "North Pole Adventures",
+            "zh": "North Pole Adventures",
+            "ko": "North Pole Adventures",
+            "en": "North Pole Adventures"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9781837252367-1/"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4521329437231",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "カラビナ付きマスコット メッソン",
+            "zh": "带登山扣挂件 泪眼蜥",
+            "ko": "カラビナ付きマスコット メッソン",
+            "en": "カラビナ付きマスコット メッソン"
+          },
+          "release_date": null,
+          "price_jpy": 1540,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4521329437231.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4905330034205",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_PLUSH",
+          "subline": "Pokemon Center Plush",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ぬいぐるみ（S) シャワーズ",
+            "zh": "毛绒玩偶(S) 水伊布",
+            "ko": "ぬいぐるみ（S) シャワーズ",
+            "en": "ぬいぐるみ (S) シャワーズ"
+          },
+          "release_date": null,
+          "price_jpy": 2640,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4905330034205.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810075332",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_GOODS",
+          "subline": "Pokemon Center Goods",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "ぽこ あ ポケモン のんびりドール メタモン（ラプラスへんしん）",
+            "zh": "Pokopia のんびりドール 百变怪(拉普拉斯へんしん)",
+            "ko": "ぽこ あ 포켓몬 のんびりドール メタモン（ラプラスへんしん）",
+            "en": "ぽこ あ Pokemon のんびりドール メタモン (ラプラスへんしん)"
+          },
+          "release_date": null,
+          "price_jpy": 1760,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810075332.html"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810955658",
+          "change_type": "added",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ メガゲンガー",
+            "zh": "宝可梦 Moncolle 小手办 超级耿鬼",
+            "ko": "モンコレ メガゲンガー",
+            "en": "モンコレ メガゲンガー"
+          },
+          "release_date": null,
+          "price_jpy": 1067,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "pokemon_center_jp"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810955658.html"
+          ]
+        }
+      ],
+      "changed": [
+        {
+          "kit_id": "tamashii-15915",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "ROBOT_SPIRITS",
+          "subline": "ROBOT魂 ver. A.N.I.M.E.",
+          "series_key": "zeta",
+          "series_labels": {
+            "zh": "Z",
+            "en": "Z",
+            "ja": "Z",
+            "ko": "Z"
+          },
+          "names": {
+            "ja": "MSZ-006 Zガンダム ver. A.N.I.M.E.",
+            "zh": "MSZ-006 Z高达 ver. A.N.I.M.E.",
+            "ko": "MSZ-006 Z건담 ver. A.N.I.M.E.",
+            "en": "MSZ-006 Z Gundam ver. A.N.I.M.E."
+          },
+          "release_date": "2026-12-26",
+          "price_jpy": 11000,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "release"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15915/",
+            "https://tamashiiweb.com/item_brand/robot_tamashii/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "lego-database-2026",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Database Sets",
+          "series_key": "lego_other",
+          "series_labels": {
+            "zh": "其他",
+            "en": "Other",
+            "ja": "Other",
+            "ko": "기타"
+          },
+          "names": {
+            "ja": "2026 - Unused Parts Database Set",
+            "zh": "2026 - Unused Parts Database 套装",
+            "ko": "2026 - Unused Parts Database 세트",
+            "en": "2026 - Unused Parts Database Set"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/DATABASE-2026/"
+          ]
+        },
+        {
+          "kit_id": "lego-scp6702-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Activity Cards: Ninja Power",
+            "zh": "Activity Cards: Ninja Power",
+            "ko": "Activity Cards: Ninja Power",
+            "en": "Activity Cards: Ninja Power"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/SCP6702-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-80122-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Chinese Traditional Festivals",
+          "series_key": "lego_chinese_traditional_festivals",
+          "series_labels": {
+            "zh": "中国传统节日",
+            "en": "Chinese Traditional Festivals",
+            "ja": "Chinese Traditional Festivals",
+            "ko": "중국 전통 명절"
+          },
+          "names": {
+            "ja": "Auspicious Pixiu Under Fortune Tree",
+            "zh": "Auspicious Pixiu Under Fortune Tree",
+            "ko": "Auspicious Pixiu Under Fortune Tree",
+            "en": "Auspicious Pixiu Under Fortune Tree"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/80122-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-40976-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Chinese Traditional Festivals",
+          "series_key": "lego_chinese_traditional_festivals",
+          "series_labels": {
+            "zh": "中国传统节日",
+            "en": "Chinese Traditional Festivals",
+            "ja": "Chinese Traditional Festivals",
+            "ko": "중국 전통 명절"
+          },
+          "names": {
+            "ja": "Prosperity Lion",
+            "zh": "Prosperity Lion",
+            "ko": "Prosperity Lion",
+            "en": "Prosperity Lion"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/40976-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-acp6619s1-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "ReCreate Activity Cards Build it! Hobby",
+            "zh": "ReCreate Activity Cards Build it! Hobby",
+            "ko": "ReCreate Activity Cards Build it! Hobby",
+            "en": "ReCreate Activity Cards Build it! Hobby"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/ACP6619S1-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-acp6614s1-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "ReCreate Activity Cards Build it! Off We Go",
+            "zh": "ReCreate Activity Cards Build it! Off We Go",
+            "ko": "ReCreate Activity Cards Build it! Off We Go",
+            "en": "ReCreate Activity Cards Build it! Off We Go"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name",
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/ACP6614S1-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-acp6615s1-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "ReCreate Activity Cards Build it! Winter Fun",
+            "zh": "ReCreate Activity Cards Build it! Winter Fun",
+            "ko": "ReCreate Activity Cards Build it! Winter Fun",
+            "en": "ReCreate Activity Cards Build it! Winter Fun"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/ACP6615S1-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-acp6616s1-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "ReCreate Activity Cards: Build it! Fantasy",
+            "zh": "ReCreate Activity Cards: Build it! Fantasy",
+            "ko": "ReCreate Activity Cards: Build it! Fantasy",
+            "en": "ReCreate Activity Cards: Build it! Fantasy"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/ACP6616S1-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-acp6617s1-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "ReCreate Activity Cards: Build it! Mini World",
+            "zh": "ReCreate Activity Cards: Build it! Mini World",
+            "ko": "ReCreate Activity Cards: Build it! Mini World",
+            "en": "ReCreate Activity Cards: Build it! Mini World"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/ACP6617S1-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-acp6618s1-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "ReCreate Activity Cards: Build it! Monsters",
+            "zh": "ReCreate Activity Cards: Build it! Monsters",
+            "ko": "ReCreate Activity Cards: Build it! Monsters",
+            "en": "ReCreate Activity Cards: Build it! Monsters"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "name"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/ACP6618S1-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-80123-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Chinese Traditional Festivals",
+          "series_key": "lego_chinese_traditional_festivals",
+          "series_labels": {
+            "zh": "中国传统节日",
+            "en": "Chinese Traditional Festivals",
+            "ja": "Chinese Traditional Festivals",
+            "ko": "중국 전통 명절"
+          },
+          "names": {
+            "ja": "Spring Festival Voyage",
+            "zh": "Spring Festival Voyage",
+            "ko": "Spring Festival Voyage",
+            "en": "Spring Festival Voyage"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/80123-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-50028-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Chinese (Lunar) New Year",
+          "series_key": "lego_seasonal",
+          "series_labels": {
+            "zh": "节日",
+            "en": "Seasonal",
+            "ja": "Seasonal",
+            "ko": "시즌"
+          },
+          "names": {
+            "ja": "Year of the Goat",
+            "zh": "Year of the Goat",
+            "ko": "Year of the Goat",
+            "en": "Year of the Goat"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/50028-1/"
+          ]
+        },
+        {
+          "kit_id": "tamashii-15386",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "METAL_BUILD",
+          "subline": "METAL BUILD",
+          "series_key": "option",
+          "series_labels": {
+            "zh": "配件",
+            "en": "Option",
+            "ja": "オプション",
+            "ko": "옵션"
+          },
+          "names": {
+            "ja": "ハイパー・メガ・ランチャー オプションセット",
+            "zh": "超级米加发射器 配件包",
+            "ko": "하이퍼 메가 런처 옵션 세트",
+            "en": "ハイパー メガ ランチャー Option Set"
+          },
+          "release_date": "2025-10",
+          "price_jpy": 9900,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "gundam"
+          ],
+          "change_reasons": [
+            "series"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/15386/",
+            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        },
+        {
+          "kit_id": "lego-5010358-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Tabletop Games and Puzzles",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "ReCreate Activity Cards: Castle",
+            "zh": "ReCreate Activity Cards: Castle",
+            "ko": "ReCreate Activity Cards: Castle",
+            "en": "ReCreate Activity Cards: Castle"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5010358-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-10357-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Icons",
+          "series_key": "lego_icons",
+          "series_labels": {
+            "zh": "Icons",
+            "en": "Icons",
+            "ja": "Icons",
+            "ko": "아이콘"
+          },
+          "names": {
+            "ja": "Shelby Cobra 427 S / C",
+            "zh": "Shelby Cobra 427 S / C",
+            "ko": "Shelby Cobra 427 S / C",
+            "en": "Shelby Cobra 427 S / C"
+          },
+          "release_date": "2025",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/10357-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-4002022-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "LEGO Exclusive",
+          "series_key": "lego_lego_exclusive",
+          "series_labels": {
+            "zh": "乐高独家",
+            "en": "LEGO Exclusive",
+            "ja": "LEGO Exclusive",
+            "ko": "레고 단독"
+          },
+          "names": {
+            "ja": "10 Years Of Friendship",
+            "zh": "10 Years Of Friendship",
+            "ko": "10 Years Of Friendship",
+            "en": "10 Years Of Friendship"
+          },
+          "release_date": "2022",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "product_line",
+            "series"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/4002022-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-6394850-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "LEGO Brand Store",
+          "series_key": "lego_lego_brand_store",
+          "series_labels": {
+            "zh": "乐高品牌零售店",
+            "en": "LEGO Brand Store",
+            "ja": "LEGO Brand Store",
+            "ko": "레고 스토어"
+          },
+          "names": {
+            "ja": "Hangzhou Brand Store Opening Associate Figure",
+            "zh": "Hangzhou Brand Store Opening Associate Figure",
+            "ko": "Hangzhou Brand Store Opening Associate Figure",
+            "en": "Hangzhou Brand Store Opening Associate Figure"
+          },
+          "release_date": "2021",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/6394850-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-79010-1",
+          "change_type": "changed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "The Hobbit",
+          "series_key": "lego_the_hobbit_and_lord_of_the_rings",
+          "series_labels": {
+            "zh": "霍比特人与指环王",
+            "en": "The Hobbit and Lord of the Rings",
+            "ja": "The Hobbit and Lord of the Rings",
+            "ko": "호빗 · 반지의 제왕"
+          },
+          "names": {
+            "ja": "The Goblin King Battle",
+            "zh": "The Goblin King Battle",
+            "ko": "The Goblin King Battle",
+            "en": "The Goblin King Battle"
+          },
+          "release_date": "2012",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/79010-1/"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810932758",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ MS-59 ウェルカモ",
+            "zh": "宝可梦 Moncolle 小手办 MS-59 涌跃鸭",
+            "ko": "몬콜레 MS-59 아꾸왁",
+            "en": "モンコレ MS-59 ウェルカモ"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810932758.html",
+            "https://academy.co.kr/product/detail.html?product_no=1873"
+          ]
+        }
+      ],
+      "removed": [
+        {
+          "kit_id": "lego-9789002289491-1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Story Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Magische Drakenverhalen: De Legende van Wawel",
+            "zh": "Magische Drakenverhalen: De Legende van Wawel",
+            "ko": "Magische Drakenverhalen: De Legende van Wawel",
+            "en": "Magische Drakenverhalen: De Legende van Wawel"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9789002289491-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-9789002289484-1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_BOOK",
+          "subline": "Story Books",
+          "series_key": "lego_books",
+          "series_labels": {
+            "zh": "图书",
+            "en": "Books",
+            "ja": "Books",
+            "ko": "책"
+          },
+          "names": {
+            "ja": "Magische Drakenverhalen: De Legende van Yinglong",
+            "zh": "Magische Drakenverhalen: De Legende van Yinglong",
+            "ko": "Magische Drakenverhalen: De Legende van Yinglong",
+            "en": "Magische Drakenverhalen: De Legende van Yinglong"
+          },
+          "release_date": "2027",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/9789002289484-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-76469-1-s1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Harry Potter",
+          "series_key": "lego_harry_potter",
+          "series_labels": {
+            "zh": "哈利·波特",
+            "en": "Harry Potter",
+            "ja": "Harry Potter",
+            "ko": "해리포터"
+          },
+          "names": {
+            "ja": "Dobby’s Wicked Trainer",
+            "zh": "Dobby’s Wicked Trainer",
+            "ko": "Dobby’s Wicked Trainer",
+            "en": "Dobby’s Wicked Trainer"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/76469-1-s1/"
+          ]
+        },
+        {
+          "kit_id": "lego-76469-1-s6",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Harry Potter",
+          "series_key": "lego_harry_potter",
+          "series_labels": {
+            "zh": "哈利·波特",
+            "en": "Harry Potter",
+            "ja": "Harry Potter",
+            "ko": "해리포터"
+          },
+          "names": {
+            "ja": "Fork",
+            "zh": "Fork",
+            "ko": "Fork",
+            "en": "Fork"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/76469-1-s6/"
+          ]
+        },
+        {
+          "kit_id": "lego-poster-3",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Posters and Art Prints",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "LEGO Ideas Godzilla Poster",
+            "zh": "LEGO Ideas Godzilla Poster",
+            "ko": "LEGO Ideas Godzilla Poster",
+            "en": "LEGO Ideas Godzilla Poster"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/POSTER-3/"
+          ]
+        },
+        {
+          "kit_id": "lego-76469-1-s3",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Harry Potter",
+          "series_key": "lego_harry_potter",
+          "series_labels": {
+            "zh": "哈利·波特",
+            "en": "Harry Potter",
+            "ja": "Harry Potter",
+            "ko": "해리포터"
+          },
+          "names": {
+            "ja": "Skele-Gro Potion Bottle",
+            "zh": "Skele-Gro Potion Bottle",
+            "ko": "Skele-Gro Potion Bottle",
+            "en": "Skele-Gro Potion Bottle"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/76469-1-s3/"
+          ]
+        },
+        {
+          "kit_id": "lego-76469-1-s5",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Harry Potter",
+          "series_key": "lego_harry_potter",
+          "series_labels": {
+            "zh": "哈利·波特",
+            "en": "Harry Potter",
+            "ja": "Harry Potter",
+            "ko": "해리포터"
+          },
+          "names": {
+            "ja": "The Slytherin Locket",
+            "zh": "The Slytherin Locket",
+            "ko": "The Slytherin Locket",
+            "en": "The Slytherin Locket"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/76469-1-s5/"
+          ]
+        },
+        {
+          "kit_id": "lego-76469-1-s2",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Harry Potter",
+          "series_key": "lego_harry_potter",
+          "series_labels": {
+            "zh": "哈利·波特",
+            "en": "Harry Potter",
+            "ja": "Harry Potter",
+            "ko": "해리포터"
+          },
+          "names": {
+            "ja": "Tom Riddle's Diary and Sock",
+            "zh": "Tom Riddle's Diary and Sock",
+            "ko": "Tom Riddle's Diary and Sock",
+            "en": "Tom Riddle's Diary and Sock"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/76469-1-s2/"
+          ]
+        },
+        {
+          "kit_id": "lego-42686-1-s1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_SET",
+          "subline": "Friends",
+          "series_key": "lego_friends",
+          "series_labels": {
+            "zh": "好朋友",
+            "en": "Friends",
+            "ja": "Friends",
+            "ko": "프렌즈"
+          },
+          "names": {
+            "ja": "Toy Bunny Ride",
+            "zh": "Toy Bunny Ride",
+            "ko": "Toy Bunny Ride",
+            "en": "Toy Bunny Ride"
+          },
+          "release_date": "2026",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/42686-1-s1/"
+          ]
+        },
+        {
+          "kit_id": "lego-lglke181h-1",
+          "change_type": "removed",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Key Chain",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Elf Key Light",
+            "zh": "Elf Key Light",
+            "ko": "Elf Key Light",
+            "en": "Elf Key Light"
+          },
+          "release_date": "2022",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/LGLKE181H-1/"
+          ]
+        }
+      ],
+      "watched": [
+        {
+          "kit_id": "tamashii-16317",
+          "change_type": "added",
+          "franchise": "gundam",
+          "grade_code": "METAL_BUILD",
+          "subline": "METAL BUILD",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "GNアームズ TYPE-K オプションセット",
+            "zh": "GN武装 TYPE-K 配件包",
+            "ko": "GNアームズ TYPE-K 옵션 세트",
+            "en": "GNアームズ TYPE-K Option Set"
+          },
+          "release_date": "2027-07",
+          "price_jpy": 8250,
+          "is_limited": true,
+          "is_premium_bandai": false,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "00"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "tamashii_web_jp"
+          ],
+          "source_urls": [
+            "https://tamashiiweb.com/item/16317/",
+            "https://tamashiiweb.com/item_brand/metal_build/?character=gundam_series&ck1=1&ck2=1&ck3=1&number=100&order=new"
+          ]
+        }
+      ],
+      "merged": [
+        {
+          "kit_id": "academy-1873",
+          "change_type": "removed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "몬콜레",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "몬스터콜렉션 MS 아꾸왁",
+            "zh": "Moncolle MS 涌跃鸭",
+            "ko": "몬스터콜렉션 MS 아꾸왁",
+            "en": "몬스터콜렉션 MS 아꾸왁"
+          },
+          "release_date": "2024-08",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=1873"
+          ],
+          "merged_into": "pokemon-center-4904810932758"
+        }
+      ],
+      "backfilled": [
+        {
+          "kit_id": "lego-5007810-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Key Chain",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Elf Key Light",
+            "zh": "Elf Key Light",
+            "ko": "Elf Key Light",
+            "en": "Elf Key Light"
+          },
+          "release_date": "2022",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/5007810-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-4151850-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Bionicle Toa Nuva Reconstruct Trading Card Game 1 : Gali Nuva & Kopaka Nuva",
+            "zh": "Bionicle Toa Nuva Reconstruct Trading Card Game 1 : Gali Nuva & Kopaka Nuva",
+            "ko": "Bionicle Toa Nuva Reconstruct Trading Card Game 1 : Gali Nuva & Kopaka Nuva",
+            "en": "Bionicle Toa Nuva Reconstruct Trading Card Game 1 : Gali Nuva & Kopaka Nuva"
+          },
+          "release_date": "2002",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/4151850-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-4151851-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Bionicle Toa Nuva Reconstruct Trading Card Game 2 : Onua Nuva & Lewa Nuva",
+            "zh": "Bionicle Toa Nuva Reconstruct Trading Card Game 2 : Onua Nuva & Lewa Nuva",
+            "ko": "Bionicle Toa Nuva Reconstruct Trading Card Game 2 : Onua Nuva & Lewa Nuva",
+            "en": "Bionicle Toa Nuva Reconstruct Trading Card Game 2 : Onua Nuva & Lewa Nuva"
+          },
+          "release_date": "2002",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/4151851-1/"
+          ]
+        },
+        {
+          "kit_id": "lego-4151852-1",
+          "change_type": "added",
+          "franchise": "lego",
+          "grade_code": "LEGO_GEAR",
+          "subline": "Gear",
+          "series_key": "lego_gear",
+          "series_labels": {
+            "zh": "周边",
+            "en": "Gear",
+            "ja": "Gear",
+            "ko": "굿즈"
+          },
+          "names": {
+            "ja": "Bionicle Toa Nuva Reconstruct Trading Card Game 3 : Pohatu Nuva & Tahu Nuva",
+            "zh": "Bionicle Toa Nuva Reconstruct Trading Card Game 3 : Pohatu Nuva & Tahu Nuva",
+            "ko": "Bionicle Toa Nuva Reconstruct Trading Card Game 3 : Pohatu Nuva & Tahu Nuva",
+            "en": "Bionicle Toa Nuva Reconstruct Trading Card Game 3 : Pohatu Nuva & Tahu Nuva"
+          },
+          "release_date": "2002",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "lego"
+          ],
+          "change_reasons": [
+            "new"
+          ],
+          "source_ids": [
+            "rebrickable_lego"
+          ],
+          "source_urls": [
+            "https://rebrickable.com/sets/4151852-1/"
+          ]
+        }
+      ],
+      "renamed": []
+    },
     {
       "date": "2026-12-23",
       "generated_at": "2026-12-23T23:48:31.892Z",
@@ -345,12 +3113,12 @@
           "franchise": "gundam",
           "grade_code": "METAL_BUILD",
           "subline": "METAL BUILD",
-          "series_key": "zeta",
+          "series_key": "option",
           "series_labels": {
-            "zh": "Z",
-            "en": "Z",
-            "ja": "Z",
-            "ko": "Z"
+            "zh": "配件",
+            "en": "Option",
+            "ja": "オプション",
+            "ko": "옵션"
           },
           "names": {
             "ja": "ハイパー・メガ・ランチャー オプションセット",
@@ -56510,12 +59278,12 @@
           "franchise": "gundam",
           "grade_code": "METAL_BUILD",
           "subline": "METAL BUILD",
-          "series_key": "zeta",
+          "series_key": "option",
           "series_labels": {
-            "zh": "Z",
-            "en": "Z",
-            "ja": "Z",
-            "ko": "Z"
+            "zh": "配件",
+            "en": "Option",
+            "ja": "オプション",
+            "ko": "옵션"
           },
           "names": {
             "ja": "ハイパー・メガ・ランチャー オプションセット",
@@ -57005,12 +59773,12 @@
           "franchise": "gundam",
           "grade_code": "METAL_BUILD",
           "subline": "METAL BUILD",
-          "series_key": "zeta",
+          "series_key": "option",
           "series_labels": {
-            "zh": "Z",
-            "en": "Z",
-            "ja": "Z",
-            "ko": "Z"
+            "zh": "配件",
+            "en": "Option",
+            "ja": "オプション",
+            "ko": "옵션"
           },
           "names": {
             "ja": "ハイパー・メガ・ランチャー オプションセット",
@@ -267813,1052 +270581,6 @@
         }
       ],
       "renamed_count": 1
-    },
-    {
-      "date": "2026-09-14",
-      "generated_at": "2026-09-13T21:22:52.512Z",
-      "total_before": 8499,
-      "total_after": 8520,
-      "added_count": 19,
-      "changed_count": 1,
-      "removed_count": 0,
-      "watched_count": 4,
-      "premium_bandai_count": 16,
-      "bbx_count": 0,
-      "franchise_counts": {
-        "gundam": 16,
-        "pokemon": 4
-      },
-      "reason_counts": {
-        "new": 19,
-        "image": 1
-      },
-      "interest_tags": [
-        "gundam",
-        "premium_bandai",
-        "seed",
-        "pokemon"
-      ],
-      "watch_tags": [
-        "seed"
-      ],
-      "added": [
-        {
-          "kit_id": "pbandai-wb-1000257099",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダムSpecII[最終決戦イメージカラー]【2次：2027年4月発送】",
-            "zh": "机动战士高达 GフレームFA 命运高达SpecII[最终决战イメージカラー]【第二批：2027年4月発送】",
-            "ko": "기동전사 건담 GフレームFA 데스티니건담SpecII[최종 결전イメージカラー]【2차：2027年4月発送】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam SpecII [Final Battleイメージカラー][Second：2027年4月発送]"
-          },
-          "release_date": "2027-04",
-          "price_jpy": 6545,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257099/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000257756",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA V2アサルトバスターガンダム オプションパーツセット＆大口径ビームキャノン【PB限定】",
-            "zh": "机动战士高达 GフレームFA V2アサルト暴风高达 选配零件套装＆大口径ビームキャノン【PB限定】",
-            "ko": "기동전사 건담 GフレームFA V2アサルト버스터건담 옵션 파츠 세트＆大口径ビームキャノン【PB한정】",
-            "en": "Mobile Suit Gundam GフレームFA V2アサルトBuster Gundam Option Parts Set＆大口径ビームキャノン[PBLimited]"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 4950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257756/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256600",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムSEED FREEDOM イメージネックレス（全6種）",
-            "zh": "机动战士高达SEED FREEDOM 印象项链(全6种)",
-            "ko": "기동전사 건담 SEED FREEDOM 이미지 목걸이 (전 6종)",
-            "en": "Mobile Suit Gundam SEED FREEDOM イメージネックレス (全6種)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 6600,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256600/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256595",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムSEED FREEDOM 衣装チャーム（セット）",
-            "zh": "机动战士高达SEED FREEDOM 服装挂件(套装)",
-            "ko": "기동전사 건담 SEED FREEDOM 의상 참 (세트)",
-            "en": "Mobile Suit Gundam SEED FREEDOM 衣装チャーム (Set)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 13200,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256595/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000257317",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "uc_side",
-          "series_labels": {
-            "zh": "UC外传",
-            "en": "UC Side Story",
-            "ja": "UC外伝",
-            "ko": "UC 외전"
-          },
-          "names": {
-            "ja": "EXモデル 1 / 144 ヒルドルブ",
-            "zh": "EX MODEL 1 / 144 希尔多鲁布",
-            "ko": "EX 모델 1/144 힐돌브",
-            "en": "EXモデル 1 / 144 ヒルドルブ"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 8580,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257317/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000257316",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "08ms",
-          "series_labels": {
-            "zh": "08小队",
-            "en": "08MS",
-            "ja": "08小隊",
-            "ko": "08소대"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 陸戦型ガンダム地上戦セット",
-            "zh": "HG 1 / 144 陆战型高达地上战套装",
-            "ko": "HG 1/144 육전형 건담 지상전 세트",
-            "en": "ＨＧ 1 / 144 陸戦型Gundam地上戦Set [２０２７年３月発送]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 3080,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257316/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256535",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "other",
-          "series_labels": {
-            "zh": "其他",
-            "en": "Other",
-            "ja": "その他",
-            "ko": "기타"
-          },
-          "names": {
-            "ja": "PlayStation(R)5／Steam(R) ＜コレクターズエディション＞GUNDAM ROGUE ORBIT",
-            "zh": "PlayStation(R)5/Steam(R) <收藏版>GUNDAM ROGUE ORBIT",
-            "ko": "PlayStation(R)5/Steam(R) <컬렉터즈 에디션> GUNDAM ROGUE ORBIT",
-            "en": "PlayStation(R)5／Steam(R) ＜コレクターズエディション＞GUNDAM ROGUE ORBIT"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 15840,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256535/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256607",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "cca",
-          "series_labels": {
-            "zh": "逆夏",
-            "en": "CCA",
-            "ja": "逆シャア",
-            "ko": "역샤아"
-          },
-          "names": {
-            "ja": "ＲＥ / 100 1 / 100 ナイチンゲール【２０２７年３月発送】",
-            "zh": "ＲＥ / 100 1 / 100 夜莺【２０２７年３月発送】",
-            "ko": "ＲＥ / 100 1 / 100 나이팅게일【２０２７年３月発送】",
-            "en": "ＲＥ / 100 1 / 100 Nightingale [２０２７年３月発送]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 9900,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256607/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256605",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "cca",
-          "series_labels": {
-            "zh": "逆夏",
-            "en": "CCA",
-            "ja": "逆シャア",
-            "ko": "역샤아"
-          },
-          "names": {
-            "ja": "ＲＥ / 100 1 / 100 ヤクト・ドーガ（クェス・エア機）",
-            "zh": "RE / 100 1 / 100 雅克特·多加(奎丝·艾尔机)",
-            "ko": "RE/100 1/100 야크트 도가(퀘스 에어 기체)",
-            "en": "ＲＥ / 100 1 / 100 ヤクト ドーガ (クェス エア機)[Reissue][２０２７年３月発送]"
-          },
-          "release_date": "2027-03",
-          "price_jpy": 5390,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256605/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000257314",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "08ms",
-          "series_labels": {
-            "zh": "08小队",
-            "en": "08MS",
-            "ja": "08小隊",
-            "ko": "08소대"
-          },
-          "names": {
-            "ja": "ＨＧ 1 / 144 陸戦型ガンダム（パラシュート・パック仕様）",
-            "zh": "HG 1 / 144 陆战型高达(降落伞背包样式)",
-            "ko": "HG 1/144 육전형 건담(패러슈트 팩 사양)",
-            "en": "ＨＧ 1 / 144 陸戦型Gundam (パラシュート パックType)"
-          },
-          "release_date": "2027-02",
-          "price_jpy": 2420,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257314/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256983",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "uc_first",
-          "series_labels": {
-            "zh": "初代",
-            "en": "0079",
-            "ja": "初代",
-            "ko": "초대"
-          },
-          "names": {
-            "ja": "STRICT-G.ARMS『機動戦士ガンダム』Tシャツ ZEON FORCES",
-            "zh": "STRICT-G.ARMS『机动战士高达』T恤 ZEON FORCES",
-            "ko": "STRICT-G.ARMS『기동전사 건담』 티셔츠 ZEON FORCES",
-            "en": "STRICT-G.ARMS『Mobile Suit Gundam』Tシャツ ZEON FORCES"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 7480,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256983/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256979",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "zz",
-          "series_labels": {
-            "zh": "ZZ",
-            "en": "ZZ",
-            "ja": "ZZ",
-            "ko": "ZZ"
-          },
-          "names": {
-            "ja": "STRICT-G.ARMS『機動戦士ガンダムＺＺ』Tシャツ エゥーゴ",
-            "zh": "STRICT-G.ARMS『机动战士高达ZZ』T恤 奥古",
-            "ko": "STRICT-G.ARMS『기동전사 건담 ZZ』 티셔츠 에우고",
-            "en": "STRICT-G.ARMS『Mobile Suit GundamＺＺ』Tシャツ エゥーゴ"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 7480,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256979/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256982",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "zz",
-          "series_labels": {
-            "zh": "ZZ",
-            "en": "ZZ",
-            "ja": "ZZ",
-            "ko": "ZZ"
-          },
-          "names": {
-            "ja": "STRICT-G.ARMS『機動戦士ガンダムＺＺ』Tシャツ ネオ・ジオン",
-            "zh": "STRICT-G.ARMS『机动战士高达ZZ』T恤 新吉翁",
-            "ko": "STRICT-G.ARMS『기동전사 건담 ZZ』 티셔츠 네오 지온",
-            "en": "STRICT-G.ARMS『Mobile Suit GundamＺＺ』Tシャツ ネオ ジオン"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 7480,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256982/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000257049",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "uc_first",
-          "series_labels": {
-            "zh": "初代",
-            "en": "0079",
-            "ja": "初代",
-            "ko": "초대"
-          },
-          "names": {
-            "ja": "STRICT-G『機動戦士ガンダム』MSデフォルメワンポイントTシャツ シャア専用ザクII",
-            "zh": "STRICT-G『机动战士高达』MS Q版小图案T恤 夏亚专用扎古II",
-            "ko": "STRICT-G『기동전사 건담』 MS 데포르메 원포인트 티셔츠 샤아 전용 자쿠II",
-            "en": "STRICT-G『Mobile Suit Gundam』MSデフォルメワンポイントTシャツ シャアCustomZakuII"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 4730,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257049/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000257059",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "uc_first",
-          "series_labels": {
-            "zh": "初代",
-            "en": "0079",
-            "ja": "初代",
-            "ko": "초대"
-          },
-          "names": {
-            "ja": "STRICT-G『機動戦士ガンダム』MSデフォルメワンポイントTシャツ シャア専用ズゴック",
-            "zh": "STRICT-G『机动战士高达』MS Q版小图案T恤 夏亚专用魔蟹",
-            "ko": "STRICT-G『기동전사 건담』 MS 데포르메 원포인트 티셔츠 샤아 전용 즈고크",
-            "en": "STRICT-G『Mobile Suit Gundam』MSデフォルメワンポイントTシャツ シャアCustomズゴック"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 4730,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257059/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256625",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "w",
-          "series_labels": {
-            "zh": "W",
-            "en": "W",
-            "ja": "W",
-            "ko": "W"
-          },
-          "names": {
-            "ja": "STRICT-G『新機動戦記ガンダムW』キャラデフォルメアクリルキーホルダー リリーナ",
-            "zh": "STRICT-G『新机动战记高达W』角色Q版亚克力钥匙扣 莉莉娜",
-            "ko": "STRICT-G『신기동전기 건담 W』 캐릭터 데포르메 아크릴 키홀더 릴리나",
-            "en": "STRICT-G『New Mobile Report Gundam Wing』キャラデフォルメアクリルキーホルダー リリーナ"
-          },
-          "release_date": "2026-09",
-          "price_jpy": 1650,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256625/"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329349121",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "495 ぬいぐるみ Pok&eacute;mon fit ツタージャ",
-            "zh": "495 毛绒玩偶 宝可梦 fit 藤藤蛇",
-            "ko": "495 봉제인형 Pokémon fit 주리비얀",
-            "en": "495 ぬいぐるみ Pok&eacute;mon fit ツタージャ"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329349121.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329413440",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "725 ぬいぐるみ Pok&eacute;mon fit ニャビー",
-            "zh": "725 毛绒玩偶 宝可梦 fit 火斑喵",
-            "ko": "725 봉제인형 Pokémon fit 냐오불",
-            "en": "725 ぬいぐるみ Pok&eacute;mon fit ニャビー"
-          },
-          "release_date": null,
-          "price_jpy": 1430,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329413440.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329423227",
-          "change_type": "added",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "マスコット POK&Eacute;MON TRAINERS ビワ",
-            "zh": "挂件 宝可梦训练家系列 枇琶",
-            "ko": "마스코트 POKÉMON TRAINERS 비파",
-            "en": "マスコット POK&Eacute;MON TRAINERS ビワ"
-          },
-          "release_date": null,
-          "price_jpy": 1870,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329423227.html"
-          ]
-        }
-      ],
-      "changed": [
-        {
-          "kit_id": "pokepla-01-5372",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKEPLA",
-          "subline": "Pokemon Model Kit Quick!!",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケモンプラモコレクション クイック!! 20 ホゲータ",
-            "zh": "宝可梦拼装模型收藏 快速组装 20 呆火鳄",
-            "ko": "포켓몬 프라모 컬렉션 퀵!! 20 뜨아거",
-            "en": "Pokémon PLAMO COLLECTION QUICK!! 20 Fuecoco"
-          },
-          "release_date": null,
-          "price_jpy": 780,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image"
-          ],
-          "source_ids": [
-            "bandai_hobby_pokemon_global"
-          ],
-          "source_urls": [
-            "https://global.bandai-hobby.net/en-others/item/01_5372/",
-            "https://global.bandai-hobby.net/en-others/site/pokemon/pokepla/products/?category=quick"
-          ]
-        }
-      ],
-      "removed": [],
-      "watched": [
-        {
-          "kit_id": "pbandai-wb-1000257099",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA デスティニーガンダムSpecII[最終決戦イメージカラー]【2次：2027年4月発送】",
-            "zh": "机动战士高达 GフレームFA 命运高达SpecII[最终决战イメージカラー]【第二批：2027年4月発送】",
-            "ko": "기동전사 건담 GフレームFA 데스티니건담SpecII[최종 결전イメージカラー]【2차：2027年4月発送】",
-            "en": "Mobile Suit Gundam GフレームFA Destiny Gundam SpecII [Final Battleイメージカラー][Second：2027年4月発送]"
-          },
-          "release_date": "2027-04",
-          "price_jpy": 6545,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257099/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000257756",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダム GフレームFA V2アサルトバスターガンダム オプションパーツセット＆大口径ビームキャノン【PB限定】",
-            "zh": "机动战士高达 GフレームFA V2アサルト暴风高达 选配零件套装＆大口径ビームキャノン【PB限定】",
-            "ko": "기동전사 건담 GフレームFA V2アサルト버스터건담 옵션 파츠 세트＆大口径ビームキャノン【PB한정】",
-            "en": "Mobile Suit Gundam GフレームFA V2アサルトBuster Gundam Option Parts Set＆大口径ビームキャノン[PBLimited]"
-          },
-          "release_date": "2027-01",
-          "price_jpy": 4950,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000257756/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256600",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムSEED FREEDOM イメージネックレス（全6種）",
-            "zh": "机动战士高达SEED FREEDOM 印象项链(全6种)",
-            "ko": "기동전사 건담 SEED FREEDOM 이미지 목걸이 (전 6종)",
-            "en": "Mobile Suit Gundam SEED FREEDOM イメージネックレス (全6種)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 6600,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256600/"
-          ]
-        },
-        {
-          "kit_id": "pbandai-wb-1000256595",
-          "change_type": "added",
-          "franchise": "gundam",
-          "grade_code": "GUNDAM_MERCH",
-          "subline": "プレミアムバンダイ",
-          "series_key": "seed",
-          "series_labels": {
-            "zh": "SEED",
-            "en": "SEED",
-            "ja": "SEED",
-            "ko": "SEED"
-          },
-          "names": {
-            "ja": "機動戦士ガンダムSEED FREEDOM 衣装チャーム（セット）",
-            "zh": "机动战士高达SEED FREEDOM 服装挂件(套装)",
-            "ko": "기동전사 건담 SEED FREEDOM 의상 참 (세트)",
-            "en": "Mobile Suit Gundam SEED FREEDOM 衣装チャーム (Set)"
-          },
-          "release_date": "2026-12",
-          "price_jpy": 13200,
-          "is_limited": true,
-          "is_premium_bandai": true,
-          "watch_tags": [
-            "seed"
-          ],
-          "interest_tags": [
-            "gundam",
-            "premium_bandai",
-            "seed"
-          ],
-          "change_reasons": [
-            "new"
-          ],
-          "source_ids": [
-            "p_bandai_wayback"
-          ],
-          "source_urls": [
-            "https://p-bandai.jp/item/item-1000256595/"
-          ]
-        }
-      ],
-      "renamed": [
-        {
-          "kit_id": "pokemon-center-4521329343914",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "508 ぬいぐるみ Pok&eacute;mon fit ムーランド",
-            "zh": "508 毛绒玩偶 宝可梦 fit 长毛狗",
-            "ko": "508 봉제인형 Pokémon fit 바랜드",
-            "en": "508 ぬいぐるみ Pok&eacute;mon fit ムーランド"
-          },
-          "release_date": null,
-          "price_jpy": 1650,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329343914.html"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4521329349473",
-          "change_type": "renamed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PLUSH",
-          "subline": "Pokemon Center Plush",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "550 ぬいぐるみ Pok&eacute;mon fit バスラオ(あおすじのすがた)",
-            "zh": "550 毛绒玩偶 宝可梦 fit 野蛮鲈鱼(蓝条纹的样子)",
-            "ko": "550 봉제인형 Pokémon fit 배쓰나이(파랑줄무늬의 모습)",
-            "en": "550 ぬいぐるみ Pok&eacute;mon fit バスラオ(あおすじのすがた)"
-          },
-          "release_date": null,
-          "price_jpy": 1320,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "renamed"
-          ],
-          "source_ids": [
-            "pokemon_center_jp"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4521329349473.html"
-          ]
-        }
-      ],
-      "renamed_count": 2
     }
   ]
 }
