@@ -8,7 +8,8 @@ import {
   parseKotobukiyaShopDetail,
   parseKotobukiyaShopListings,
 } from "./lib/kotobukiya-shop.mjs";
-import { KIT_ALIASES_PATH, carryCleanupFields, gashaponSetParts, gundamGradeFromName, nfkc, retiredKitIds } from "./lib/catalog-cleanup.mjs";
+import { KIT_ALIASES_PATH, carryCleanupFields, gashaponSetParts, gashaponVolumeKey, gundamGradeFromName, nfkc, retiredKitIds } from "./lib/catalog-cleanup.mjs";
+import { ensembleLine, ensembleTitle, parseEnsembleShopList } from "./lib/ensemble-shop.mjs";
 import { HTML_ENTITIES } from "./lib/html-entities.mjs";
 import { buildSpeciesIndex, pokeplaIdentity, pokeplaNames, pokeplaSpeciesKey, pokeplaSubline } from "./lib/pokepla.mjs";
 import { readSalePages, salePageFromKit, seoulToday, upsertSalePage, writeSalePages } from "./lib/sale-pages.mjs";
@@ -1616,6 +1617,78 @@ async function importEnsemble() {
   return imported;
 }
 
+// MOBILE SUIT ENSEMBLE outside the capsule machines (lib/ensemble-shop.mjs): the Premium Bandai
+// list (EX01 …, option sets) and the ガシャポンオンライン list, one record per product. The
+// Premium Bandai cards name most EX sets by number only, so the name, price, shipping month and
+// picture come from data/ensemble/premium-bandai.json (scripts/fetch_ensemble_pb.mjs, archived
+// p-bandai.jp pages) when it has the card's link. An online card of a wave the archive lists
+// figure by figure (an online sale or reissue of "17", ～初音ミク color Ver.～) or of a product
+// the catalog has by JAN (ガンダムメカⅡ from the Gashapon search) is left out.
+const ENSEMBLE_PB_PATH = "data/ensemble/premium-bandai.json";
+const ENSEMBLE_SHOPS = [
+  { path: "pb/", idPrefix: "mse-pb" },
+  { path: "online/", idPrefix: "mse-online" },
+];
+
+export function ensembleShopRecords(cards, { existingKits, pbDetails = {}, listUrl, idPrefix }) {
+  const archiveWaves = new Set(
+    existingKits
+      .filter((kit) => kit.grade_code === "MSE" && (kit.source_urls || []).some((url) => url.includes("/ensemble/items/detail.php")))
+      .map((kit) => gashaponVolumeKey(kit.subline)),
+  );
+  const known = (jan) => existingKits.some((kit) => kit.jan === jan || kit.kit_id.includes(jan));
+  const records = [];
+  const seen = new Set();
+  for (const card of cards) {
+    const kitId = `${idPrefix}-${slugify(card.key, "set")}`;
+    if (seen.has(kitId)) continue;
+    seen.add(kitId);
+    const cardTitle = ensembleTitle(card.name);
+    const jan = /PRE_A?(\d{13})/.exec(card.url || "")?.[1];
+    if (card.shop === "gashapon_online" && (archiveWaves.has(gashaponVolumeKey(cardTitle)) || (jan && known(jan)))) continue;
+    const detail = pbDetails[card.url] || null;
+    const title = detail?.name ? ensembleTitle(detail.name) : cardTitle;
+    const subline = ensembleLine(title) || ensembleLine(cardTitle) || (card.shop === "premium_bandai" ? "MOBILE SUIT ENSEMBLE EX" : title);
+    const kit = buildKit({
+      kitId,
+      gradeCode: "MSE",
+      subline,
+      title,
+      boxArtUrl: detail?.image || card.image_url,
+      galleryUrls: [detail?.image, card.image_url].filter(Boolean),
+      releaseDate: detail?.release_date ?? null,
+      priceJpy: detail?.price_jpy ?? null,
+      isLimited: true,
+      sourceId: GASHAPON_SOURCE_ID,
+      sourceUrls: [card.url, listUrl, detail?.snapshot].filter(Boolean),
+      tags: ["bandai gashapon", "mobile suit ensemble", card.shop === "premium_bandai" ? "premium bandai" : "gashapon online"],
+      notes: `Imported from the official Mobile Suit Ensemble ${card.shop === "premium_bandai" ? "Premium Bandai" : "Gashapon Online"} list${card.reissue ? " (listed as a reissue)" : ""}${detail ? "; name, price and shipping month from the archived p-bandai.jp page" : ""}.`,
+      workContext: [title],
+    });
+    if (jan) kit.jan = jan;
+    if (card.shop === "premium_bandai") {
+      kit.is_premium_bandai = true;
+      kit.premium_bandai = { availability: null, order_opens_at: card.order_opens_at, order_closes_at: detail?.order_closes_at ?? null, captured_via: "gashapon.jp" };
+    }
+    records.push(kit);
+  }
+  return records;
+}
+
+async function importEnsembleShopLists(existingKits) {
+  const pbDetails = (await readJsonFile(ENSEMBLE_PB_PATH, { products: {} })).products || {};
+  const imported = [];
+  for (const shop of ENSEMBLE_SHOPS) {
+    const listUrl = `${GASHAPON_BASE_URL}/ensemble/items/${shop.path}`;
+    const cards = parseEnsembleShopList(await fetchText(listUrl), listUrl);
+    if (!cards.length) throw new Error(`no cards on ${listUrl}`);
+    const records = ensembleShopRecords(cards, { existingKits, pbDetails, listUrl, idPrefix: shop.idPrefix });
+    console.log(`Mobile Suit Ensemble ${shop.path}: ${cards.length} cards, ${records.length} products.`);
+    imported.push(...records);
+  }
+  return imported;
+}
+
 // A set heading is an image whose alt text names the wave ("機動戦士ガンダム ガシャポン戦士f
 // 06"). The alt text can be wrong: the 1.5 wave heading (stit_f-01_5.png, JAN 4549660270751,
 // 2018-07) says "f 06", the name of the real 06 wave (stit_f-06.png, 2018-06). The file
@@ -1851,6 +1924,7 @@ async function main() {
   const imported = [
     ...(await importOptional("Bandai Candy", importCandy)),
     ...(await importOptional("Mobile Suit Ensemble", importEnsemble)),
+    ...(await importOptional("Mobile Suit Ensemble shops", () => importEnsembleShopLists(existingDoc.kits))),
     ...(await importOptional("Gashapon Senshi f", importForte)),
     // Satellite (overseas) records the Japanese source covers are folded into it,
     // also on a day the BANDAI SPIRITS search fails (the record keeps its data).
