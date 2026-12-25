@@ -2630826,7 +2630826,8 @@
       "is_limited": false,
       "data_status": "verified",
       "source_urls": [
-        "https://www.pokemoncenter-online.com/4904810075318.html"
+        "https://www.pokemoncenter-online.com/4904810075318.html",
+        "https://academy.co.kr/product/detail.html?product_no=2149"
       ],
       "source_refs": [
         {
@@ -2630837,6 +2630838,14 @@
             "price_jpy",
             "images",
             "grade_code"
+          ],
+          "confidence": "high"
+        },
+        {
+          "source_id": "academy_kr",
+          "url": "https://academy.co.kr/product/detail.html?product_no=2149",
+          "fields": [
+            "price_krw"
           ],
           "confidence": "high"
         }

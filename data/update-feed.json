@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-25",
-  "generated_at": "2026-12-25T08:58:52.252Z",
+  "generated_at": "2026-12-25T09:39:55.957Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,18 +20,18 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-25T08:58:32.021Z",
+    "generated_at": "2026-12-25T09:39:34.214Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
     {
       "date": "2026-12-25",
-      "generated_at": "2026-12-25T08:58:52.252Z",
+      "generated_at": "2026-12-25T09:39:55.957Z",
       "total_before": 42604,
       "total_after": 42608,
       "added_count": 5,
-      "changed_count": 13,
+      "changed_count": 14,
       "removed_count": 0,
       "watched_count": 0,
       "merged_count": 1,
@@ -41,13 +41,13 @@
       "bbx_count": 0,
       "franchise_counts": {
         "madoka": 3,
-        "pokemon": 15
+        "pokemon": 16
       },
       "reason_counts": {
         "new": 5,
         "image": 12,
         "release": 12,
-        "source": 1
+        "source": 2
       },
       "interest_tags": [
         "madoka",
@@ -735,6 +735,45 @@
           "source_urls": [
             "https://www.pokemoncenter-online.com/4904810075523.html",
             "https://academy.co.kr/product/detail.html?product_no=2148"
+          ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810075318",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ ぽこ あ ポケモン コレクション モジャンボ（はかせ）",
+            "zh": "宝可梦 Moncolle 小手办 Pokopia 收藏 巨蔓藤(博士)",
+            "ko": "몬콜레 포코 아 포켓몬 컬렉션 덩쿠림보 (박사)",
+            "en": "モンコレ ぽこ あ Pokemon コレクション モジャンボ (はかせ)"
+          },
+          "release_date": null,
+          "price_jpy": 715,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810075318.html",
+            "https://academy.co.kr/product/detail.html?product_no=2149"
           ]
         }
       ],
