@@ -51,8 +51,13 @@ export function parseEnsembleShopList(html, pageUrl) {
 /** "機動戦士ガンダム MOBILE SUIT ENSEMBLE EX46 GNアームズ TYPE-E" → "MOBILE SUIT ENSEMBLE EX46 GNアームズ TYPE-E". */
 export function ensembleTitle(name) {
   return plain(name)
-    .replace(/^機動戦士ガンダム\s*/, "")
+    // Shop tags are not part of the name: 【再販2024年2月お届け】, 【早期購入特典付】 (the reissue is
+    // the card's own flag, the month is release_date)
+    .replace(/【[^】]*(?:再販|お届け|発送|特典|予約|受注)[^】]*】/g, " ")
+    .replace(/^\s*機動戦士ガンダム\s*/, "")
     .replace(/MOBILE SUIT ENSEMBLE\s*/i, "MOBILE SUIT ENSEMBLE ")
+    // "EX07ガンダムDX" → "EX07 ガンダムDX", so the number reads (and ensembleLine finds it)
+    .replace(/(MOBILE SUIT ENSEMBLE EX\d+[A-Z]?)(?=[^\sA-Z\d])/, "$1 ")
     .replace(/\s+/g, " ")
     .trim();
 }

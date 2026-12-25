@@ -44,6 +44,11 @@ assert.deepEqual(pbCards[0], {
 assert.equal(pbCards[2].reissue, true);
 assert.equal(pbCards[2].name, "機動戦士ガンダム MOBILE SUIT ENSEMBLE EX06A");
 assert.equal(ensembleTitle(pbCards[3].name), "MOBILE SUIT ENSEMBLE 運命&自由 光の翼セット");
+// p-bandai page titles carry shop tags and sometimes no space after the number
+assert.equal(ensembleTitle("機動戦士ガンダム MOBILE SUIT ENSEMBLE EX33 デスティニーガンダム【再販2024年2月お届け】"), "MOBILE SUIT ENSEMBLE EX33 デスティニーガンダム");
+assert.equal(ensembleTitle("【早期購入特典付】MOBILE SUIT ENSEMBLE EX05 ザンネック"), "MOBILE SUIT ENSEMBLE EX05 ザンネック");
+assert.equal(ensembleTitle("MOBILE SUIT ENSEMBLE EX07ガンダムDX＆Gファルコンセット"), "MOBILE SUIT ENSEMBLE EX07 ガンダムDX＆Gファルコンセット");
+assert.equal(ensembleLine(ensembleTitle("機動戦士ガンダム MOBILE SUIT ENSEMBLE EX31ストライクフリーダムガンダム")), "MOBILE SUIT ENSEMBLE EX31");
 
 // An archived p-bandai.jp page fills the EX set the list names by number only.
 const snapshot = `<html><head><title>機動戦士ガンダム MOBILE SUIT ENSEMBLE　EX46　GNアームズ TYPE-E | ガンダムシリーズ | プレミアムバンダイ</title>
