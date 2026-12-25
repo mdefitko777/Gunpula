@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-25",
-  "generated_at": "2026-12-25T09:39:55.957Z",
+  "generated_at": "2026-12-25T10:33:28.334Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,38 +20,38 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-25T09:39:34.214Z",
+    "generated_at": "2026-12-25T10:24:58.800Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
     {
       "date": "2026-12-25",
-      "generated_at": "2026-12-25T09:39:55.957Z",
+      "generated_at": "2026-12-25T10:33:28.334Z",
       "total_before": 42604,
-      "total_after": 42608,
+      "total_after": 42680,
       "added_count": 5,
-      "changed_count": 14,
+      "changed_count": 15,
       "removed_count": 0,
       "watched_count": 0,
-      "merged_count": 1,
+      "merged_count": 2,
       "backfilled_count": 0,
       "renamed_count": 0,
       "premium_bandai_count": 0,
       "bbx_count": 0,
       "franchise_counts": {
-        "madoka": 3,
-        "pokemon": 16
+        "pokemon": 17,
+        "madoka": 3
       },
       "reason_counts": {
         "new": 5,
         "image": 12,
         "release": 12,
-        "source": 2
+        "source": 3
       },
       "interest_tags": [
-        "madoka",
-        "pokemon"
+        "pokemon",
+        "madoka"
       ],
       "watch_tags": [],
       "added": [
@@ -775,6 +775,45 @@
             "https://www.pokemoncenter-online.com/4904810075318.html",
             "https://academy.co.kr/product/detail.html?product_no=2149"
           ]
+        },
+        {
+          "kit_id": "pokemon-center-4904810955658",
+          "change_type": "changed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "モンコレ",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "モンコレ メガゲンガー",
+            "zh": "宝可梦 Moncolle 小手办 超级耿鬼",
+            "ko": "몬콜레 메가팬텀",
+            "en": "モンコレ メガゲンガー"
+          },
+          "release_date": null,
+          "price_jpy": 1067,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "source"
+          ],
+          "source_ids": [
+            "pokemon_center_jp",
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://www.pokemoncenter-online.com/4904810955658.html",
+            "https://academy.co.kr/product/detail.html?product_no=1978"
+          ]
         }
       ],
       "removed": [],
@@ -817,6 +856,44 @@
             "https://academy.co.kr/product/detail.html?product_no=2148"
           ],
           "merged_into": "pokemon-center-4904810075523"
+        },
+        {
+          "kit_id": "academy-1978",
+          "change_type": "removed",
+          "franchise": "pokemon",
+          "grade_code": "POKE_MONCOLLE",
+          "subline": "몬콜레",
+          "series_key": "pokemon",
+          "series_labels": {
+            "zh": "宝可梦",
+            "en": "Pokemon",
+            "ja": "ポケモン",
+            "ko": "포켓몬"
+          },
+          "names": {
+            "ja": "몬스터콜렉션 MM 메가팬텀",
+            "zh": "Moncolle MM 超级耿鬼",
+            "ko": "몬스터콜렉션 MM 메가팬텀",
+            "en": "몬스터콜렉션 MM 메가팬텀"
+          },
+          "release_date": "2025-04",
+          "price_jpy": null,
+          "is_limited": false,
+          "is_premium_bandai": false,
+          "watch_tags": [],
+          "interest_tags": [
+            "pokemon"
+          ],
+          "change_reasons": [
+            "removed"
+          ],
+          "source_ids": [
+            "academy_kr"
+          ],
+          "source_urls": [
+            "https://academy.co.kr/product/detail.html?product_no=1978"
+          ],
+          "merged_into": "pokemon-center-4904810955658"
         }
       ],
       "backfilled": [],
@@ -877,7 +954,7 @@
           "names": {
             "ja": "GNアームズ TYPE-K オプションセット",
             "zh": "GN武装 TYPE-K 配件包",
-            "ko": "GNアームズ TYPE-K 옵션 세트",
+            "ko": "GN 암즈 TYPE-K 옵션 세트",
             "en": "GNアームズ TYPE-K Option Set"
           },
           "release_date": "2027-07",
@@ -2102,7 +2179,7 @@
           "names": {
             "ja": "カラビナ付きマスコット メッソン",
             "zh": "带登山扣挂件 泪眼蜥",
-            "ko": "カラビナ付きマスコット メッソン",
+            "ko": "카라비너 포함 마스코트 울머기",
             "en": "カラビナ付きマスコット メッソン"
           },
           "release_date": null,
@@ -2139,7 +2216,7 @@
           "names": {
             "ja": "ぬいぐるみ（S) シャワーズ",
             "zh": "毛绒玩偶(S) 水伊布",
-            "ko": "ぬいぐるみ（S) シャワーズ",
+            "ko": "봉제인형(S) 샤미드",
             "en": "ぬいぐるみ (S) シャワーズ"
           },
           "release_date": null,
@@ -2175,8 +2252,8 @@
           },
           "names": {
             "ja": "ぽこ あ ポケモン のんびりドール メタモン（ラプラスへんしん）",
-            "zh": "Pokopia のんびりドール 百变怪(拉普拉斯へんしん)",
-            "ko": "ぽこ あ 포켓몬 のんびりドール メタモン（ラプラスへんしん）",
+            "zh": "Pokopia 悠闲玩偶 百变怪(变身拉普拉斯)",
+            "ko": "포코 아 포켓몬 느긋한 인형 메타몽 (라프라스 변신)",
             "en": "ぽこ あ Pokemon のんびりドール メタモン (ラプラスへんしん)"
           },
           "release_date": null,
@@ -2213,7 +2290,7 @@
           "names": {
             "ja": "モンコレ メガゲンガー",
             "zh": "宝可梦 Moncolle 小手办 超级耿鬼",
-            "ko": "モンコレ メガゲンガー",
+            "ko": "몬콜레 메가팬텀",
             "en": "モンコレ メガゲンガー"
           },
           "release_date": null,
@@ -3372,7 +3449,7 @@
           "names": {
             "ja": "GNアームズ TYPE-K オプションセット",
             "zh": "GN武装 TYPE-K 配件包",
-            "ko": "GNアームズ TYPE-K 옵션 세트",
+            "ko": "GN 암즈 TYPE-K 옵션 세트",
             "en": "GNアームズ TYPE-K Option Set"
           },
           "release_date": "2027-07",
@@ -3643,8 +3720,8 @@
           },
           "names": {
             "ja": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ",
-            "zh": "30周年纪念 宝可梦 Moncolle 小手办皮卡丘精选 つづく皮卡丘",
-            "ko": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ",
+            "zh": "30周年纪念 宝可梦 Moncolle 小手办皮卡丘精选 延续皮卡丘",
+            "ko": "30주년 기념 몬콜레 피카츄 셀렉션 이어지는 피카츄",
             "en": "30周年記念 モンコレピカチュウセレクション つづくピカチュウ"
           },
           "release_date": null,
@@ -3680,8 +3757,8 @@
           },
           "names": {
             "ja": "ミニナノ ポケットモンスター ドラゴンタイプ",
-            "zh": "ミニナノ 宝可梦 龙属性",
-            "ko": "ミニナノ ポケットモンスター ドラゴンタイプ",
+            "zh": "Mini Nano 宝可梦 龙属性",
+            "ko": "미니나노 포켓몬스터 드래곤 타입",
             "en": "ミニナノ ポケットモンスター ドラゴンタイプ"
           },
           "release_date": null,
