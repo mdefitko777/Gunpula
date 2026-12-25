@@ -65,7 +65,7 @@ export function megaFor(tag, poke) {
   return megaOf({ printed: tag.stats, base, mega, types: poke.typesFor(tag.dex, tag.form), wheel: WHEELS_SEEN.mega[tag.serial] });
 }
 
-export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null }) {
+export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null, legacyKr = [] }) {
   /** species(+form) part of a synthetic id: 'lunala', 'urshifu-rapid-strike' */
   const speciesSlug = (dex, form, fallback) => slug([dex ? poke.name(dex, "en") : null, form].filter(Boolean).join(" ")) || sha8(fallback || "");
   /** {dex, form} of an official local/EN name */
@@ -279,6 +279,21 @@ export function mergeIntl({ tw, hk, kr, cn, md, poke, launch = {}, reg = null })
     const set = ensureSet(key);
     const tag = ensureTag(`mz-intl:${k}`, { serial: null, kind: "legacy", code: v.md_id, code_source: "mezastar-dex" });
     if (!hasOfficial(tag, "EN")) addPrinting(tag, set.id, { region: "EN", name: v.name, src: "community" });
+  }
+  // Legacy tags T-ARTS Korea has announced (legacy-kr.json) but the KR site does not list yet: a KR
+  // printing with the TC pictures, until the official KR row (same id <tag>@KR) replaces it
+  for (const a of legacyKr) {
+    const set = sets.get(a.set);
+    if (!set) { anomalyOfSet("_", `legacy-kr.json: unknown set ${a.set}`); continue; }
+    const rel = set.releases.find((r) => r.region === "KR");
+    if (rel && a.date) rel.legacy_date ||= a.date;
+    for (const t of a.tags) {
+      const tag = tags.get(t.id);
+      if (!tag) { anomalyOfSet(a.set, `legacy-kr.json: unknown tag ${t.id}`); continue; }
+      if (tag.printings.some((p) => p.region === "KR")) continue;
+      const tc = tag.printings.find((p) => p.region === "TC");
+      addPrinting(tag, a.set, { region: "KR", name: t.name, img_front: tc?.img_front, img_back: tc?.img_back, src: "announced" });
+    }
   }
 
   // Promos. Official rows (TW today) are joined to a community code when exactly one community

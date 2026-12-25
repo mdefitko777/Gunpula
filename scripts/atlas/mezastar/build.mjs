@@ -252,6 +252,7 @@ if (EDITIONS.includes("intl")) {
   const merged = mergeIntl({
     tw: res.TC.ok ? res.TC.data : null, hk: res.EN.ok ? res.EN.data : null, kr: res.KR.ok ? res.KR.data : null, cn: res.CN.ok ? res.CN.data : null,
     md, poke, launch: bul.ok ? bul.data.launch : {}, reg,
+    legacyKr: JSON.parse(await readFile(new URL("./legacy-kr.json", import.meta.url), "utf8")).sets,
   });
   const failed = new Set(Object.entries(res).filter(([, r]) => !r.ok).map(([k]) => k));
   const carried = overlayPrevious(prev.intl, merged, failed);
