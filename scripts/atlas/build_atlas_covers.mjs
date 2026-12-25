@@ -59,7 +59,8 @@ const LEGO_COM_NOTE = "lego.com theme pages load their logos from assets.lego.co
 export const COVER_SOURCES = {
   // Channel headers (series logos / key art).
   "channel:gundam": { url: "https://gundam-official.com/assets/ogp-default.png", page: "https://gundam-official.com/", note: "GUNDAM official portal share image (logo)" },
-  "channel:beyblade": { url: "https://beyblade.takaratomy.co.jp/bbx_portal.png", page: "https://beyblade.takaratomy.co.jp/", note: "BEYBLADE X official site share image (logo)" },
+  // kind LOGO: the share image is the wide BEYBLADE X logo on black; as a picture the square tile cut it to "EYBLADE"
+  "channel:beyblade": { url: "https://beyblade.takaratomy.co.jp/bbx_portal.png", page: "https://beyblade.takaratomy.co.jp/", kind: LOGO, note: "BEYBLADE X official site share image (logo)" },
   "channel:pokemon": { wiki: wiki("Pok%C3%A9mon"), kind: LOGO, note: POKEMON_LOGO_NOTE },
   "channel:fate": { url: "https://www.fate-go.jp/images/fate_ogp_3500.png", page: "https://www.fate-go.jp/", note: "Fate/Grand Order official site key visual (most Fate goods are FGO)" },
   "channel:nintendo": { url: "https://www.nintendo.co.kr/sns.png", page: "https://www.nintendo.co.kr/", note: "Nintendo Korea official site share image (logo)" },
