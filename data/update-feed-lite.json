@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-25",
-  "generated_at": "2026-12-25T10:33:28.334Z",
+  "generated_at": "2026-12-25T11:21:43.634Z",
   "watch_tags": [
     "seed",
     "00"
@@ -20,40 +20,49 @@
     "effects"
   ],
   "source_health": {
-    "generated_at": "2026-12-25T10:24:58.800Z",
+    "generated_at": "2026-12-25T11:13:34.706Z",
     "blocked_count": 0,
     "error_count": 0
   },
   "entries": [
     {
       "date": "2026-12-25",
-      "generated_at": "2026-12-25T10:33:28.334Z",
+      "generated_at": "2026-12-25T11:21:43.634Z",
       "total_before": 42604,
       "total_after": 42680,
       "added_count": 5,
-      "changed_count": 15,
+      "changed_count": 75,
       "removed_count": 0,
-      "watched_count": 0,
+      "watched_count": 13,
       "merged_count": 2,
       "backfilled_count": 0,
       "renamed_count": 0,
-      "premium_bandai_count": 0,
+      "premium_bandai_count": 42,
       "bbx_count": 0,
       "franchise_counts": {
-        "pokemon": 17,
-        "madoka": 3
+        "pokemon": 35,
+        "madoka": 3,
+        "gundam": 42
       },
       "reason_counts": {
         "new": 5,
-        "image": 12,
+        "image": 70,
+        "series": 5,
         "release": 12,
         "source": 3
       },
       "interest_tags": [
         "pokemon",
-        "madoka"
+        "madoka",
+        "gundam",
+        "premium_bandai",
+        "seed",
+        "00"
       ],
-      "watch_tags": [],
+      "watch_tags": [
+        "seed",
+        "00"
+      ],
       "added": [
         {
           "kit_id": "banpresto-2848092",
@@ -242,6 +251,555 @@
         }
       ],
       "changed": [
+        {
+          "kit_id": "mse-pb-ex33",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX33",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX33 デスティニーガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX33 命运高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX33 데스티니 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX33 Destiny Gundam"
+          },
+          "release_date": "2024-02",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000199718/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex31",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX31",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX31 ストライクフリーダムガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX31 强袭自由高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX31 스트라이크 프리덤 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX31 Strike Freedom Gundam"
+          },
+          "release_date": "2024-01",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000199242/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex28",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX28",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX28 ジャスティスガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX28 正义高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX28 저스티스 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX28 Justice Gundam"
+          },
+          "release_date": "2023-11",
+          "price_jpy": 4180,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190890/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex14a",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX14A",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX14A フリーダムガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX14A 自由高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX14A 프리덤 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX14A Freedom Gundam"
+          },
+          "release_date": "2023-10",
+          "price_jpy": 4180,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190811/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex14b",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX14B",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX14B ミーティア",
+            "zh": "MOBILE SUIT ENSEMBLE EX14B 流星装备",
+            "ko": "MOBILE SUIT ENSEMBLE EX14B 미티어",
+            "en": "MOBILE SUIT ENSEMBLE EX14B ミーティア"
+          },
+          "release_date": "2023-10",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image",
+            "series"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190813/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex46",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX46",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX46 GNアームズ TYPE-E",
+            "zh": "MOBILE SUIT ENSEMBLE EX46 GN武装 TYPE-E",
+            "ko": "MOBILE SUIT ENSEMBLE EX46 GN 암즈 TYPE-E",
+            "en": "MOBILE SUIT ENSEMBLE EX46 GNアームズ TYPE-E"
+          },
+          "release_date": "2023-08",
+          "price_jpy": 8250,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190847/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-virtuetset",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX ヴァーチェ(トランザムカラー)セット",
+            "zh": "MOBILE SUIT ENSEMBLE EX 德天使(TRANS-AM配色)套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX 버체 (트랜스암 컬러) 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX Virtue(トランザムカラー)Set"
+          },
+          "release_date": "2023-06",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000187654/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex45",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX45",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX45 アルヴァトーレ",
+            "zh": "MOBILE SUIT ENSEMBLE EX45 阿尔瓦托雷",
+            "ko": "MOBILE SUIT ENSEMBLE EX45 알바토레",
+            "en": "MOBILE SUIT ENSEMBLE EX45 アルヴァトーレ"
+          },
+          "release_date": "2023-04",
+          "price_jpy": 19800,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image",
+            "series"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000182486/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex06a",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX06A",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX06A 00クアンタフルセイバー",
+            "zh": "MOBILE SUIT ENSEMBLE EX06A 00 Qan[T] 全刃式",
+            "ko": "MOBILE SUIT ENSEMBLE EX06A 더블오 퀀터 풀 세이버",
+            "en": "MOBILE SUIT ENSEMBLE EX06A 00Qan [T]フルセイバー"
+          },
+          "release_date": "2022-12",
+          "price_jpy": 2970,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000176670/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex06b",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX06B",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX06B 00ガンダム＆ザンライザーセット",
+            "zh": "MOBILE SUIT ENSEMBLE EX06B 00高达&强化模组·斩套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX06B 더블오 건담 & 잔라이저 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX06B 00 Gundam＆ザンライザーSet"
+          },
+          "release_date": "2022-12",
+          "price_jpy": 3300,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000176671/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex32",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX32",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX32 パワーローダーセット",
+            "zh": "MOBILE SUIT ENSEMBLE EX32 动力装载机套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX32 파워 로더 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX32 パワーローダーSet"
+          },
+          "release_date": "2021-11",
+          "price_jpy": 7700,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image",
+            "series"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000159720/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex29",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX29",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX29 ガンダムヴァーチェセット",
+            "zh": "MOBILE SUIT ENSEMBLE EX29 德天使高达套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX29 건담 버체 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX29 Gundam VirtueSet"
+          },
+          "release_date": "2021-08",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000156346/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-exfg",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX フリーダムガンダムver.GCP",
+            "zh": "MOBILE SUIT ENSEMBLE EX 自由高达 ver.GCP",
+            "ko": "MOBILE SUIT ENSEMBLE EX 프리덤 건담 ver.GCP",
+            "en": "MOBILE SUIT ENSEMBLE EX Freedom Gundam ver.GCP"
+          },
+          "release_date": "2021-06",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000155130/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
         {
           "kit_id": "banpresto-2848096",
           "change_type": "changed",
@@ -507,317 +1065,560 @@
           "source_urls": [
             "https://bsp-prize.jp/item/2792978/"
           ]
-        },
-        {
-          "kit_id": "banpresto-2848095",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター ほぺぴたぬいぐるみ～カビゴン・カイリュー・キバゴ～",
-            "zh": "宝可梦 贴脸毛绒玩偶~卡比兽·快龙·牙牙~",
-            "ko": "포켓몬스터 볼에 착 붙는 봉제인형 ~잠만보·망나뇽·터검니~",
-            "en": "ポケットモンスター ほぺぴたぬいぐるみ - カビゴン カイリュー キバゴ -"
-          },
-          "release_date": "2027-01-13",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image",
-            "release"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2848095/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-2848110",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター ぬいぐるみ～ナゾノクサ・ワタッコ・モクロー～",
-            "zh": "宝可梦 毛绒玩偶~走路草·毽子棉·木木枭~",
-            "ko": "포켓몬스터 봉제인형 ~뚜벅쵸·솜솜코·나몰빼미~",
-            "en": "ポケットモンスター ぬいぐるみ - ナゾノクサ ワタッコ モクロー -"
-          },
-          "release_date": "2027-01-07",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image",
-            "release"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2848110/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-2850680",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター ボールチェーン付き顔型ミニポーチ～ミュウ～",
-            "zh": "宝可梦 带珠链脸型迷你收纳包~梦幻~",
-            "ko": "포켓몬스터 볼체인 달린 얼굴 모양 미니 파우치 ~뮤~",
-            "en": "ポケットモンスター Ballチェーン付き顔型ミニポーチ - ミュウ -"
-          },
-          "release_date": "2027-01-07",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image",
-            "release"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2850680/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-2792975",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター めちゃもふぐっとぬいぐるみ～ソーナンス～",
-            "zh": "宝可梦 超蓬松毛绒玩偶~果然翁~",
-            "ko": "포켓몬스터 메챠모후굿 봉제인형 ~마자용~",
-            "en": "ポケットモンスター めちゃもふぐっとぬいぐるみ - ソーナンス -"
-          },
-          "release_date": "2027-01-07",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image",
-            "release"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2792975/"
-          ]
-        },
-        {
-          "kit_id": "banpresto-2882319",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_PRIZE",
-          "subline": "バンプレスト景品",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "ポケットモンスター もふぐっと ほぺぴたぬいぐるみ～ゼニガメ・ウパー～",
-            "zh": "宝可梦 蓬松 贴脸毛绒玩偶~杰尼龟·乌波~",
-            "ko": "포켓몬스터 모후굿 볼에 착 붙는 봉제인형 ~꼬부기·우파~",
-            "en": "ポケットモンスター もふぐっと ほぺぴたぬいぐるみ - ゼニガメ ウパー -"
-          },
-          "release_date": "2027-01-07",
-          "price_jpy": null,
-          "is_limited": true,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "image",
-            "release"
-          ],
-          "source_ids": [
-            "banpresto_prize_jp"
-          ],
-          "source_urls": [
-            "https://bsp-prize.jp/item/2882319/"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4904810075523",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_MONCOLLE",
-          "subline": "モンコレ",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "モンコレ ぽこ あ ポケモン コレクション メタモン（カイリューへんしん）",
-            "zh": "宝可梦 Moncolle 小手办 Pokopia 收藏 百变怪(变身快龙)",
-            "ko": "몬콜레 포코 아 포켓몬 컬렉션 메타몽 (망나뇽 변신)",
-            "en": "モンコレ ぽこ あ Pokemon コレクション メタモン (カイリューへんしん)"
-          },
-          "release_date": null,
-          "price_jpy": 715,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "pokemon_center_jp",
-            "academy_kr"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4904810075523.html",
-            "https://academy.co.kr/product/detail.html?product_no=2148"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4904810075318",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_MONCOLLE",
-          "subline": "モンコレ",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "モンコレ ぽこ あ ポケモン コレクション モジャンボ（はかせ）",
-            "zh": "宝可梦 Moncolle 小手办 Pokopia 收藏 巨蔓藤(博士)",
-            "ko": "몬콜레 포코 아 포켓몬 컬렉션 덩쿠림보 (박사)",
-            "en": "モンコレ ぽこ あ Pokemon コレクション モジャンボ (はかせ)"
-          },
-          "release_date": null,
-          "price_jpy": 715,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "pokemon_center_jp",
-            "academy_kr"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4904810075318.html",
-            "https://academy.co.kr/product/detail.html?product_no=2149"
-          ]
-        },
-        {
-          "kit_id": "pokemon-center-4904810955658",
-          "change_type": "changed",
-          "franchise": "pokemon",
-          "grade_code": "POKE_MONCOLLE",
-          "subline": "モンコレ",
-          "series_key": "pokemon",
-          "series_labels": {
-            "zh": "宝可梦",
-            "en": "Pokemon",
-            "ja": "ポケモン",
-            "ko": "포켓몬"
-          },
-          "names": {
-            "ja": "モンコレ メガゲンガー",
-            "zh": "宝可梦 Moncolle 小手办 超级耿鬼",
-            "ko": "몬콜레 메가팬텀",
-            "en": "モンコレ メガゲンガー"
-          },
-          "release_date": null,
-          "price_jpy": 1067,
-          "is_limited": false,
-          "is_premium_bandai": false,
-          "watch_tags": [],
-          "interest_tags": [
-            "pokemon"
-          ],
-          "change_reasons": [
-            "source"
-          ],
-          "source_ids": [
-            "pokemon_center_jp",
-            "academy_kr"
-          ],
-          "source_urls": [
-            "https://www.pokemoncenter-online.com/4904810955658.html",
-            "https://academy.co.kr/product/detail.html?product_no=1978"
-          ]
         }
       ],
       "removed": [],
-      "watched": [],
+      "watched": [
+        {
+          "kit_id": "mse-pb-ex33",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX33",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX33 デスティニーガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX33 命运高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX33 데스티니 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX33 Destiny Gundam"
+          },
+          "release_date": "2024-02",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000199718/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex31",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX31",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX31 ストライクフリーダムガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX31 强袭自由高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX31 스트라이크 프리덤 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX31 Strike Freedom Gundam"
+          },
+          "release_date": "2024-01",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000199242/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex28",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX28",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX28 ジャスティスガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX28 正义高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX28 저스티스 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX28 Justice Gundam"
+          },
+          "release_date": "2023-11",
+          "price_jpy": 4180,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190890/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex14a",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX14A",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX14A フリーダムガンダム",
+            "zh": "MOBILE SUIT ENSEMBLE EX14A 自由高达",
+            "ko": "MOBILE SUIT ENSEMBLE EX14A 프리덤 건담",
+            "en": "MOBILE SUIT ENSEMBLE EX14A Freedom Gundam"
+          },
+          "release_date": "2023-10",
+          "price_jpy": 4180,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190811/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex14b",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX14B",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX14B ミーティア",
+            "zh": "MOBILE SUIT ENSEMBLE EX14B 流星装备",
+            "ko": "MOBILE SUIT ENSEMBLE EX14B 미티어",
+            "en": "MOBILE SUIT ENSEMBLE EX14B ミーティア"
+          },
+          "release_date": "2023-10",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image",
+            "series"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190813/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex46",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX46",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX46 GNアームズ TYPE-E",
+            "zh": "MOBILE SUIT ENSEMBLE EX46 GN武装 TYPE-E",
+            "ko": "MOBILE SUIT ENSEMBLE EX46 GN 암즈 TYPE-E",
+            "en": "MOBILE SUIT ENSEMBLE EX46 GNアームズ TYPE-E"
+          },
+          "release_date": "2023-08",
+          "price_jpy": 8250,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000190847/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-virtuetset",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX ヴァーチェ(トランザムカラー)セット",
+            "zh": "MOBILE SUIT ENSEMBLE EX 德天使(TRANS-AM配色)套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX 버체 (트랜스암 컬러) 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX Virtue(トランザムカラー)Set"
+          },
+          "release_date": "2023-06",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000187654/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex45",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX45",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX45 アルヴァトーレ",
+            "zh": "MOBILE SUIT ENSEMBLE EX45 阿尔瓦托雷",
+            "ko": "MOBILE SUIT ENSEMBLE EX45 알바토레",
+            "en": "MOBILE SUIT ENSEMBLE EX45 アルヴァトーレ"
+          },
+          "release_date": "2023-04",
+          "price_jpy": 19800,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image",
+            "series"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000182486/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex06a",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX06A",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX06A 00クアンタフルセイバー",
+            "zh": "MOBILE SUIT ENSEMBLE EX06A 00 Qan[T] 全刃式",
+            "ko": "MOBILE SUIT ENSEMBLE EX06A 더블오 퀀터 풀 세이버",
+            "en": "MOBILE SUIT ENSEMBLE EX06A 00Qan [T]フルセイバー"
+          },
+          "release_date": "2022-12",
+          "price_jpy": 2970,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000176670/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex06b",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX06B",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX06B 00ガンダム＆ザンライザーセット",
+            "zh": "MOBILE SUIT ENSEMBLE EX06B 00高达&强化模组·斩套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX06B 더블오 건담 & 잔라이저 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX06B 00 Gundam＆ザンライザーSet"
+          },
+          "release_date": "2022-12",
+          "price_jpy": 3300,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000176671/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex32",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX32",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX32 パワーローダーセット",
+            "zh": "MOBILE SUIT ENSEMBLE EX32 动力装载机套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX32 파워 로더 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX32 パワーローダーSet"
+          },
+          "release_date": "2021-11",
+          "price_jpy": 7700,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image",
+            "series"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000159720/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-ex29",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX29",
+          "series_key": "double_o",
+          "series_labels": {
+            "zh": "00",
+            "en": "00",
+            "ja": "00",
+            "ko": "00"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX29 ガンダムヴァーチェセット",
+            "zh": "MOBILE SUIT ENSEMBLE EX29 德天使高达套装",
+            "ko": "MOBILE SUIT ENSEMBLE EX29 건담 버체 세트",
+            "en": "MOBILE SUIT ENSEMBLE EX29 Gundam VirtueSet"
+          },
+          "release_date": "2021-08",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "00"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "00"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000156346/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        },
+        {
+          "kit_id": "mse-pb-exfg",
+          "change_type": "changed",
+          "franchise": "gundam",
+          "grade_code": "MSE",
+          "subline": "MOBILE SUIT ENSEMBLE EX",
+          "series_key": "seed",
+          "series_labels": {
+            "zh": "SEED",
+            "en": "SEED",
+            "ja": "SEED",
+            "ko": "SEED"
+          },
+          "names": {
+            "ja": "MOBILE SUIT ENSEMBLE EX フリーダムガンダムver.GCP",
+            "zh": "MOBILE SUIT ENSEMBLE EX 自由高达 ver.GCP",
+            "ko": "MOBILE SUIT ENSEMBLE EX 프리덤 건담 ver.GCP",
+            "en": "MOBILE SUIT ENSEMBLE EX Freedom Gundam ver.GCP"
+          },
+          "release_date": "2021-06",
+          "price_jpy": 4950,
+          "is_limited": true,
+          "is_premium_bandai": true,
+          "watch_tags": [
+            "seed"
+          ],
+          "interest_tags": [
+            "gundam",
+            "premium_bandai",
+            "seed"
+          ],
+          "change_reasons": [
+            "image"
+          ],
+          "source_ids": [
+            "bandai_gashapon_gundam_jp"
+          ],
+          "source_urls": [
+            "https://p-bandai.jp/item/item-1000155130/",
+            "https://gashapon.jp/ensemble/items/pb/"
+          ]
+        }
+      ],
       "merged": [
         {
           "kit_id": "academy-2148",

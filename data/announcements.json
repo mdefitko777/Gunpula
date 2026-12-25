@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:24:11.135Z",
+  "updated_at": "2026-12-25T11:13:04.123Z",
   "sources": [
     {
       "source_id": "tamashii_news",
@@ -144,8 +144,12 @@
   ],
   "fetch_errors": [
     {
+      "source_id": "hamusuke_beyblade",
+      "message": "https://hamusuke.com/feed/ is not a feed"
+    },
+    {
       "source_id": "youtube_live",
-      "message": "https://www.youtube.com/watch?v=1vZxysaNo98 has no video data (ログインして bot ではないことを確認してください)"
+      "message": "https://www.youtube.com/watch?v=PUvcft9gPBs returned 429"
     }
   ],
   "replaced": {
@@ -393,6 +397,32 @@
       "reviewed_at": null,
       "preorder_date": "2026-12-25",
       "preorder_basis": "title"
+    },
+    {
+      "id": "hjweb-2926607",
+      "franchise": "gundam",
+      "names": {
+        "ja": "速報！『SEED FREEDOM』シン・アスカがLucreaらいとに新登場！渋谷にオープンしたガンダムベース新店舗や「TAMASHII NATION 2026」アフターレポートもチェック！",
+        "zh": "速報",
+        "ko": null,
+        "en": null
+      },
+      "status": "product_confirmed",
+      "announced_at": "2026-12-25",
+      "source_type": "news",
+      "source_name": "Hobby JAPAN Web",
+      "source_id": "hjweb_news",
+      "source_url": "https://hjweb.jp/article/2926607/",
+      "thumbnail_url": "https://hjweb.jp/wp-content/uploads/2026/12/134_01-1.jpg",
+      "video_id": null,
+      "video_timestamp_seconds": null,
+      "series_key": "unclassified",
+      "grade_code": null,
+      "linked_kit_id": null,
+      "confidence": "unofficial",
+      "notes": null,
+      "unofficial": true,
+      "reviewed_at": null
     },
     {
       "id": "hjweb-2928739",
