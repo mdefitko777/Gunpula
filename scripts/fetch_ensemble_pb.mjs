@@ -12,6 +12,8 @@
 // request at a time, 4 s apart; a 429 waits a minute, three in a row end the run (what was read
 // is saved, the next run goes on from there).
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import https from "node:https";
+import zlib from "node:zlib";
 import { parseEnsembleShopList, parsePbItemSnapshot } from "./lib/ensemble-shop.mjs";
 
 const OUT_PATH = "data/ensemble/premium-bandai.json";
@@ -27,19 +29,54 @@ const MAX_TRIES = 4;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 let last = 0;
 class RateLimited extends Error {}
+
+// node:https, not fetch: archive.org answers Node's fetch with 429 every time (whatever the
+// User-Agent, while curl and node:https get 200 for the same URL at the same moment, 2026-12-25).
+// Returns { status, body } with the body decompressed; follows up to five redirects.
+function request(url, redirects = 5) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, { headers: { "User-Agent": UA, "Accept-Encoding": "gzip, deflate, br" } }, (res) => {
+      const { statusCode = 0, headers } = res;
+      if (statusCode >= 300 && statusCode < 400 && headers.location && redirects > 0) {
+        res.resume();
+        resolve(request(new URL(headers.location, url).href, redirects - 1));
+        return;
+      }
+      const chunks = [];
+      res.on("data", (c) => chunks.push(c));
+      res.on("error", reject);
+      res.on("end", () => {
+        let body = Buffer.concat(chunks);
+        try {
+          const enc = String(headers["content-encoding"] || "");
+          if (enc.includes("gzip")) body = zlib.gunzipSync(body);
+          else if (enc.includes("br")) body = zlib.brotliDecompressSync(body);
+          else if (enc.includes("deflate")) body = zlib.inflateSync(body);
+        } catch (error) {
+          reject(error);
+          return;
+        }
+        resolve({ status: statusCode, body });
+      });
+    });
+    req.setTimeout(60000, () => req.destroy(new Error(`timeout ${url}`)));
+    req.on("error", reject);
+  });
+}
+
 async function get(url) {
   for (let attempt = 1; ; attempt += 1) {
     const wait = last + GAP_MS - Date.now();
     if (wait > 0) await sleep(wait);
     last = Date.now();
-    const response = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(60000) });
+    const response = await request(url);
     if (response.status === 429) {
       if (attempt >= 3) throw new RateLimited(`archive.org answered 429 three times (${url})`);
       await sleep(RATE_LIMIT_WAIT_MS);
       continue;
     }
-    if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
-    return response;
+    if (response.status < 200 || response.status >= 300) throw new Error(`HTTP ${response.status} for ${url}`);
+    return { text: async () => response.body.toString("utf8"), arrayBuffer: async () => response.body };
   }
 }
 
